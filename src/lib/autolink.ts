@@ -38,6 +38,7 @@ const BASE_RULES: LinkRule[] = [
   rule('/blog/what-is-a-salt-bar/', ['salt bars', 'salt bar', 'salt soap']),
   rule('/blog/gel-phase-soap/', ['gel phase', 'gelled soap', 'gelling', 'gelled', 'insulating', 'insulate', 'insulation']),
   rule('/blog/soap-gift-sets/', ['soap gift sets', 'soap gift set', 'soap gifts', 'gift sets', 'gift set']),
+  rule('/blog/where-to-buy-lye/', ['where to buy lye', 'where to buy caustic soda', 'buy lye', 'buying lye']),
   rule('/blog/soap-making-supplies-australia/', ['soap making supplies in Australia', 'Australian', 'Australia']),
   rule('/blog/soap-making-supplies-nz/', ['soap making supplies in New Zealand', 'New Zealand', 'NZ']),
   rule('/blog/selling-soap-in-canada/', ['selling soap in Canada', 'Canadian', 'Canada'])

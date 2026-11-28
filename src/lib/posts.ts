@@ -194,7 +194,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Equipment You Need',
-        text: 'Before you start, gather the following equipment.',
+        text: 'Before you start, gather the following equipment. You will also need pure sodium hydroxide; see where to buy lye in your country.',
         items: [
           'Digital kitchen scale (accurate to 1g)',
           'Two heat-safe jugs or bowls (stainless steel or HDPE plastic)',
@@ -652,8 +652,8 @@ export const posts: Post[] = [
   },
   {
     slug: 'soap-making-tools',
-    title: 'Soap Making Tools: 10 Essentials and 5 to Skip',
-    description: 'The 10 soap making tools and equipment a beginner needs for cold process soap, from goggles and a digital scale to moulds, plus 5 things to skip.',
+    title: 'Soap Making Equipment for Beginners: 10 Essentials (and 5 to Skip)',
+    description: 'The 10 pieces of soap making equipment a beginner needs for cold process soap, from goggles and a digital scale to moulds, plus 5 things to skip.',
     date: '2026-11-22',
     readTime: '10 min read',
     category: 'Beginner Guides',
@@ -1179,7 +1179,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Work out your recipe first',
-        text: 'Run your recipe through a lye calculator before you order, so you buy the right amount of caustic soda for every batch. Across the Tasman? See our guide to soap making supplies in New Zealand.',
+        text: 'Run your recipe through a lye calculator before you order, so you buy the right amount of caustic soda for every batch. Across the Tasman? See our guide to soap making supplies in New Zealand. Shopping in another country? See where to buy lye worldwide.',
         link: { href: '/lye-calculator/', label: 'Open the free soap calculator' }
       },
       {
@@ -1239,7 +1239,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Work out how much you need first',
-        text: 'Run your recipe through a lye calculator before you buy, so you know exactly how much caustic soda each batch needs. Buying from Australia instead? See our guide to soap making supplies in Australia.',
+        text: 'Run your recipe through a lye calculator before you buy, so you know exactly how much caustic soda each batch needs. Buying from Australia instead? See our guide to soap making supplies in Australia. Elsewhere? See where to buy lye in your country.',
         link: { href: '/lye-calculator/', label: 'Open the free soap calculator' }
       },
       {
@@ -1382,6 +1382,7 @@ export const posts: Post[] = [
     ],
     faqs: [
       { q: 'What is lather in soap?', a: 'Lather is the foam made when soap molecules trap tiny pockets of air in water as you rub the bar.' },
+      { q: 'What does soap lather mean?', a: 'Soap lather means the foam a bar makes with water. Soap makers describe it as bubbly (big, quick bubbles) or creamy (small, dense, longer-lasting bubbles).' },
       { q: 'What makes soap lather more?', a: 'Oils like coconut, palm kernel and babassu give big bubbles, castor oil stabilises them, and a little sugar in the water can boost lather. Soft water helps too.' },
       { q: 'Why does my handmade soap not lather?', a: 'Common reasons are a recipe high in soft oils like olive, hard water, a very high superfat, lots of salt, or soap that has not cured long enough.' },
       { q: 'Does more lather mean the soap cleans better?', a: 'No. Lather is mostly about feel. Low-lather soaps such as castile still clean well.' }
@@ -1554,6 +1555,74 @@ export const posts: Post[] = [
       { q: 'What should go in a soap gift set?', a: 'Usually three bars that go together by theme, scent or colour, plus one small extra such as a soap dish or cotton bag.' },
       { q: 'How do I price a soap gift set?', a: 'Add the cost of every bar, the extras, the packaging and your assembly time, then add your margin.' },
       { q: 'Do soaps in a gift set need labels?', a: 'Yes. Each bar still needs the labelling your country requires, even inside a gift box.' }
+    ]
+  },
+  {
+    slug: 'where-to-buy-lye',
+    title: 'Where to Buy Lye for Soap Making: Ireland, UK, US, Canada, Australia and NZ',
+    description: 'Where soap makers buy lye (sodium hydroxide or caustic soda) in Ireland, the UK, the US, Canada, Australia and New Zealand, what to check on the label, and why it ships differently.',
+    date: '2026-11-28',
+    readTime: '6 min read',
+    category: 'Supplies',
+    sections: [
+      { text: 'Lye, caustic soda and sodium hydroxide (NaOH) are the same thing. The name changes by country, and so do the places that sell it. This guide covers where soap makers buy it, what to check before you pay, and why some sellers will not post it to you.' },
+      {
+        heading: 'Quick answers',
+        items: [
+          'For bar soap you need sodium hydroxide (NaOH). Liquid soap uses potassium hydroxide (KOH) instead.',
+          'Buy it from a soap supplier where you can. Hardware or farm-shop caustic soda only works if the label or safety data sheet says pure sodium hydroxide with nothing added.',
+          'Sodium hydroxide is a dangerous good for transport (UN1823), so many sellers limit where they ship it or add a surcharge. Check delivery before you order.'
+        ]
+      },
+      {
+        heading: '1. What to check before you buy',
+        items: [
+          'The label or safety data sheet lists sodium hydroxide only, about 98–99%+ pure. Soap suppliers often sell it as food grade or for soap making.',
+          'Never use drain-cleaner gels or blends. If other ingredients are listed, it is not for soap.',
+          'Buy it sealed and keep it sealed. Lye pulls moisture from the air, and damp beads weigh wrong.',
+          'Beads, flakes and powder all work. Weigh by grams, never by volume.'
+        ]
+      },
+      {
+        heading: '2. Ireland',
+        text: 'Irish hardware shops, farm stores and online retailers sell caustic soda, mostly as a drain and surface cleaner. Some of these products work for soap, but only if the label or safety data sheet says pure sodium hydroxide. UK soap suppliers also sell it, but sodium hydroxide is a dangerous good for transport and some UK sellers restrict which destinations they send it to, so confirm they ship caustic soda to Ireland before you build a basket around it.',
+        shop: { label: 'Search sodium hydroxide for soap making on Amazon', query: 'sodium hydroxide soap making' }
+      },
+      {
+        heading: '3. United Kingdom',
+        text: 'UK soap suppliers sell sodium hydroxide labelled for soap making. The Soap Kitchen and Supplies for Candles both list it in 1kg and 25kg sizes, and The Soapery sells a 1kg pack. Bulk 25kg bags can take longer or have extra shipping restrictions, so order early if you need a lot for the Christmas rush.'
+      },
+      {
+        heading: '4. United States',
+        text: 'In the US it is sold as lye. Dedicated soap and lye sellers include Essential Depot, Bramble Berry, Certified Lye and Bulk Apothecary. Essential Depot says its food-grade lye is made in the USA. Bulk Apothecary says its lye meets Food Chemicals Codex specifications and that it keeps records of who it sells to. Some soap makers report buying lye at farm and hardware stores in a pinch; the same rule applies: pure sodium hydroxide on the label, nothing else.'
+      },
+      {
+        heading: '5. Canada',
+        text: 'Canadian soap suppliers sell sodium hydroxide but ship it under dangerous-goods rules. Voyageur Soap & Candle says it ships sodium hydroxide only within Canada, by ground courier, with a dangerous-goods surcharge. Soap & More says it does not ship lye outside Canada and that its 25kg bags are pick-up only. Selling what you make? See our guide to selling soap in Canada.'
+      },
+      {
+        heading: '6. Australia and New Zealand',
+        text: 'In both countries it is usually sold as caustic soda, and big overseas suppliers often will not send it. We have a separate guide for each country covering local suppliers and what to look for: soap making supplies in Australia and soap making supplies in New Zealand.',
+        link: { href: '/blog/soap-making-supplies-australia/', label: 'Read: soap making supplies in Australia' }
+      },
+      {
+        heading: 'Work out how much you need first',
+        text: 'Run your recipe through a lye calculator before you order, so you know exactly how much lye each batch needs and do not overbuy something that has to be stored carefully. New to soap? Start with our cold process soap beginners guide.',
+        link: { href: '/lye-calculator/', label: 'Open the free soap calculator' }
+      },
+      {
+        heading: 'Join LatherForge',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place, so you can see when your lye is running low. Sign up by 27 December 2026 to get 3 months free on the Craft Pack (14 days free after that), with no card needed to start.',
+        link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
+      },
+      { text: 'Information only. Not professional or safety advice. Supplier details come from each business’s own website or are marked as personal reports; shipping rules and stock change, so check current details before you buy. Always follow lye safety guidance: goggles, gloves, good ventilation, keep it away from children and pets, and add lye to water, never water to lye.' }
+    ],
+    faqs: [
+      { q: 'Is caustic soda the same as lye?', a: 'Yes. Caustic soda, lye and sodium hydroxide (NaOH) are the same chemical. US makers usually say lye; Ireland, the UK, Australia and New Zealand usually say caustic soda.' },
+      { q: 'Can I use hardware-store caustic soda to make soap?', a: 'Only if the label or safety data sheet says pure sodium hydroxide (about 98–99%+) with nothing added. Never use drain-cleaner gels or blends.' },
+      { q: 'Why will some suppliers not ship lye to me?', a: 'Sodium hydroxide is classed as a dangerous good for transport (UN1823). Many sellers limit where they ship it, use ground couriers only, add a surcharge or offer pick-up only.' },
+      { q: 'What lye do I need for liquid soap?', a: 'Liquid soap uses potassium hydroxide (KOH), not sodium hydroxide. Sodium hydroxide makes hard bar soap.' },
+      { q: 'How should I store lye?', a: 'Keep it in its sealed, labelled container, somewhere dry and out of reach of children and pets. Lye absorbs moisture from the air, which makes it clump and weigh inaccurately.' }
     ]
   }
 
