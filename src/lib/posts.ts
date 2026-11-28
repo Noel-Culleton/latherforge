@@ -1322,7 +1322,7 @@ export const posts: Post[] = [
   },
   {
     slug: 'what-is-lather-in-soap',
-    title: 'What Is Lather in Soap? Why Some Bars Foam More',
+    title: 'Soap Lather: What It Is, What Makes Soap Lather and How to Get More',
     description: 'Big bubbles or creamy lather? See which oils make soap lather, why hard water kills it, and how to tweak a handmade soap recipe for more foam.',
     date: '2026-11-09',
     readTime: '5 min read',
@@ -1383,8 +1383,10 @@ export const posts: Post[] = [
     faqs: [
       { q: 'What is lather in soap?', a: 'Lather is the foam made when soap molecules trap tiny pockets of air in water as you rub the bar.' },
       { q: 'What does soap lather mean?', a: 'Soap lather means the foam a bar makes with water. Soap makers describe it as bubbly (big, quick bubbles) or creamy (small, dense, longer-lasting bubbles).' },
-      { q: 'What makes soap lather more?', a: 'Oils like coconut, palm kernel and babassu give big bubbles, castor oil stabilises them, and a little sugar in the water can boost lather. Soft water helps too.' },
+      { q: 'What can I add to soap to make it lather?', a: 'Oils like coconut, palm kernel and babassu give big bubbles, castor oil stabilises them, and a little sugar in the water can boost lather. Soft water helps too.' },
       { q: 'Why does my handmade soap not lather?', a: 'Common reasons are a recipe high in soft oils like olive, hard water, a very high superfat, lots of salt, or soap that has not cured long enough.' },
+      { q: 'Why doesn’t my soap lather anymore?', a: 'Hard water is the usual reason: its minerals react with soap and form scum instead of bubbles. With handmade soap, a recipe high in soft oils, a very high superfat or a bar that has not cured long enough can also give weak lather.' },
+      { q: 'Does soft water help soap lather?', a: 'Yes. Soft water has fewer minerals to react with the soap, so the same bar makes more lather in soft water than in hard water.' },
       { q: 'Does more lather mean the soap cleans better?', a: 'No. Lather is mostly about feel. Low-lather soaps such as castile still clean well.' }
     ]
   },
