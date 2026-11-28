@@ -1,10 +1,15 @@
 'use client'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { track } from '@vercel/analytics'
 import { OILS, calculateLye, type OilEntry } from '@/lib/soap'
 import type { LyeType, Method } from '@/lib/soap'
 
 // Built on the server from reviewed recipes only (see page.tsx). This component must
 // not import '@/lib/recipes', or every draft recipe would ship to the browser.
+// The 3-months-free offer is for sign-ups by 27 December 2026 (keep in step with
+// src/app/early-access/page.tsx and src/components/WaitlistSignup.tsx).
+const EARLY_OFFER_ENDS = Date.UTC(2026, 11, 28) // 28 Dec 2026 00:00 UTC = midnight Irish time
+
 export type RecipePreset = { slug: string; lyeType: LyeType; method: Method; superfat: number; oils: OilEntry[] }
 
 export default function LyeCalculatorClient({ presets }: { presets: RecipePreset[] }) {
@@ -15,6 +20,8 @@ export default function LyeCalculatorClient({ presets }: { presets: RecipePreset
   const [oils, setOils] = useState<OilEntry[]>([{ oil: 'Olive Oil', weight: '' }, { oil: 'Coconut Oil (76°)', weight: '' }])
   const [results, setResults] = useState<{ lye: number; water: number; totalOil: number } | null>(null)
   const [error, setError] = useState('')
+  const resultsRef = useRef<HTMLDivElement>(null)
+  const earlyOfferOpen = Date.now() < EARLY_OFFER_ENDS
 
   // Prefill from a recipe page link: /lye-calculator/?recipe=<slug>
   useEffect(() => {
@@ -38,6 +45,9 @@ export default function LyeCalculatorClient({ presets }: { presets: RecipePreset
     const r = calculateLye(oils, lyeType, superfat)
     if (!r) { setError('Please enter at least one oil weight.'); return }
     setResults(r)
+    track('lye_calculated')
+    // On phones the result sits below the form, so bring it (and the sign-up box) into view.
+    if (window.innerWidth <= 640) setTimeout(() => resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50)
   }
 
   const reset = () => { setOils([{ oil: 'Olive Oil', weight: '' }, { oil: 'Coconut Oil (76°)', weight: '' }]); setResults(null); setError('') }
@@ -170,7 +180,7 @@ export default function LyeCalculatorClient({ presets }: { presets: RecipePreset
           </div>
 
           {/* RIGHT — RESULTS */}
-          <div>
+          <div ref={resultsRef}>
             <div style={{
               background: results ? '#3E2820' : '#F0EAE0',
               border: `1px solid ${results ? '#3E2820' : '#E8DFD0'}`,
@@ -229,19 +239,22 @@ export default function LyeCalculatorClient({ presets }: { presets: RecipePreset
 
             {results && (
               <div style={{ marginTop: '1.5rem', background: '#EBF2EC', border: '1px solid #C5D8C7', padding: '1.25rem' }}>
-                <p style={{ fontSize: '0.8rem', fontWeight: 600, color: '#4A7A4E', marginBottom: '0.4rem' }}>
-                  Want to save this recipe?
+                <p style={{ fontSize: '0.95rem', fontWeight: 600, color: '#3E2820', marginBottom: '0.4rem' }}>
+                  Your lye is calculated. Want to save this recipe?
                 </p>
-                <p style={{ fontSize: '0.8rem', color: '#5C7A5E', lineHeight: 1.6, marginBottom: '0.75rem' }}>
-                  LatherForge saves all your recipes, tracks batches and manages your full soap business.
+                <p style={{ fontSize: '0.85rem', color: '#5C7A5E', lineHeight: 1.6, marginBottom: '0.75rem' }}>
+                  LatherForge keeps your recipes, batches and cost per bar in one place. Launching January 2027.{' '}
+                  {earlyOfferOpen
+                    ? <strong style={{ color: '#3E2820' }}>Sign up by 27 December 2026 for 3 months free on the Craft Pack. No card needed.</strong>
+                    : <strong style={{ color: '#3E2820' }}>Sign up for 14 days free when we launch. No card needed.</strong>}
                 </p>
-                <a href="/early-access" style={{
+                <a href="/early-access/" onClick={() => track('calc_result_signup_click')} style={{
                   display: 'block', textAlign: 'center', background: '#5C3D2E',
                   color: '#F5EDD6', fontFamily: 'Jost, sans-serif', fontWeight: 600,
-                  fontSize: '0.8rem', letterSpacing: '0.06em', textTransform: 'uppercase',
-                  padding: '0.7rem', textDecoration: 'none'
+                  fontSize: '0.85rem', letterSpacing: '0.06em', textTransform: 'uppercase',
+                  padding: '0.8rem', textDecoration: 'none'
                 }}>
-                  Register for Early Access
+                  {earlyOfferOpen ? 'Get 3 months free' : 'Get early access'}
                 </a>
               </div>
             )}
