@@ -1,0 +1,21 @@
+# LatherForge
+
+> Business software for handmade soap makers.
+
+## Plans
+
+LatherForge has three paid plans with monthly billing only:
+- Craft Pack: EUR 29/month. Everything a serious soap maker needs to run the business behind their soap.
+- Business Pack: EUR 49/month. For growing soap brands: labels, costing and Lyla AI working harder for you.
+- Studio: EUR 89/month. For wholesale, multi-channel sellers and small teams.
+
+Founder offer: the first 300 makers get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan to continue.
+
+## Website tools
+
+The Soap Calculator and Etsy Pricing Calculator are free website tools with no signup. They are separate from the paid plans.
+
+- [Pricing](https://latherforge.com/#pricing)
+- [Join](https://latherforge.com/early-access/)
+- [Free Soap Calculator](https://latherforge.com/lye-calculator/)
+- [Etsy Pricing Calculator](https://latherforge.com/etsy-pricing-calculator/)
