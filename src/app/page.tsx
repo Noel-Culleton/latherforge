@@ -63,12 +63,6 @@ const schema = {
       "offers": [
         {
           "@type": "Offer",
-          "name": "Starter",
-          "price": "0",
-          "priceCurrency": "EUR"
-        },
-        {
-          "@type": "Offer",
           "name": "Craft Pack",
           "price": "29",
           "priceCurrency": "EUR"
@@ -111,7 +105,7 @@ const schema = {
           "name": "When does LatherForge launch?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. Everyone who joins the waitlist by 27 December 2026 gets 3 months free on the Craft Pack, with no card needed to start; after your free period, you add payment details and choose a plan to keep using it."
+            "text": "LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 makers get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue."
           }
         },
         {
@@ -119,7 +113,7 @@ const schema = {
           "name": "How much does LatherForge cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Starter is free. The Craft Pack is €29 a month and covers everything a serious soap maker needs. The Business Pack (€49 a month) and Studio (€89 a month) are for growing brands, multi-channel sellers and small teams."
+            "text": "LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 makers get 3 months of Craft Pack free. No card needed to join."
           }
         },
         {
@@ -193,7 +187,7 @@ export default function HomePage() {
               LatherForge runs the business behind your soap — batches, cure dates, true cost per bar and compliance records in one dashboard. Priced for makers, not manufacturers.
             </p>
             <p className="note">
-              {"Live 1 January 2027. Join by 27 December 2026 to get "}
+              {"Live 1 January 2027. The first 300 makers get "}
               <strong>
                  3 months free on the Craft Pack
               </strong>
@@ -361,27 +355,13 @@ export default function HomePage() {
               One system. One login. One fair price.
             </h2>
             <p>
-              Business-software control at a maker's price. Start free, step up when the orders get real.
+              Business-software control at a maker's price. Try it free as a founder, then choose the plan that fits your business.
             </p>
             <p style={{"fontFamily": "'Cormorant Garamond', Georgia, serif", "fontStyle": "italic", "fontSize": "1.5rem", "lineHeight": 1.35, "marginTop": "20px", "color": "var(--w)", "borderLeft": "3px solid var(--g)", "paddingLeft": "16px"}}>
               Every Craft Pack should be worth more than its €29. If it isn't, we haven't done our job.
             </p>
           </div>
           <div className="pgrid">
-            <div className="p">
-              <h3>
-                Starter
-              </h3>
-              <p className="amt">
-                Free
-              </p>
-              <p>
-                Get organised. Recipes, first batches and cure dates out of the notebook.
-              </p>
-              <Link href="/early-access/" className="btn">
-                Start free at launch
-              </Link>
-            </div>
             <div className="p hot">
               <span className="tag">
                 Most makers start here
@@ -404,22 +384,36 @@ export default function HomePage() {
             </div>
             <div className="p">
               <h3>
-                Business Pack & Studio
+                Business Pack
               </h3>
               <p className="amt">
-                {"€49 · €89 "}
+                {"€49 "}
                 <small>
                   /month
                 </small>
               </p>
               <p>
-                For growing artisan brands, multi-channel sellers and small teams.
+                For growing soap brands: labels, costing and Lyla AI working harder for you.
               </p>
               <Link href="/early-access/" className="btn">
-                Get launch access
+                Get Business Pack
+              </Link>
+            </div>
+            <div className="p">
+              <h3>Studio</h3>
+              <p className="amt">
+                {"€89 "}
+                <small>/month</small>
+              </p>
+              <p>For wholesale, multi-channel sellers and small teams.</p>
+              <Link href="/early-access/" className="btn">
+                Get Studio
               </Link>
             </div>
           </div>
+          <p style={{ marginTop: '24px', lineHeight: 1.65 }}>
+            Founder offer: the first 300 makers get 3 months of Craft Pack free. No card needed to join.
+          </p>
         </div>
       </section>
       <section className="sec" style={{"background": "radial-gradient(120% 90% at 20% 0%, #3A2A1F 0%, var(--wd) 70%)", "color": "var(--c)"}}>
@@ -440,10 +434,10 @@ export default function HomePage() {
                 01
               </p>
               <h3 style={{"color": "#fff"}}>
-                Start free.
+                Try Craft Pack as a founder.
               </h3>
               <p style={{"color": "#D8C9B3", "lineHeight": 1.65}}>
-                Starter costs nothing, and the soap and Etsy pricing calculators need no signup.
+                The first 300 makers get 3 months of Craft Pack free. The soap and Etsy pricing calculators remain free tools with no signup.
               </p>
             </div>
             <div className="f">
@@ -507,7 +501,7 @@ export default function HomePage() {
               When does LatherForge launch?
             </summary>
             <p>
-              LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. Everyone who joins the waitlist by 27 December 2026 gets 3 months free on the Craft Pack, with no card needed to start; after your free period, you add payment details and choose a plan to keep using it.
+              LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 makers get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue.
             </p>
           </details>
           <details>
@@ -515,7 +509,7 @@ export default function HomePage() {
               How much does LatherForge cost?
             </summary>
             <p>
-              Starter is free. The Craft Pack is €29 a month and covers everything a serious soap maker needs. The Business Pack (€49 a month) and Studio (€89 a month) are for growing brands, multi-channel sellers and small teams.
+              LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 makers get 3 months of Craft Pack free. No card needed to join.
             </p>
           </details>
           <details>
@@ -563,7 +557,7 @@ export default function HomePage() {
             Stop running a real business on scrap paper.
           </h2>
           <p>
-            Live 1 January 2027. Join by 27 December 2026 to get 3 months free on the Craft Pack, no card needed to start.
+            Live 1 January 2027. The first 300 makers get 3 months of Craft Pack free. No card needed to join.
           </p>
           <Link href="/early-access/" className="btn">
             Get launch access
