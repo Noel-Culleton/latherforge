@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Image from 'next/image'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import AppPreview from '@/components/AppPreview'
@@ -208,7 +209,7 @@ export default function HomePage() {
               </em>
             </h1>
             <p className="lede">
-              LatherForge runs the business behind your soap — batches, cure dates, true cost per bar and compliance records in one dashboard. Priced for makers, not manufacturers.
+              LatherForge runs the business behind your soap. Keep track of batches, cure dates and cost per bar, then make product content using a photo of your own soap. Priced for makers, not manufacturers.
             </p>
             <p className="note">
               {"Live 1 January 2027. The first 300 makers who sign up by 31 March 2027 get "}
@@ -232,6 +233,45 @@ export default function HomePage() {
           <div style={{ minWidth: 0 }}>
             <p className="kick" style={{ marginBottom: '14px', fontSize: '1.17rem' }}>ON YOUR PHONE OR DESKTOP</p>
             <AppPreview priority />
+          </div>
+        </div>
+      </section>
+      <section className="sec" id="marketing" style={{ background: '#F6F1E8' }}>
+        <div className="wrap">
+          <div className="head">
+            <p className="kick">
+              Made for makers who also have to market
+            </p>
+            <h2>
+              From your recipe to your next product post
+            </h2>
+            <p>
+              Keep your soap records in one place. Then use a photo of your real soap to make a label preview, styled images and a short video under your own brand.
+            </p>
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '32px', alignItems: 'center', marginTop: '28px' }}>
+            <div>
+              <ul className="ticks">
+                <li>Design a label from your saved recipe.</li>
+                <li>Preview it on a photo of your own soap.</li>
+                <li>Make styled photos and 15-second Shorts using your real soap photo.</li>
+                <li>Post now or schedule to your connected accounts. The maker checks and approves each post.</li>
+              </ul>
+              <p style={{ marginTop: '18px', lineHeight: 1.65 }}>
+                Labels and photo mock-ups are in Craft Pack. Ongoing styled photos, Shorts and social posting are in Business Pack and Studio.
+              </p>
+              <p style={{ marginTop: '10px', lineHeight: 1.65 }}>
+                Every maker also gets a one-time free starter pack to try them: 5 Shorts, 5 styled photo requests and 10 video lines.
+              </p>
+              <div className="ctas" style={{ marginTop: '22px' }}>
+                <Link href="/soap-marketing-tools/" className="btn">
+                  See the marketing tools
+                </Link>
+              </div>
+            </div>
+            <Link href="/soap-marketing-tools/" aria-label="See the marketing tools" style={{ minWidth: 0 }}>
+              <Image src="/images/latherforge-marketing-hub.jpg" width={1462} height={700} alt="The LatherForge Marketing screen: steps from designing a label to posting to your socials." sizes="(max-width: 1000px) 100vw, 560px" style={{ display: 'block', width: '100%', height: 'auto', borderRadius: '12px', border: '1px solid #E8DFD0', boxShadow: '0 12px 30px rgba(62,40,32,0.12)' }} />
+            </Link>
           </div>
         </div>
       </section>

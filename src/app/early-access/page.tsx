@@ -46,7 +46,7 @@ export default function EarlyAccessPage() {
               <em style={{ color: '#C9A84C', fontStyle: 'italic' }}>and costs together</em>
             </h1>
             <p style={{ color: '#C9B49A', maxWidth: '500px', margin: '0 auto', fontSize: '1.05rem', lineHeight: 1.75, fontWeight: 300 }}>
-              LatherForge helps soap makers manage recipes, track batches and know the cost of every bar. Join now and we’ll email you when it opens on 1 January 2027.
+              LatherForge helps soap makers manage recipes, track batches and know the cost of every bar. From recipe and batch records to labels, product photos and Shorts, LatherForge helps you make and present your soap in one place. Join now and we’ll email you when it opens on 1 January 2027.
             </p>
           </div>
         </section>

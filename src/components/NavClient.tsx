@@ -23,6 +23,7 @@ export default function NavClient({ hasRecipes }: { hasRecipes: boolean }) {
           <div style={{ display: 'flex', alignItems: 'center', gap: '1.1rem' }} className="desktop-nav">
             <Link href="/lye-calculator" style={{ fontSize: '0.85rem', fontWeight: 500, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#7A6E62' }}>Free Soap Calculator</Link>
             <Link href="/etsy-pricing-calculator/" style={{ fontSize: '0.85rem', fontWeight: 500, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#7A6E62' }}>Etsy Pricing</Link>
+            <Link href="/soap-marketing-tools/" style={{ fontSize: '0.85rem', fontWeight: 500, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#7A6E62' }}>Marketing Tools</Link>
             {hasRecipes && <Link href="/soap-recipes/" style={{ fontSize: '0.85rem', fontWeight: 500, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#7A6E62' }}>Recipes</Link>}
             <Link href="/blog/soap-making-tools/" style={{ fontSize: '0.85rem', fontWeight: 500, color: '#7A6E62' }}>Equipment</Link>
             <Link href="/blog" style={{ fontSize: '0.85rem', fontWeight: 500, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#7A6E62' }}>Blog</Link>
@@ -42,6 +43,7 @@ export default function NavClient({ hasRecipes }: { hasRecipes: boolean }) {
           <div style={{ background: 'var(--cream)', borderTop: '1px solid #E8DFD0', padding: '1.5rem 2rem', display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
             <Link href="/lye-calculator" onClick={() => setOpen(false)} style={{ fontSize: '0.9rem', fontWeight: 500, color: '#5C3D2E' }}>Free Soap Calculator</Link>
             <Link href="/etsy-pricing-calculator/" onClick={() => setOpen(false)} style={{ fontSize: '0.9rem', fontWeight: 500, color: '#5C3D2E' }}>Etsy Pricing Calculator</Link>
+            <Link href="/soap-marketing-tools/" onClick={() => setOpen(false)} style={{ fontSize: '0.9rem', fontWeight: 500, color: '#5C3D2E' }}>Marketing Tools</Link>
             {hasRecipes && <Link href="/soap-recipes/" onClick={() => setOpen(false)} style={{ fontSize: '0.9rem', fontWeight: 500, color: '#5C3D2E' }}>Recipes</Link>}
             <Link href="/sap-values/" onClick={() => setOpen(false)} style={{ fontSize: '0.9rem', fontWeight: 500, color: '#5C3D2E' }}>SAP Value Chart</Link>
             <Link href="/blog/soap-making-tools/" onClick={() => setOpen(false)} style={{ fontSize: '0.9rem', fontWeight: 500, color: '#5C3D2E' }}>Shop Soap Equipment</Link>

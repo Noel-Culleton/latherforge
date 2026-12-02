@@ -87,7 +87,7 @@ export default function SoapMarketingToolsPage() {
               </nav>
               <p style={{ fontSize: '0.75rem', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#7A9E7E', marginBottom: '0.6rem' }}>Marketing tools</p>
               <h1 style={{ fontSize: 'clamp(2rem, 5vw, 3rem)', color: '#3E2820', marginBottom: '1rem', lineHeight: 1.15 }}>
-                From recipe to label to a Short people stop scrolling for
+                From your recipe to your next product post
               </h1>
               <p style={{ color: '#3E2820', lineHeight: 1.6, fontSize: '1.08rem', marginBottom: '1.5rem' }}>
                 You already did the hard part: you made the soap. LatherForge turns the recipe you saved into a label, a mock-up on your own photo, styled promo photos and a 15-second video, then posts it to your socials. One place, no design app, no editing app.
