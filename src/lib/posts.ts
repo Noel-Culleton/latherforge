@@ -636,7 +636,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Track Every Batch in LatherForge',
-        text: "Most of these problems are solved by knowing exactly what you did last time. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.",
+        text: "Most of these problems are solved by knowing exactly what you did last time. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.",
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       {
@@ -704,7 +704,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'One More Tool: Somewhere to Keep Your Records',
-        text: "Paper works (try our free printable batch journal). If you would rather keep it digital, LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.",
+        text: "Paper works (try our free printable batch journal). If you would rather keep it digital, LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.",
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always follow lye safety guidance and keep lye away from children and pets.' }
@@ -759,7 +759,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Cost Your Oils Properly',
-        text: "Oil prices change, and so does your real cost per bar. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.",
+        text: "Oil prices change, and so does your real cost per bar. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.",
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Always run your recipe through a soap calculator and follow lye safety guidance.' }
@@ -816,7 +816,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Keep Your Fragrance Records Together',
-        text: "Every fragrance change is a new formula, with its own allergens and records. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.",
+        text: "Every fragrance change is a new formula, with its own allergens and records. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.",
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional, legal or medical advice. Some essential oils are not suitable for everyone; follow your supplier’s safety guidance.' }
@@ -914,8 +914,8 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you know exactly what worked and what each bar costs. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.',
-        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: 3 months free on the Craft Pack for the first 300 makers who sign up by 31 March 2027' }
+        text: 'LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you know exactly what worked and what each bar costs. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.',
+        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: 3 months free on the Craft Pack for the first 300 makers who sign up by 27 December 2026' }
       },
       { text: 'Information only. Recommendations are based on the published reviews and soap maker forums named above, not our own lab testing. Prices and models change, so check current details and reviews on Amazon before you buy. Always follow lye safety guidance.' }
     ],
@@ -1022,8 +1022,8 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for soap makers, launching on 1 January 2027. It keeps your recipes, batches, stock and true cost per bar in one place. Candle tools are not part of the January launch, so if you make soap too, this is for you: the first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.',
-        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: 3 months free on the Craft Pack for the first 300 makers who sign up by 31 March 2027' }
+        text: 'LatherForge is our own app for soap makers, launching on 1 January 2027. It keeps your recipes, batches, stock and true cost per bar in one place. Candle tools are not part of the January launch, so if you make soap too, this is for you: the first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.',
+        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: 3 months free on the Craft Pack for the first 300 makers who sign up by 27 December 2026' }
       },
       { text: 'Information only. Picks are based on the published reviews, ratings and search results named above, not our own testing. Prices, contents and availability change; check current details and reviews before you buy. Follow the kit instructions and candle safety guidance.' }
     ],
@@ -1184,7 +1184,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or safety advice. Supplier details come from each business’s own description or are marked as personal reports; check current details before you buy. Always follow lye safety guidance: goggles, gloves, and caustic soda into water, never water into caustic soda.' }
@@ -1244,7 +1244,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or safety advice. Seller details come from each seller’s own product page; prices, stock and delivery change, so check before you buy. Always follow lye safety guidance.' }
@@ -1308,7 +1308,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not legal or professional advice. Based on Health Canada’s published guidance; rules change, so check Health Canada’s cosmetics pages before you sell. Always follow lye safety guidance when making soap.' }
@@ -1375,7 +1375,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always follow lye safety guidance: goggles, gloves, and lye into water, never water into lye.' }
@@ -1431,7 +1431,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always run your own recipe through a lye calculator and follow lye safety guidance.' }
@@ -1488,7 +1488,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional advice. Always follow lye safety guidance: goggles, gloves, and lye into water, never water into lye.' }
@@ -1548,7 +1548,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not legal or professional advice. Labelling and safety rules depend on where you sell.' }
@@ -1614,7 +1614,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place, so you can see when your lye is running low. The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack (after that, new makers get a 14-day free trial), with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place, so you can see when your lye is running low. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack (after that, new makers get a 14-day free trial), with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or safety advice. Supplier details come from each business’s own website or are marked as personal reports; shipping rules and stock change, so check current details before you buy. Always follow lye safety guidance: goggles, gloves, good ventilation, keep it away from children and pets, and add lye to water, never water to lye.' }

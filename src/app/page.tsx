@@ -106,7 +106,7 @@ const schema = {
           "name": "When does LatherForge launch?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue."
+            "text": "LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue."
           }
         },
         {
@@ -114,7 +114,7 @@ const schema = {
           "name": "How much does LatherForge cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. No card needed to join."
+            "text": "LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join."
           }
         },
         {
@@ -212,7 +212,7 @@ export default function HomePage() {
               LatherForge runs the business behind your soap. Keep track of batches, cure dates and cost per bar, then make product content using a photo of your own soap. Priced for makers, not manufacturers.
             </p>
             <p className="note">
-              {"Live 1 January 2027. The first 300 makers who sign up by 31 March 2027 get "}
+              {"Live 1 January 2027. The first 300 makers who sign up by 27 December 2026 get "}
               <strong>
                  3 months free on the Craft Pack
               </strong>
@@ -479,7 +479,7 @@ export default function HomePage() {
             Try Craft Pack free for 14 days, no card needed. Every maker also gets a one-time free starter pack: 5 promo Shorts, 5 styled photo requests and 10 video lines. On Business Pack or Studio, a €20 top-up adds 10 Shorts, 10 photo requests and 60 video lines, and anything unused carries forward for 60 days.
           </p>
           <p style={{ marginTop: '12px', lineHeight: 1.65 }}>
-            Founder offer: the first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. No card needed to join.
+            Founder offer: the first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join.
           </p>
         </div>
       </section>
@@ -504,7 +504,7 @@ export default function HomePage() {
                 Try Craft Pack as a founder.
               </h3>
               <p style={{"color": "#D8C9B3", "lineHeight": 1.65}}>
-                The first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. The soap and Etsy pricing calculators remain free tools with no signup.
+                The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. The soap and Etsy pricing calculators remain free tools with no signup.
               </p>
             </div>
             <div className="f">
@@ -568,7 +568,7 @@ export default function HomePage() {
               When does LatherForge launch?
             </summary>
             <p>
-              LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue.
+              LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue.
             </p>
           </details>
           <details>
@@ -576,7 +576,7 @@ export default function HomePage() {
               How much does LatherForge cost?
             </summary>
             <p>
-              LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. No card needed to join.
+              LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join.
             </p>
           </details>
           <details>
@@ -648,7 +648,7 @@ export default function HomePage() {
             Stop running a real business on scrap paper.
           </h2>
           <p>
-            Live 1 January 2027. The first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. No card needed to join.
+            Live 1 January 2027. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join.
           </p>
           <Link href="/early-access/" className="btn">
             Get launch access
