@@ -6,7 +6,7 @@ import AppPreview from '@/components/AppPreview'
 
 export const metadata: Metadata = {
   title: 'Get 3 Months Free — LatherForge Early Access',
-  description: 'Be among the first to access LatherForge — the AI-powered business platform for handmade soap makers. Launching January 2027. The first 300 makers get 3 months of Craft Pack free. No card needed to join.',
+  description: 'Be among the first to access LatherForge — the AI-powered business platform for handmade soap makers. Launching January 2027. The first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. No card needed to join.',
   alternates: { canonical: 'https://latherforge.com/early-access/' }
 }
 
@@ -61,7 +61,7 @@ export default function EarlyAccessPage() {
                   Join LatherForge
                 </h2>
                 <p style={{ color: '#7A6E62', lineHeight: 1.7 }}>
-                  Leave your details below to join the launch list. Founder offer: the first 300 makers get 3 months of Craft Pack free. No card needed to join.
+                  Leave your details below to join the launch list. Founder offer: the first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. No card needed to join.
                 </p>
               </div>
 
@@ -78,7 +78,7 @@ export default function EarlyAccessPage() {
               </div>
 
               <p style={{ textAlign: 'center', marginTop: '1.25rem', fontSize: '0.8rem', color: '#9A8878' }}>
-                The first 300 makers get 3 months of Craft Pack free. No card needed to join. To continue after the founder period, choose Craft Pack (€29/month), Business Pack (€49/month) or Studio (€89/month) and add payment details. Nothing is charged unless you do.{' '}
+                The first 300 makers who sign up by 31 March 2027 get 3 months of Craft Pack free. No card needed to join. To continue after the founder period, choose Craft Pack (€29/month), Business Pack (€49/month) or Studio (€89/month) and add payment details. Nothing is charged unless you do.{' '}
                 No spam. No selling your data. Just a single email when we launch.{' '}
                 See our <Link href="/privacy/" style={{ color: '#7A6E62', textDecoration: 'underline' }}>privacy policy</Link>.
               </p>
@@ -96,7 +96,7 @@ export default function EarlyAccessPage() {
           <div className="container">
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem', textAlign: 'center' }}>
               {[
-                { icon: '🎁', title: '3 Months Free', desc: 'On the Craft Pack, for the first 300 makers. No card needed to join' },
+                { icon: '🎁', title: '3 Months Free', desc: 'On the Craft Pack, for the first 300 makers who sign up by 31 March 2027. No card needed to join' },
                 { icon: '💎', title: 'Founding Pricing', desc: 'Locked-in rate for life — never pay more than founding members' },
                 { icon: '🚀', title: 'Early Access', desc: 'Get in before the public launch in January 2027' },
                 { icon: '🗺️', title: 'Shape the Product', desc: 'Your feedback directly influences what we build next' }

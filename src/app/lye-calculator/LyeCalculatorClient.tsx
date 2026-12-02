@@ -6,7 +6,7 @@ import type { LyeType, Method } from '@/lib/soap'
 
 // Built on the server from reviewed recipes only (see page.tsx). This component must
 // not import '@/lib/recipes', or every draft recipe would ship to the browser.
-// The 3-months-free offer is for sign-ups by 27 December 2026 (keep in step with
+// The 3-months-free offer is for the first 300 makers who sign up by 31 March 2027 (keep in step with
 // src/app/early-access/page.tsx and src/components/WaitlistSignup.tsx).
 const EARLY_OFFER_ENDS = Date.UTC(2026, 11, 28) // 28 Dec 2026 00:00 UTC = midnight Irish time
 
@@ -245,7 +245,7 @@ export default function LyeCalculatorClient({ presets }: { presets: RecipePreset
                 <p style={{ fontSize: '0.85rem', color: '#5C7A5E', lineHeight: 1.6, marginBottom: '0.75rem' }}>
                   LatherForge keeps your recipes, batches and cost per bar in one place. Launching January 2027.{' '}
                   {earlyOfferOpen
-                    ? <strong style={{ color: '#3E2820' }}>Sign up by 27 December 2026 for 3 months free on the Craft Pack. No card needed.</strong>
+                    ? <strong style={{ color: '#3E2820' }}>The first 300 makers who sign up by 31 March 2027 get 3 months free on the Craft Pack. No card needed.</strong>
                     : <strong style={{ color: '#3E2820' }}>Sign up for 14 days free when we launch. No card needed.</strong>}
                 </p>
                 <a href="/early-access/" onClick={() => track('calc_result_signup_click')} style={{
