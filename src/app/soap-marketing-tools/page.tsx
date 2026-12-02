@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Image from 'next/image'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
@@ -95,6 +96,20 @@ export default function SoapMarketingToolsPage() {
               <p style={{ fontSize: '0.8rem', color: '#7A6E62', marginTop: '0.75rem' }}>Opens 1 January 2027. The first 300 makers get 3 months of Craft Pack free.</p>
             </div>
             <PhoneMock />
+          </div>
+        </section>
+
+        <section style={{ background: '#FAF7F2', padding: '3.5rem 0 0' }}>
+          <div className="container" style={{ maxWidth: '980px' }}>
+            <h2 style={H2}>A real look inside</h2>
+            <figure style={{ margin: 0 }}>
+              <a href="/images/latherforge-marketing-hub.jpg" target="_blank" rel="noopener noreferrer" aria-label="View the full-size LatherForge Marketing screen (opens in a new tab)">
+                <Image src="/images/latherforge-marketing-hub.jpg" width={1462} height={700} alt="The LatherForge Marketing screen: six steps from designing a label to posting to your socials, with your social accounts below." sizes="(max-width: 1000px) 100vw, 980px" style={{ display: 'block', width: '100%', height: 'auto', borderRadius: '12px', border: '1px solid #E8DFD0', boxShadow: '0 12px 30px rgba(62,40,32,0.12)' }} />
+              </a>
+              <figcaption style={{ fontSize: '0.85rem', color: '#7A6E62', lineHeight: 1.6, marginTop: '0.75rem' }}>
+                The Marketing screen in LatherForge, ahead of launch. Tap the image to enlarge.
+              </figcaption>
+            </figure>
           </div>
         </section>
 
