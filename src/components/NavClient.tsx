@@ -26,7 +26,7 @@ export default function NavClient({ hasRecipes }: { hasRecipes: boolean }) {
             {hasRecipes && <Link href="/soap-recipes/" style={{ fontSize: '0.85rem', fontWeight: 500, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#7A6E62' }}>Recipes</Link>}
             <Link href="/blog/soap-making-tools/" style={{ fontSize: '0.85rem', fontWeight: 500, color: '#7A6E62' }}>Equipment</Link>
             <Link href="/blog" style={{ fontSize: '0.85rem', fontWeight: 500, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#7A6E62' }}>Blog</Link>
-            <Link href="/early-access" className="btn-primary" style={{ padding: '0.65rem 1.5rem', fontSize: '0.8rem' }}>Get Early Access</Link>
+            <Link href="/early-access#join" className="btn-primary" style={{ padding: '0.65rem 1.5rem', fontSize: '0.8rem' }}>Get Early Access</Link>
           </div>
           <button onClick={() => setOpen(!open)} style={{ display: 'none', background: 'none', border: 'none', cursor: 'pointer', padding: '4px' }} className="mobile-menu-btn" aria-label="Menu">
             <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
@@ -46,7 +46,7 @@ export default function NavClient({ hasRecipes }: { hasRecipes: boolean }) {
             <Link href="/sap-values/" onClick={() => setOpen(false)} style={{ fontSize: '0.9rem', fontWeight: 500, color: '#5C3D2E' }}>SAP Value Chart</Link>
             <Link href="/blog/soap-making-tools/" onClick={() => setOpen(false)} style={{ fontSize: '0.9rem', fontWeight: 500, color: '#5C3D2E' }}>Shop Soap Equipment</Link>
             <Link href="/blog" onClick={() => setOpen(false)} style={{ fontSize: '0.9rem', fontWeight: 500, color: '#5C3D2E' }}>Blog</Link>
-            <Link href="/early-access" onClick={() => setOpen(false)} className="btn-primary" style={{ textAlign: 'center', padding: '0.85rem' }}>Get Early Access</Link>
+            <Link href="/early-access#join" onClick={() => setOpen(false)} className="btn-primary" style={{ textAlign: 'center', padding: '0.85rem' }}>Get Early Access</Link>
           </div>
         )}
       </nav>

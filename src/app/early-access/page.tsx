@@ -52,7 +52,7 @@ export default function EarlyAccessPage() {
         </section>
 
         {/* ZOHO FORM */}
-        <section style={{ background: '#FAF7F2', padding: '5rem 0' }}>
+        <section id="join" style={{ background: '#FAF7F2', padding: '5rem 0', scrollMarginTop: '90px' }}>
           <div className="container">
             <div className="signup-layout">
             <div style={{ minWidth: 0 }}>
