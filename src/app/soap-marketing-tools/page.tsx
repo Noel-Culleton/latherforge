@@ -93,7 +93,7 @@ export default function SoapMarketingToolsPage() {
                 You already did the hard part: you made the soap. LatherForge turns the recipe you saved into a label, a mock-up on your own photo, styled promo photos and a 15-second video, then posts it to your socials. One place, no design app, no editing app.
               </p>
               <Link href="/early-access#join" style={BTN}>Get early access</Link>
-              <p style={{ fontSize: '0.8rem', color: '#7A6E62', marginTop: '0.75rem' }}>Opens 1 January 2027. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months of Craft Pack free.</p>
+              <p style={{ fontSize: '0.8rem', color: '#7A6E62', marginTop: '0.75rem' }}>Opens 1 January 2027. The founder offer closed on 26 December. New members get a 14-day free trial.</p>
             </div>
             <PhoneMock />
           </div>
@@ -185,7 +185,7 @@ export default function SoapMarketingToolsPage() {
             <div style={{ ...CARD, marginTop: '2.5rem', textAlign: 'center' }}>
               <h2 style={{ fontSize: '1.5rem', color: '#3E2820', marginBottom: '0.5rem' }}>Be first in when it opens</h2>
               <p style={{ fontSize: '0.92rem', color: '#5C4A3A', lineHeight: 1.7, marginBottom: '1.25rem' }}>
-                Leave your details and we&apos;ll email you on launch day. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.
+                Leave your details and we&apos;ll email you on launch day. The founder offer closed on 26 December. New members get a 14-day free trial.
               </p>
               <Link href="/early-access#join" style={BTN}>Get early access</Link>
             </div>
