@@ -87,13 +87,13 @@ export default function SoapMarketingToolsPage() {
               </nav>
               <p style={{ fontSize: '0.75rem', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#7A9E7E', marginBottom: '0.6rem' }}>Marketing tools</p>
               <h1 style={{ fontSize: 'clamp(2rem, 5vw, 3rem)', color: '#3E2820', marginBottom: '1rem', lineHeight: 1.15 }}>
-                From recipe to label to a Short people stop scrolling for
+                From your recipe to your next product post
               </h1>
               <p style={{ color: '#3E2820', lineHeight: 1.6, fontSize: '1.08rem', marginBottom: '1.5rem' }}>
                 You already did the hard part: you made the soap. LatherForge turns the recipe you saved into a label, a mock-up on your own photo, styled promo photos and a 15-second video, then posts it to your socials. One place, no design app, no editing app.
               </p>
               <Link href="/early-access#join" style={BTN}>Get early access</Link>
-              <p style={{ fontSize: '0.8rem', color: '#7A6E62', marginTop: '0.75rem' }}>Opens 1 January 2027. The first 300 makers get 3 months of Craft Pack free.</p>
+              <p style={{ fontSize: '0.8rem', color: '#7A6E62', marginTop: '0.75rem' }}>Opens 1 January 2027. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free.</p>
             </div>
             <PhoneMock />
           </div>
@@ -184,7 +184,7 @@ export default function SoapMarketingToolsPage() {
             <div style={{ ...CARD, marginTop: '2.5rem', textAlign: 'center' }}>
               <h2 style={{ fontSize: '1.5rem', color: '#3E2820', marginBottom: '0.5rem' }}>Be first in when it opens</h2>
               <p style={{ fontSize: '0.92rem', color: '#5C4A3A', lineHeight: 1.7, marginBottom: '1.25rem' }}>
-                Leave your details and we&apos;ll email you on launch day. Sign up by 27 December 2026 to get 3 months free on the Craft Pack, with no card needed to start.
+                Leave your details and we&apos;ll email you on launch day. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.
               </p>
               <Link href="/early-access#join" style={BTN}>Get early access</Link>
             </div>
