@@ -106,7 +106,7 @@ const schema = {
           "name": "When does LatherForge launch?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue."
+            "text": "LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue."
           }
         },
         {
@@ -114,7 +114,7 @@ const schema = {
           "name": "How much does LatherForge cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join."
+            "text": "LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 people to sign up get 3 months of Craft Pack free, then €29/month to continue. The offer ends at midnight on 26 December 2026 (Irish time). No card needed to join."
           }
         },
         {
@@ -122,7 +122,23 @@ const schema = {
           "name": "Is there a free plan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. You can try Craft Pack free for 14 days with no card, and the soap and Etsy pricing calculators on latherforge.com stay free for everyone. When your free time ends without a plan, your account becomes read-only: you can still log in, view your records and export them."
+            "text": "No. The free lye calculator stays on the website. To keep adding or changing records after your trial or founder period, choose a paid plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do founders also get the 14-day trial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Founders get 3 months of Craft Pack free instead. There is no second trial afterwards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when my free period ends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you haven't started paying, your account becomes read-only. You can still log in, view your records and export them, but you can't add or change anything."
           }
         },
         {
@@ -130,15 +146,55 @@ const schema = {
           "name": "What is the free starter pack?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every maker gets 5 promo Shorts, 5 styled photo requests and 10 video lines once, on any plan including the free trial, to learn the marketing tools. You can make and download them; posting from LatherForge to your socials is part of Business Pack and Studio."
+            "text": "Every maker gets 5 Shorts, 5 styled photo requests and 10 video-line requests, once. Use them any time while your account is active. Craft Pack and trial users can make and download these. Posting through LatherForge needs Business Pack or Studio."
           }
         },
         {
           "@type": "Question",
-          "name": "What is a €20 top-up?",
+          "name": "Who can buy top-ups?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On Business Pack or Studio, a €20 top-up adds 10 Shorts, 10 styled photo requests and 60 video lines. You can buy another whenever you need it. Anything unused from your monthly allowance or a top-up carries forward for 60 days."
+            "text": "Members on any paid plan, including Craft Pack, can buy top-ups. Founders can also buy them during their free 3 months. Top-ups aren't available during the 14-day trial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does unused allowance carry forward?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On paid plans, unused monthly allowance carries forward for 60 days from each renewal. Top-ups carry forward for 60 days from purchase, including top-ups bought by founders. When you upgrade, everything unused moves to your new plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need Business Pack to post to socials?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Posting needs Business Pack or Studio. Choose \"Post now\" or \"Keep it going\" for 1 week, 2 weeks or 1 month. Daily posting is available for the 1-week option only; otherwise, choose 2–3 days a week. You approve every post before it goes out. Supported platforms are Facebook, Instagram, Threads, TikTok and YouTube. Posts carry your brand, with \"by [brand]\" and a small \"Made with LatherForge\". Links go to your own shop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a styled photo request include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each request includes 3 photos and 2 redos. The soap shown is always your real soap. Only the background is AI-generated."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I cancel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cancel any time in Settings. Your access continues until the end of your paid month, then your account becomes read-only. You can still log in, view and export your records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a refund?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There are no cash refunds for unused allowance or top-ups. Consumers who cancel within 14 days of their first payment get a partial refund for the unused part of the month. Once a top-up is used, it can't be refunded."
           }
         },
         {
@@ -212,7 +268,7 @@ export default function HomePage() {
               LatherForge runs the business behind your soap. Keep track of batches, cure dates and cost per bar, then make product content using a photo of your own soap. Priced for makers, not manufacturers.
             </p>
             <p className="note">
-              {"Live 1 January 2027. The first 300 makers who sign up by 27 December 2026 get "}
+              {"Live 1 January 2027. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get "}
               <strong>
                  3 months free on the Craft Pack
               </strong>
@@ -261,7 +317,7 @@ export default function HomePage() {
                 Labels and photo mock-ups are in Craft Pack. Ongoing styled photos, Shorts and social posting are in Business Pack and Studio.
               </p>
               <p style={{ marginTop: '10px', lineHeight: 1.65 }}>
-                Every maker also gets a one-time free starter pack to try them: 5 Shorts, 5 styled photo requests and 10 video lines.
+                Every maker also gets a one-time free starter pack to try them: 5 Shorts, 5 styled photo requests and 10 video-line requests.
               </p>
               <div className="ctas" style={{ marginTop: '22px' }}>
                 <Link href="/soap-marketing-tools/" className="btn">
@@ -440,7 +496,7 @@ export default function HomePage() {
                 </small>
               </p>
               <p>
-                Everything a serious soap maker needs to run the business behind their soap.
+                Recipes, batches, stock, costing, labels, and putting your label on a photo of your own soap. No monthly marketing allowance or posting.
               </p>
               <Link href="/early-access/" className="btn">
                 Get the Craft Pack
@@ -457,7 +513,7 @@ export default function HomePage() {
                 </small>
               </p>
               <p>
-                Everything in Craft Pack, plus marketing: 10 promo Shorts and 10 Lyla styled photo requests a month, and posting to your socials.
+                Everything in Craft Pack, plus 10 styled photo requests, 10 promo Shorts and 60 video-line requests each month, with posting to socials.
               </p>
               <Link href="/early-access/" className="btn">
                 Get Business Pack
@@ -469,17 +525,17 @@ export default function HomePage() {
                 {"€89 "}
                 <small>/month</small>
               </p>
-              <p>30 Shorts and 30 styled photo requests a month, plus wholesale and team tools.</p>
+              <p>Everything in Business Pack, with three times the monthly marketing allowance: 30 styled photo requests, 30 Shorts and 180 video-line requests. Includes wholesale and team features.</p>
               <Link href="/early-access/" className="btn">
                 Get Studio
               </Link>
             </div>
           </div>
           <p style={{ marginTop: '24px', lineHeight: 1.65 }}>
-            Try Craft Pack free for 14 days, no card needed. Every maker also gets a one-time free starter pack: 5 promo Shorts, 5 styled photo requests and 10 video lines. On Business Pack or Studio, a €20 top-up adds 10 Shorts, 10 photo requests and 60 video lines, and anything unused carries forward for 60 days.
+            Try Craft Pack free for 14 days. Sign up with your name and email. No card needed until the trial ends. Every maker gets 5 Shorts, 5 styled photo requests and 10 video-line requests, once. Use them any time while your account is active. Craft Pack and trial users can make and download these. Posting through LatherForge needs Business Pack or Studio. €20, one-off. Add 10 Shorts, 10 styled photo requests and 60 video-line requests. Available to paid members and founders during their free 3 months. Buy again whenever you need more. On paid plans, unused monthly allowance carries forward for 60 days from each renewal. Top-ups carry forward for 60 days from purchase, including top-ups bought by founders. When you upgrade, everything unused moves to your new plan. All plans are billed monthly. No yearly plans are available for now.
           </p>
           <p style={{ marginTop: '12px', lineHeight: 1.65 }}>
-            Founder offer: the first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join.
+            The first 300 people to sign up get 3 months of Craft Pack free, then €29/month to continue. The offer ends at midnight on 26 December 2026 (Irish time). No card needed to join.
           </p>
         </div>
       </section>
@@ -504,7 +560,7 @@ export default function HomePage() {
                 Try Craft Pack as a founder.
               </h3>
               <p style={{"color": "#D8C9B3", "lineHeight": 1.65}}>
-                The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. The soap and Etsy pricing calculators remain free tools with no signup.
+                The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months of Craft Pack free. The soap and Etsy pricing calculators remain free tools with no signup.
               </p>
             </div>
             <div className="f">
@@ -568,7 +624,7 @@ export default function HomePage() {
               When does LatherForge launch?
             </summary>
             <p>
-              LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue.
+              LatherForge goes live on 1 January 2027. Join the waitlist and you get one email when it opens. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan and add payment details to continue.
             </p>
           </details>
           <details>
@@ -576,7 +632,7 @@ export default function HomePage() {
               How much does LatherForge cost?
             </summary>
             <p>
-              LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join.
+              LatherForge has three paid plans, billed monthly: Craft Pack at €29, Business Pack at €49 and Studio at €89. The first 300 people to sign up get 3 months of Craft Pack free, then €29/month to continue. The offer ends at midnight on 26 December 2026 (Irish time). No card needed to join.
             </p>
           </details>
           <details>
@@ -584,7 +640,23 @@ export default function HomePage() {
               Is there a free plan?
             </summary>
             <p>
-              No. You can try Craft Pack free for 14 days with no card, and the soap and Etsy pricing calculators on latherforge.com stay free for everyone. When your free time ends without a plan, your account becomes read-only: you can still log in, view your records and export them.
+              No. The free lye calculator stays on the website. To keep adding or changing records after your trial or founder period, choose a paid plan.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Do founders also get the 14-day trial?
+            </summary>
+            <p>
+              No. Founders get 3 months of Craft Pack free instead. There is no second trial afterwards.
+            </p>
+          </details>
+          <details>
+            <summary>
+              What happens when my free period ends?
+            </summary>
+            <p>
+              If you haven&apos;t started paying, your account becomes read-only. You can still log in, view your records and export them, but you can&apos;t add or change anything.
             </p>
           </details>
           <details>
@@ -592,17 +664,59 @@ export default function HomePage() {
               What is the free starter pack?
             </summary>
             <p>
-              Every maker gets 5 promo Shorts, 5 styled photo requests and 10 video lines once, on any plan including the free trial, to learn the marketing tools. You can make and download them; posting from LatherForge to your socials is part of Business Pack and Studio.
+              Every maker gets 5 Shorts, 5 styled photo requests and 10 video-line requests, once. Use them any time while your account is active. Craft Pack and trial users can make and download these. Posting through LatherForge needs Business Pack or Studio.
             </p>
           </details>
           <details>
             <summary>
-              What is a €20 top-up?
+              Who can buy top-ups?
             </summary>
             <p>
-              On Business Pack or Studio, a €20 top-up adds 10 Shorts, 10 styled photo requests and 60 video lines. You can buy another whenever you need it. Anything unused from your monthly allowance or a top-up carries forward for 60 days.
+              Members on any paid plan, including Craft Pack, can buy top-ups. Founders can also buy them during their free 3 months. Top-ups aren&apos;t available during the 14-day trial.
             </p>
           </details>
+          <details>
+            <summary>
+              Does unused allowance carry forward?
+            </summary>
+            <p>
+              On paid plans, unused monthly allowance carries forward for 60 days from each renewal. Top-ups carry forward for 60 days from purchase, including top-ups bought by founders. When you upgrade, everything unused moves to your new plan.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Do I need Business Pack to post to socials?
+            </summary>
+            <p>
+              Yes. Posting needs Business Pack or Studio. Choose "Post now" or "Keep it going" for 1 week, 2 weeks or 1 month. Daily posting is available for the 1-week option only; otherwise, choose 2–3 days a week. You approve every post before it goes out. Supported platforms are Facebook, Instagram, Threads, TikTok and YouTube. Posts carry your brand, with "by [brand]" and a small "Made with LatherForge". Links go to your own shop.
+            </p>
+          </details>
+          <details>
+            <summary>
+              What does a styled photo request include?
+            </summary>
+            <p>
+              Each request includes 3 photos and 2 redos. The soap shown is always your real soap. Only the background is AI-generated.
+            </p>
+          </details>
+          <details>
+            <summary>
+              How do I cancel?
+            </summary>
+            <p>
+              Cancel any time in Settings. Your access continues until the end of your paid month, then your account becomes read-only. You can still log in, view and export your records.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Can I get a refund?
+            </summary>
+            <p>
+              There are no cash refunds for unused allowance or top-ups. Consumers who cancel within 14 days of their first payment get a partial refund for the unused part of the month. Once a top-up is used, it can&apos;t be refunded.
+            </p>
+          </details>
+
+
           <details>
             <summary>
               Does LatherForge help with UK and EU cosmetic compliance?
@@ -648,7 +762,7 @@ export default function HomePage() {
             Stop running a real business on scrap paper.
           </h2>
           <p>
-            Live 1 January 2027. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join.
+            Live 1 January 2027. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months of Craft Pack free. No card needed to join.
           </p>
           <Link href="/early-access/" className="btn">
             Get launch access

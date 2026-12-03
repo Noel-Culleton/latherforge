@@ -5,17 +5,23 @@
 ## Plans
 
 LatherForge has three paid plans with monthly billing only:
-- Craft Pack: EUR 29/month. Everything a serious soap maker needs to run the business behind their soap.
-- Business Pack: EUR 49/month. Everything in Craft Pack, plus marketing: 10 promo Shorts and 10 Lyla styled photo requests a month, and posting to your socials.
-- Studio: EUR 89/month. 30 Shorts and 30 styled photo requests a month, plus wholesale and team tools.
+- Craft Pack: EUR 29/month. Recipes, batches, stock, costing, labels, and putting your label on a photo of your own soap. No monthly marketing allowance or posting.
+- Business Pack: EUR 49/month. Everything in Craft Pack, plus 10 styled photo requests, 10 promo Shorts and 60 video-line requests each month, with posting to socials.
+- Studio: EUR 89/month. Everything in Business Pack, with three times the monthly marketing allowance: 30 styled photo requests, 30 Shorts and 180 video-line requests. Includes wholesale and team features.
 
 There is no free plan. New makers can try Craft Pack free for 14 days with no card.
 
-Founder offer: the first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan to continue. If no plan is chosen, the account becomes read-only: you can still view and export your records.
+Founder offer: the first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months of Craft Pack free. No card needed to join. After the founder period, choose a paid monthly plan to continue. If no plan is chosen, the account becomes read-only: you can still view and export your records.
 
-Free starter pack: every maker gets 5 promo Shorts, 5 styled photo requests and 10 video lines once, on any plan including the free trial. Posting to social accounts is part of Business Pack and Studio.
+Free starter pack: Every maker gets 5 Shorts, 5 styled photo requests and 10 video-line requests, once. Use them any time while your account is active. Craft Pack and trial users can make and download these. Posting through LatherForge needs Business Pack or Studio.
 
-Top-ups: on Business Pack or Studio, a EUR 20 top-up adds 10 Shorts, 10 styled photo requests and 60 video lines. Unused allowance and top-ups carry forward for 60 days.
+Top-ups: €20, one-off. Add 10 Shorts, 10 styled photo requests and 60 video-line requests. Available to paid members and founders during their free 3 months. Buy again whenever you need more. Members on any paid plan, including Craft Pack, can buy top-ups. Founders can also buy them during their free 3 months. Top-ups aren't available during the 14-day trial.
+
+Carry-forward: On paid plans, unused monthly allowance carries forward for 60 days from each renewal. Top-ups carry forward for 60 days from purchase, including top-ups bought by founders. When you upgrade, everything unused moves to your new plan.
+
+Cancelling: Cancel any time in Settings. Your access continues until the end of your paid month, then your account becomes read-only. You can still log in, view and export your records.
+
+Refunds: There are no cash refunds for unused allowance or top-ups. Consumers who cancel within 14 days of their first payment get a partial refund for the unused part of the month. Once a top-up is used, it can't be refunded.
 
 ## Website tools
 
