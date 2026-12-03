@@ -531,9 +531,23 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-          <p style={{ marginTop: '24px', lineHeight: 1.65 }}>
-            Try Craft Pack free for 14 days. Sign up with your name and email. No card needed until the trial ends. Every maker gets 5 Shorts, 5 styled photo requests and 10 video-line requests, once. Use them any time while your account is active. Craft Pack and trial users can make and download these. Posting through LatherForge needs Business Pack or Studio. €20, one-off. Add 10 Shorts, 10 styled photo requests and 60 video-line requests. Available to paid members and founders during their free 3 months. Buy again whenever you need more. On paid plans, unused monthly allowance carries forward for 60 days from each renewal. Top-ups carry forward for 60 days from purchase, including top-ups bought by founders. When you upgrade, everything unused moves to your new plan. All plans are billed monthly. No yearly plans are available for now.
-          </p>
+          <div style={{ marginTop: '24px', lineHeight: 1.65 }}>
+            <p style={{ margin: '0 0 10px' }}>
+              <strong>Trial:</strong> Try Craft Pack free for 14 days. Sign up with your name and email. No card needed until the trial ends.
+            </p>
+            <p style={{ margin: '0 0 10px' }}>
+              <strong>Free starter pack:</strong> Every maker gets 5 Shorts, 5 styled photo requests and 10 video-line requests, once. Use them any time while your account is active. Craft Pack and trial users can make and download these. Posting through LatherForge needs Business Pack or Studio.
+            </p>
+            <p style={{ margin: '0 0 10px' }}>
+              <strong>€20 top-up:</strong> €20, one-off. Add 10 Shorts, 10 styled photo requests and 60 video-line requests. Available to paid members and founders during their free 3 months. Buy again whenever you need more.
+            </p>
+            <p style={{ margin: '0 0 10px' }}>
+              <strong>60-day carry-forward:</strong> On paid plans, unused monthly allowance carries forward for 60 days from each renewal. Top-ups carry forward for 60 days from purchase, including top-ups bought by founders. When you upgrade, everything unused moves to your new plan.
+            </p>
+            <p style={{ margin: 0 }}>
+              <strong>Monthly billing:</strong> All plans are billed monthly. No yearly plans are available for now.
+            </p>
+          </div>
           <p style={{ marginTop: '12px', lineHeight: 1.65 }}>
             The first 300 people to sign up get 3 months of Craft Pack free, then €29/month to continue. The offer ends at midnight on 26 December 2026 (Irish time). No card needed to join.
           </p>
