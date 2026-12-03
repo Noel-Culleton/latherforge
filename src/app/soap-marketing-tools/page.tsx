@@ -35,7 +35,7 @@ const PROMISES = [
 
 const FAQ = [
   ['Is the soap in the video made by AI?', 'No. The soap is always your own photo. The moving scenes around it come from the LatherForge clip library, which is made with AI, and the background of a styled photo is made by AI. You can also choose a Short with your photo only.'],
-  ['Which plan do I need?', 'Labels and the mock-up on your own photo are in the Craft Pack (€29 a month). Styled promo photos, Shorts and posting to your socials are in the Business Pack (€49 a month), with higher monthly limits on Studio (€89 a month).'],
+  ['Which plan do I need?', 'Craft Pack (€29 a month) includes labels and putting your label on a photo of your own soap, with no monthly marketing allowance or posting. Every maker gets the free starter pack once to make and download. Business Pack (€49 a month) and Studio (€89 a month) include monthly marketing allowances and posting to socials.'],
   ['Where does the music come from?', 'Shorts can use soft nature sounds such as birdsong, bees, a stream, rain or a fire. We only use recordings that their makers released free for any use, and we log where each one came from.'],
   ['How does posting work?', 'You connect your own accounts once. Posting is handled by Zernio, a posting service, which sends the post to the platforms you choose. Nothing goes out until you tick to say it is ready.'],
   ['When can I use it?', 'LatherForge opens on 1 January 2027. Join the early access list and we will email you when it opens.']
@@ -93,7 +93,7 @@ export default function SoapMarketingToolsPage() {
                 You already did the hard part: you made the soap. LatherForge turns the recipe you saved into a label, a mock-up on your own photo, styled promo photos and a 15-second video, then posts it to your socials. One place, no design app, no editing app.
               </p>
               <Link href="/early-access#join" style={BTN}>Get early access</Link>
-              <p style={{ fontSize: '0.8rem', color: '#7A6E62', marginTop: '0.75rem' }}>Opens 1 January 2027. The first 300 makers who sign up by 27 December 2026 get 3 months of Craft Pack free.</p>
+              <p style={{ fontSize: '0.8rem', color: '#7A6E62', marginTop: '0.75rem' }}>Opens 1 January 2027. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months of Craft Pack free.</p>
             </div>
             <PhoneMock />
           </div>
@@ -160,8 +160,9 @@ export default function SoapMarketingToolsPage() {
                   {[
                     ['Label designer, print sheets and PDF', 'Yes', 'Yes', 'Yes'],
                     ['Label on your own soap photo', 'Yes', 'Yes', 'Yes'],
-                    ['Styled promo photos', '—', 'Yes', 'Yes, higher limit'],
-                    ['15-second promo Shorts', '—', 'Yes', 'Yes, higher limit'],
+                    ['Styled photo requests each month (3 photos + 2 redos each)', '—', '10', '30'],
+                    ['Promo Shorts each month', '—', '10', '30'],
+                    ['Video-line requests each month', '—', '60', '180'],
                     ['Post and schedule to your socials', '—', 'Yes', 'Yes']
                   ].map(row => (
                     <tr key={row[0]} style={{ borderBottom: '1px solid #E8DFD0' }}>
@@ -171,7 +172,7 @@ export default function SoapMarketingToolsPage() {
                 </tbody>
               </table>
             </div>
-            <p style={{ fontSize: '0.82rem', color: '#7A6E62', marginTop: '0.75rem' }}>All prices per month. Monthly limits on photos and Shorts are shown in the app.</p>
+            <p style={{ fontSize: '0.82rem', color: '#7A6E62', marginTop: '0.75rem' }}>All plans are billed monthly. No yearly plans are available for now. Every maker gets 5 Shorts, 5 styled photo requests and 10 video-line requests, once, to make and download. Use them any time while your account is active. Posting needs Business Pack or Studio. A €20 top-up adds 10 Shorts, 10 styled photo requests and 60 video-line requests; paid members and founders during their free 3 months can buy them.</p>
 
             <h2 style={{ ...H2, marginTop: '3rem' }}>Questions</h2>
             {FAQ.map(([q, a]) => (
@@ -184,7 +185,7 @@ export default function SoapMarketingToolsPage() {
             <div style={{ ...CARD, marginTop: '2.5rem', textAlign: 'center' }}>
               <h2 style={{ fontSize: '1.5rem', color: '#3E2820', marginBottom: '0.5rem' }}>Be first in when it opens</h2>
               <p style={{ fontSize: '0.92rem', color: '#5C4A3A', lineHeight: 1.7, marginBottom: '1.25rem' }}>
-                Leave your details and we&apos;ll email you on launch day. The first 300 makers who sign up by 27 December 2026 get 3 months free on the Craft Pack, with no card needed to start.
+                Leave your details and we&apos;ll email you on launch day. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.
               </p>
               <Link href="/early-access#join" style={BTN}>Get early access</Link>
             </div>
