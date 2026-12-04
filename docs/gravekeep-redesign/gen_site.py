@@ -42,3 +42,10 @@ w("grave-care-from-abroad/index.html",open("abroad.html").read())
 w("index.html",open("index.html").read())
 shutil.copy("style.css",out+"/style.css")
 print(len([f for r,_,fs in os.walk(out) for f in fs]),"files")
+
+# ---- counties hub: /grave-care/ ----
+tiles2="".join(f'<a class="tile" href="/grave-care/{slug(c)}"><span>{c}</span><b>{cnt[c]}</b></a>' for c in counties)
+hub=f'''<section class="phero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Grave care by county</div><span class="tag">All 26 counties</span><h1>Grave and memorial care in Ireland, by county</h1><p>Choose the county the grave is in. Each page lists the providers who actually cover that county, including nationwide providers.</p></div></section>
+<section><div class="wrap"><div class="tiles">{tiles2}</div><p class="lead" style="margin-top:44px">Living abroad? <a href="/grave-care-from-abroad"><strong>Read how to arrange grave care from outside Ireland</strong></a>.</p></div></section>
+<section id="quote" class="stone"><div class="wrap" style="max-width:980px"><span class="eyebrow">Free · no obligation</span><h2>Get free quotes from grave care providers in your county</h2><p class="lead">Tell us what the grave needs. We pass it to providers who cover your county, and they contact you directly. It takes a minute.</p>{form()}</div></section>'''
+w("grave-care/index.html",page("Grave and memorial care in Ireland, by county — GraveKeep.ie",hub))
