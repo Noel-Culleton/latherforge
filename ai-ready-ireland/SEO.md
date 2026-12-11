@@ -7,7 +7,7 @@ No volume was returned for keywords marked "n/a".
 
 | Page | Primary keyword | Ireland searches / month |
 |---|---|---|
-| Home | AI ready (brand headline) | n/a |
+| Home | AI ready (headline phrase) | n/a |
 | /website-design/ | website design (Ireland) | 390 ("website design ireland"), 480 ("web design ireland") |
 | /google-visibility/ | Google Business Profile | 4,400 (all-Ireland, generic) |
 | /seo-and-marketing/ | SEO management | n/a |
@@ -36,7 +36,7 @@ When you have a real address, set it (for example `"https://example.ie"`, no tra
 
 ## Risks and decisions
 
-1. **Brand name.** The Government's national AI skills platform launched in April 2026 as "AI Ready Ireland (AIReady.ie)". Rename before launch. See the report.
+1. **Brand name.** Renamed to AppMasterLabs (domain intended: appmasterlabs.com, shown as available on 11 Dec 2026, not registered). This avoids the Government's "AI Ready Ireland (AIReady.ie)" programme. Open risk: AppMaster.io is an established no-code platform with a very similar name, so check trademarks before you invest in the name. The headline "Is your business AI ready?" is kept as a generic phrase.
 2. **Town pages.** They share a template. Google can treat near-identical location pages as thin. Add 100+ words of real local detail per town (`towns` in CONFIG)
    or drop the pages you cannot back up.
 3. **Prices.** Competitors publish them (receptionists from about 49 to 149 euro a month, websites from about 399). Set `price` per service in CONFIG when decided.

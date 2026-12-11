@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AI Ready Ireland: static site build.  Run:  python3 build.py   ->  dist/
+"""AppMasterLabs: static site build.  Run:  python3 build.py   ->  dist/
 
 Edit CONFIG to change content. Design lives in src/site.css and src/site.js.
 Nothing here deploys anything. Preview with:  python3 -m http.server -d dist 8080
@@ -9,9 +9,11 @@ from scene import scene
 
 # ============================================================== CONFIG ====
 CONFIG = {
-    "site_name": "AI Ready Ireland",
+    "site_name": "AppMasterLabs",
+    # Intended domain (not registered by this build). Set site_url below when it is live.
+    "domain": "appmasterlabs.com",
     "tagline": "Is your business AI ready?",
-    "cta": "Book a free AI Ready Check",
+    "cta": "Book a free Business Check",
     # Leave empty for preview mode (form shows a "not sent" message).
     # Put your form handler URL here when you go live.
     "form_action": "",
@@ -20,8 +22,8 @@ CONFIG = {
     # While empty, every page is noindex and robots.txt blocks crawlers, so a preview can never be indexed.
     "site_url": "",
     "published": "2026-12-11",
-    # Shown in the footer while the name is close to the Government's AIReady.ie programme. Remove after renaming.
-    "disclaimer": "An independent Irish business. Not part of, or endorsed by, the Government's AIReady.ie programme.",
+    # Optional footer line. Empty now that the business is no longer called AI Ready Ireland.
+    "disclaimer": "",
 
     # DRAFT copy: the original site's text was not available when this was
     # built. Replace any string here with the real wording. A service with
@@ -30,7 +32,7 @@ CONFIG = {
         dict(slug="website-design", title="Website Design for Small Businesses in Ireland", kw="website design", nav="Websites",
              h1="Website design for Irish businesses, built for phones first",
              lead="Clear pages for what you do, where you are and when you open. Built to load fast and be easy to use with one thumb.",
-             meta="Website design for small businesses in Ireland: clear, fast, built for phones first. Book a free AI Ready Check to see what to fix first.",
+             meta="Website design for small businesses in Ireland: clear, fast, built for phones first. Book a free Business Check to see what to fix first.",
              items=["Pages for what you do, where to find you and how to get in touch",
                     "Designed for phones first, because that is where most people will see it",
                     "Opening hours, address and phone number that match your Google listing",
@@ -69,7 +71,7 @@ CONFIG = {
              who="Businesses with a website or a Google listing that want steady enquiries without having to learn SEO themselves.",
              faq=[("Can you guarantee first place on Google?", "No. Nobody can, and you should be wary of anyone who says they can. We improve what you control and report honestly on what changed."),
                   ("How long until I see results?", "Fixes to your Google listing can show within weeks. Content and rankings usually take several months. We set out what to expect at the start."),
-                  ("Is there a long contract?", "The terms are agreed with you at the start. Ask about them at the free AI Ready Check.")],
+                  ("Is there a long contract?", "The terms are agreed with you at the start. Ask about them at the free Business Check.")],
              proof=["TrackrRacing", "GraveKeep", "LatherForge"], price=None),
         dict(slug="social-media-management", title="Social Media Management for Irish Businesses", kw="social media management",
              nav="Social media",
@@ -99,7 +101,7 @@ CONFIG = {
              who="Tradespeople on a job, clinics at lunch, shops after closing and anyone who loses work to a missed call.",
              faq=[("Does it replace me or my staff?", "No. It takes messages and answers simple questions such as hours and location. You deal with everything else."),
                   ("What if it gets something wrong?", "You approve what it can say and what it must pass to you. Anything unclear goes to you with the caller's details."),
-                  ("Can I try it before committing?", "That is what the free AI Ready Check is for. We show you how it would handle your real calls.")],
+                  ("Can I try it before committing?", "That is what the free Business Check is for. We show you how it would handle your real calls.")],
              proof=["PodMove", "Aviation English Trainer", "LatherForge"], price=None),
         dict(slug="business-apps", title="Business App Development for Irish Small Businesses", kw="business app development", nav="Apps",
              h1="Business app development for the jobs you do again and again",
@@ -260,7 +262,7 @@ def footer(root):
     return f'''<footer class="foot"><div class="wrap foot-in">
 <div><p class="brand"><span class="lamp" aria-hidden="true"></span>{e(BRAND)}</p>
 <p class="muted-on-dark">Websites, SEO and marketing, social media, AI receptionists and apps for Irish businesses and constituency offices.</p>
-<p class="muted-on-dark small">{e(C["disclaimer"])}</p></div>
+{("<p class=\"muted-on-dark small\">" + e(C["disclaimer"]) + "</p>") if C["disclaimer"] else ""}</div>
 <div><h2>Services</h2><ul>{sv}<li><a href="{root}tds-and-councillors/">TDs and councillors</a></li></ul></div>
 <div><h2>Towns</h2><ul>{tw}</ul></div>
 <div><h2>More</h2><ul><li><a href="{root}guides/">Guides</a></li><li><a href="{root}about/">Projects built by Noel</a></li><li><a href="{root}book/">{e(C["cta"])}</a></li></ul></div>
@@ -338,7 +340,7 @@ def related(root, slug):
 
 def three_steps():
     return '''<section class="band band-paper"><div class="wrap"><h2>How it works</h2>
-<ol class="seq"><li><h3>We look</h3><p>A free AI Ready Check. We see how your business appears today.</p></li>
+<ol class="seq"><li><h3>We look</h3><p>A free Business Check. We see how your business appears today.</p></li>
 <li><h3>We agree</h3><p>You get a short plan in plain English, with what to do first.</p></li>
 <li><h3>We build</h3><p>You see everything before it goes live, and approve it.</p></li></ol></div></section>'''
 
@@ -383,7 +385,7 @@ def town_page(town, county):
             + "".join(f'<li><a href="../../{s["slug"]}/"><h3>{e(s["nav"])}</h3><p>{e(s["lead"])}</p></a></li>' for s in C["services"])
             + '</ul></div></section>' + form("../../"))
     return page(f"Website Design and AI Receptionist in {town}",
-                f"Website design, SEO, social media and an AI receptionist for businesses in {town}, {county}. Book a free AI Ready Check.",
+                f"Website design, SEO, social media and an AI receptionist for businesses in {town}, {county}. Book a free Business Check.",
                 "../../", body, "town", path=f"towns/{town.lower()}/", kw="website design",
                 trail=[("Towns", "towns/"), (town, f"towns/{town.lower()}/")])
 
@@ -417,7 +419,7 @@ def about_page():
 def book_page():
     body = ('<section class="hero-s"><div class="wrap"><h1>' + e(C["cta"]) + '</h1><p class="lead-on-dark">It takes about two minutes. There is no cost and no obligation.</p></div></section>'
             + form("../"))
-    return page(C["cta"] + " for Your Business", "Book your free AI Ready Check. See how your business appears online today and what to fix first. Takes two minutes.", "../", body, "book", path="book/", kw="free AI Ready Check", trail=[("Book a free check", "book/")])
+    return page(C["cta"], "Book your free Business Check. See how your business appears online today and what to fix first. Takes two minutes.", "../", body, "book", path="book/", kw="free business check", trail=[("Book a free check", "book/")])
 
 def home():
     root = ""
@@ -463,7 +465,7 @@ def home():
 <ul class="proof">{projs}</ul></div></section>
 ''' + form("")
     return page("Is Your Business AI Ready? Websites, SEO, AI Receptionist",
-                "Websites, SEO and marketing, social media management, AI receptionists and apps for Irish shops, trades and constituency offices. Book a free AI Ready Check.",
+                "Websites, SEO and marketing, social media management, AI receptionists and apps for Irish shops, trades and constituency offices. Book a free Business Check.",
                 "", body, "home", path="", kw="AI ready", extra='<link rel="preload" as="image" href="img/hero-wide.webp" media="(min-width:701px)" fetchpriority="high"><link rel="preload" as="image" href="img/hero-tall.webp" media="(max-width:700px)" fetchpriority="high">',
                 bodyclass="home")
 
