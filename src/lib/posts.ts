@@ -3,6 +3,7 @@ export interface Post {
   title: string
   description: string
   date: string
+  updated?: string
   readTime: string
   category: string
   sections: Array<{ heading?: string; text?: string; items?: string[]; link?: { href: string; label: string }; shop?: { label: string; query: string }; videos?: Array<{ id: string; title: string }> }>
@@ -279,9 +280,10 @@ export const posts: Post[] = [
   },
   {
     slug: 'how-long-does-soap-need-to-cure',
-    title: 'How Long Does Soap Need to Cure? Cure Times for Every Type of Soap',
-    description: 'How long to cure cold process, hot process, castile, salt bar, milk and liquid soap, why curing matters, and how to tell when your soap is ready.',
+    title: 'How Long Does Soap Need to Cure? (and How to Cure It Faster)',
+    description: 'Cold process soap needs 4–6 weeks. Cure times for every soap type, how to cure soap properly and faster, and how to tell when your soap is ready.',
     date: '2026-09-27',
+    updated: '2026-12-12',
     readTime: '6 min read',
     category: 'Soap Making Basics',
     sections: [
@@ -307,7 +309,7 @@ export const posts: Post[] = [
         text: 'Most of the chemical reaction between lye and oils (saponification) is finished within 24–48 hours. Curing is mainly about water. Fresh soap can be 25–30% water; as that water evaporates the bar gets harder, milder and longer lasting, and the crystal structure of the soap settles so it lathers better. An under-cured bar is soft and dissolves quickly in the shower.'
       },
       {
-        heading: 'How to Cure Soap Properly',
+        heading: 'How to Cure Cold Process Soap Properly',
         items: [
           'Cut your loaf into bars and stand them on a rack or slatted shelf with space between each bar',
           'Keep them in a cool, dry room with good airflow, ideally 18–21°C',
@@ -317,13 +319,23 @@ export const posts: Post[] = [
         ]
       },
       {
+        heading: 'How to Cure Cold Process Soap Faster',
+        text: 'Curing is mostly water leaving the bar, so anything that means less water in the bar, or drier, moving air around it, shortens the cure. Nothing makes it instant.',
+        items: [
+          'Use less water: a water discount (less water than the standard 2:1 water-to-lye ratio) leaves less water to evaporate. Change only the water, never the lye or oil weights, and expect faster trace and more heat. Leave this until you have a few batches behind you.',
+          'Dry the air: cure in the driest room you have. A dehumidifier helps a lot in damp climates.',
+          'Move the air: space the bars on a rack so air reaches every side, and run a gentle fan in the room.',
+          'Warm, not hot: normal room temperature is enough. Ovens, radiators and direct sun can warp bars, fade colours and speed up rancidity.',
+          'Do not wrap early: plastic wrap and sealed boxes trap the water the bar is trying to lose.',
+          'Pick a firmer recipe: bars high in hard oils and butters firm up sooner than high olive oil bars, which need months.',
+          'Need bars sooner? Hot process soap is usable after about a week.'
+        ],
+        link: { href: '/lye-calculator/', label: 'Check lye and water for your recipe in the free soap calculator' }
+      },
+      {
         heading: 'How to Tell When Your Soap Is Ready',
         text: 'The most reliable test is weight. Weigh one bar each week and write it down. When the weight stops dropping, the water has gone and the bar is fully cured. Your batch records should also show the date each batch was made and when it will be ready, so you never sell or gift a bar too early.',
         link: { href: '/app/', label: 'Track cure dates with the free LatherForge soap calculator app' }
-      },
-      {
-        heading: 'Can You Speed Up the Cure?',
-        text: 'Using less water in your recipe (a stronger lye solution) shortens cure time a little, and hot process gives a usable bar sooner. But there is no real shortcut for a high olive oil bar. Warm rooms and fans help with airflow, but heat and direct sun can do more harm than good.'
       }
     ],
     faqs: [
@@ -342,6 +354,22 @@ export const posts: Post[] = [
       {
         q: 'Why does castile soap take so long to cure?',
         a: 'Olive oil makes a soft bar that holds on to water and lathers slowly at first. Over 6 to 12 months the bar hardens and the slimy lather becomes creamier, which is why castile makers cure for much longer than the usual 4–6 weeks.'
+      },
+      {
+        q: 'How do you cure cold process soap faster?',
+        a: 'Use a little less water in the recipe (change only the water, not the lye or oils), cure the bars in a dry room with a dehumidifier if the air is damp, space them on a rack with a gentle fan, and do not wrap them until they are cured. Avoid ovens and direct sun.'
+      },
+      {
+        q: 'Does a dehumidifier help soap cure faster?',
+        a: 'Yes. Curing is water evaporating from the bar, and drier air takes that water away faster. It makes the most difference in damp climates and rooms.'
+      },
+      {
+        q: 'Do sodium lactate or salt make soap cure faster?',
+        a: 'They make bars harder sooner, so you can unmould and cut earlier. The water still has to evaporate, so weigh a bar to see when it is really cured.'
+      },
+      {
+        q: 'How do you know when soap is fully cured?',
+        a: 'Weigh one bar every week. When the weight stops dropping, the water has gone and the bar is cured.'
       },
       {
         q: 'Can soap cure for too long?',
@@ -1322,9 +1350,10 @@ export const posts: Post[] = [
   },
   {
     slug: 'what-is-lather-in-soap',
-    title: 'Soap Lather: What It Is, What Makes Soap Lather and How to Get More',
-    description: 'Big bubbles or creamy lather? See which oils make soap lather, why hard water kills it, and how to tweak a handmade soap recipe for more foam.',
+    title: 'Soap Lather: Meaning, What Makes Soap Lather and How to Get More',
+    description: 'Soap lather is the foam soap makes when it traps air in water. See what makes soap lather, foam vs lather, why hard water kills it, and how to get more.',
     date: '2026-11-09',
+    updated: '2026-12-12',
     readTime: '5 min read',
     category: 'Soap Making Basics',
     sections: [
@@ -1339,13 +1368,26 @@ export const posts: Post[] = [
         ]
       },
       {
+        heading: 'Lather vs foam: what the words mean',
+        items: [
+          'Lather is the foam made by soap or detergent with water, usually when you rub, wash or shave.',
+          'Foam is the wider word for any mass of bubbles in a liquid, such as the head on a drink. All lather is foam, but not all foam is lather.',
+          'Other words for lather: suds, froth and foam. "To lather" also means to rub soap on until it foams.'
+        ]
+      },
+      {
+        heading: 'What chemical makes soap lather?',
+        text: 'Soap itself is the foaming agent. Bar soap is the sodium salt of fatty acids, and liquid soap is the potassium salt. Which fatty acids are in the oils decides the lather: lauric and myristic acids (high in coconut, palm kernel and babassu oils) give big, quick bubbles; ricinoleic acid from castor oil makes lather stable; palmitic and stearic acids (palm, tallow, shea and cocoa butter) give a dense, creamy lather.'
+      },
+      {
         heading: '1. Big bubbles vs creamy lather',
         items: [
           'Big, fluffy bubbles: coconut oil, palm kernel oil, babassu oil.',
           'Stable, creamy lather: castor oil (usually 5–10% of the oils), plus butters such as shea and cocoa.',
           'Low, gentle lather: olive, sunflower, sweet almond and other soft oils.'
         ],
-        text: 'Most recipes mix these on purpose: enough coconut for bubbles, a little castor to hold them, and conditioning oils for a mild bar.'
+        text: 'Most recipes mix these on purpose: enough coconut for bubbles, a little castor to hold them, and conditioning oils for a mild bar.',
+        videos: [{ id: 'N95_chE5Ilg', title: 'What Makes Soap Lather? (LatherForge Short)' }]
       },
       {
         heading: '2. Ways to boost lather in handmade soap',
@@ -1387,7 +1429,11 @@ export const posts: Post[] = [
       { q: 'Why does my handmade soap not lather?', a: 'Common reasons are a recipe high in soft oils like olive, hard water, a very high superfat, lots of salt, or soap that has not cured long enough.' },
       { q: 'Why doesn’t my soap lather anymore?', a: 'Hard water is the usual reason: its minerals react with soap and form scum instead of bubbles. With handmade soap, a recipe high in soft oils, a very high superfat or a bar that has not cured long enough can also give weak lather.' },
       { q: 'Does soft water help soap lather?', a: 'Yes. Soft water has fewer minerals to react with the soap, so the same bar makes more lather in soft water than in hard water.' },
-      { q: 'Does more lather mean the soap cleans better?', a: 'No. Lather is mostly about feel. Low-lather soaps such as castile still clean well.' }
+      { q: 'Does more lather mean the soap cleans better?', a: 'No. Lather is mostly about feel. Low-lather soaps such as castile still clean well.' },
+      { q: 'What is the difference between foam and lather?', a: 'Lather is the foam made by soap or detergent with water as you wash or shave. Foam is the general word for any mass of bubbles in a liquid, so all lather is foam but not all foam is lather.' },
+      { q: 'What is another name for lather?', a: 'Suds, froth and foam all mean much the same thing. Shavers and soap makers usually say lather.' },
+      { q: 'What chemical makes soap lather?', a: 'Soap itself: the sodium or potassium salts of fatty acids. In handmade soap, lauric and myristic acids (from coconut, palm kernel and babassu oils) give the big bubbles and ricinoleic acid from castor oil keeps the lather stable.' },
+      { q: 'What is a good foaming agent for soap making?', a: 'In cold process soap the foaming comes from your oils: coconut, palm kernel or babassu oil for bubbles and a little castor oil to stabilise them. Some makers also dissolve a small amount of sugar in the water. Run any recipe change through a lye calculator.' }
     ]
   },
   {

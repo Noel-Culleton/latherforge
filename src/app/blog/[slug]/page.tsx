@@ -28,6 +28,7 @@ const post = getPostBySlug(slug)
       description: post.description,
       type: 'article',
       publishedTime: post.date,
+      ...(post.updated ? { modifiedTime: post.updated } : {}),
       url: `https://latherforge.com/blog/${post.slug}/`
     }
   }
@@ -70,6 +71,7 @@ export default async function BlogPostPage({ params }: Props) {
               {post.category}
             </span>
             <span style={{ fontSize: '0.8rem', color: '#9A8878' }}>{formatDate(post.date)}</span>
+            {post.updated && <span style={{ fontSize: '0.8rem', color: '#9A8878' }}>· Updated {formatDate(post.updated)}</span>}
             <span style={{ fontSize: '0.8rem', color: '#9A8878' }}>· {post.readTime}</span>
           </div>
           <h1 style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: 'clamp(2rem, 5vw, 3rem)', fontWeight: 500, color: '#3E2820', lineHeight: 1.2, marginBottom: '1.25rem' }}>
