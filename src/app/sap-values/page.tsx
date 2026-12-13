@@ -9,8 +9,8 @@ import { OILS, SAP_KOH } from '@/lib/soap'
 const oilCount = Object.keys(OILS).length
 
 export const metadata: Metadata = {
-  title: `SAP Value Chart for Soap Making — NaOH & KOH for ${oilCount} Oils`,
-  description: `Saponification (SAP) values for ${oilCount} soap making oils and butters, for both NaOH (bar soap) and KOH (liquid soap), with a worked example of how to calculate lye.`,
+  title: `SAP Values Chart: Saponification Values for ${oilCount} Soap Making Oils`,
+  description: `Free SAP value chart for ${oilCount} oils and butters, NaOH and KOH. Coconut oil ${OILS['Coconut Oil (76°)'].toFixed(3)}, olive oil ${OILS['Olive Oil'].toFixed(3)} (NaOH), plus how to use SAP values to calculate lye.`,
   alternates: { canonical: 'https://latherforge.com/sap-values/' }
 }
 
@@ -68,7 +68,7 @@ export default function SapValuesPage() {
       <main style={{ paddingTop: '68px' }}>
         <section style={{ background: 'linear-gradient(160deg, #FAF7F2 0%, #EBF2EC 100%)', padding: '4rem 0 2.5rem' }}>
           <div className="container" style={{ maxWidth: '800px' }}>
-            <h1 style={{ fontSize: 'clamp(2rem, 5vw, 3.2rem)', color: '#3E2820', marginBottom: '1rem' }}>SAP Value Chart for Soap Making</h1>
+            <h1 style={{ fontSize: 'clamp(2rem, 5vw, 3.2rem)', color: '#3E2820', marginBottom: '1rem' }}>SAP Values Chart for Soap Making (NaOH and KOH)</h1>
             <p style={{ color: '#5C4A3A', lineHeight: 1.7, fontSize: '1.05rem' }}>
               Saponification values for {oilCount} oils, butters and waxes, for NaOH (bar soap) and KOH (liquid soap). Or skip the maths and use the <Link href="/lye-calculator/" style={{ color: '#5C3D2E', textDecoration: 'underline' }}>free soap calculator</Link>.
             </p>
