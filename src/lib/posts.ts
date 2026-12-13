@@ -658,10 +658,6 @@ export const posts: Post[] = [
     readTime: '10 min read',
     category: 'Beginner Guides',
     sections: [
-{"heading":"Shop by project","text":"Choose a starter kit for a first project, or buy only the missing tools below. The shopping buttons open Amazon US results using our affiliate links. Availability, delivery and suitability vary by seller; we have not tested the individual listings.","link":{"href":"/blog/best-soap-making-kits-for-beginners/","label":"Choose a beginner soap-making starter kit"}},
-{"heading":"Moulds, cutters and cutting boards","text":"Compare individual cavity moulds, supported loaf moulds, straight blades and wire cutters. Match the cutter to your mould dimensions before ordering.","link":{"href":"/blog/soap-moulds-cutters-cutting-boards/","label":"Read the mould, cutter and cutting-board buying guide"}},
-{"heading":"Dedicated cutting boards","text":"For slicing soap loaves, look for a flat washable board with a stable non-slip base and enough room for the full loaf. Keep it dedicated to soap rather than food. Buy this only if you plan to cut bars; individual cavity moulds do not need it.","shop":{"label":"Browse dedicated cutting boards on Amazon US","query":"polypropylene cutting board non slip"}},
-{"heading":"Soap loaf cutters","text":"Start with a straight cutter and a guide if you need even slices. Check usable width, height and cleaning access. Save a multi-wire cutter for regular batches that justify the cost and storage space.","shop":{"label":"Browse soap loaf cutters on Amazon US","query":"soap loaf cutter straight blade guide"}},
       {
         text: "You don't need a craft room full of gadgets to make cold process soap. You need ten things, most of which you may already have, and you need to avoid a few common mistakes. Here is the short list."
       },
@@ -697,6 +693,10 @@ export const posts: Post[] = [
           'Bundles without a clear contents list: compare the complete cost and suitability of the pieces you will actually use'
         ]
       },
+{"heading":"Shop by project","text":"Choose a starter kit for a first project, or buy only the missing tools below. The shopping buttons open Amazon US results using our affiliate links. Availability, delivery and suitability vary by seller; we have not tested the individual listings.","link":{"href":"/blog/best-soap-making-kits-for-beginners/","label":"Choose a beginner soap-making starter kit"}},
+{"heading":"Moulds, cutters and cutting boards","text":"Compare individual cavity moulds, supported loaf moulds, straight blades and wire cutters. Match the cutter to your mould dimensions before ordering.","link":{"href":"/blog/soap-moulds-cutters-cutting-boards/","label":"Read the mould, cutter and cutting-board buying guide"}},
+{"heading":"Dedicated cutting boards","text":"For slicing soap loaves, look for a flat washable board with a stable non-slip base and enough room for the full loaf. Keep it dedicated to soap rather than food. Buy this only if you plan to cut bars; individual cavity moulds do not need it.","shop":{"label":"Browse dedicated cutting boards on Amazon US","query":"polypropylene cutting board non slip"}},
+{"heading":"Soap loaf cutters","text":"Start with a straight cutter and a guide if you need even slices. Check usable width, height and cleaning access. Save a multi-wire cutter for regular batches that justify the cost and storage space.","shop":{"label":"Browse soap loaf cutters on Amazon US","query":"soap loaf cutter straight blade guide"}},
       {
         heading: 'Next Steps',
         text: 'Once you have your tools, follow a beginner recipe exactly, keep records of every batch, and let your soap cure fully before using it. Not in the UK or US? We have local guides to soap making supplies in Australia and in New Zealand.',
@@ -713,7 +713,10 @@ export const posts: Post[] = [
       { q: 'What equipment do I need to start making soap?', a: 'Safety goggles, chemical-resistant gloves, a digital scale that reads in grams, a stick blender, a lye-safe container (PP plastic code 5 or stainless steel), a mixing pot, a thermometer, silicone spatulas, a soap mould and a soap calculator.' },
       { q: 'Can I use aluminium for soap making?', a: 'No. Lye reacts with aluminium. Use stainless steel or heavy plastic marked with recycling code 5 (PP) instead.' },
       { q: 'Should I use vinegar on a lye burn?', a: 'No. Rinse the skin with plenty of cool running water. For eye contact or serious burns, get medical help straight away.' },
-      { q: 'Do I need a stick blender to make soap?', a: 'You can stir by hand, but it can take an hour or more to reach trace. A stick blender gets you there in minutes and is the one tool most soap makers say they would not be without.' }
+      { q: 'Do I need a stick blender to make soap?', a: 'You can stir by hand, but it can take an hour or more to reach trace. A stick blender gets you there in minutes and is the one tool most soap makers say they would not be without.' },
+      { q: 'Do I need a soap making kit to start?', a: 'No. You can buy the ten items above separately, and you may already own some of them, such as spatulas and a pot (kept for soap only once used). A kit can be convenient, but check its contents list against this page before you buy.' },
+      { q: 'What are the main materials used in soap making?', a: 'For cold process soap: oils or butters, lye (sodium hydroxide) and water, with fragrance and colour as optional extras. Work out the exact lye and water for your oils with a soap calculator. Melt and pour soap uses a ready-made base instead, so you do not handle lye at home.' },
+      { q: 'Is making soap at home easy?', a: 'Melt and pour is the easiest start because the base is already made. Cold process soap is very learnable for beginners, but it uses lye, so wear goggles and gloves, use a checked recipe and follow lye safety guidance every time.' }
     ]
   },
   {
@@ -830,14 +833,17 @@ export const posts: Post[] = [
   },
   {
     slug: 'best-stick-blenders-for-soap-making',
-    title: '7 Best Stick Blenders for Soap Making (2026)',
-    description: 'The best stick (immersion) blenders for cold process soap in 2026: Braun MultiQuick 7 and 5, Cuisinart Smart Stick, Hamilton Beach, KitchenAid, Vitamix and Mueller. What to look for, how to use one for soap, and answers to common questions.',
+    title: 'Stick Blender for Soap Making: 7 Best Picks and How to Choose (2026)',
+    description: 'Which stick blender for soap making? Choose a stainless steel, detachable shaft and a low or pulse speed. 7 picks for 2026, plus how to use one safely.',
     date: '2026-11-08',
     readTime: '8 min read',
     category: 'Beginner Guides',
     sections: [
       {
-        text: 'A stick blender (also called an immersion or hand blender) is the one tool that turns soap making from an hour of stirring into a few minutes. Almost any decent model will work, but some suit soap better than others. We picked these seven from models named as top choices in current 2026 kitchen reviews and models soap makers recommend on soap making forums. We have not lab-tested them ourselves; we tell you where each recommendation comes from.'
+        text: 'For soap making, use a handheld stick blender (also called an immersion or hand blender) with a stainless steel shaft and blade guard, a shaft that comes off for cleaning, and a low or pulse setting. Keep it for soap only. It brings cold process soap to trace in a few minutes instead of an hour or more of stirring by hand. You do not need an expensive model: many soap makers start with a budget blender and upgrade later.'
+      },
+      {
+        text: 'Below are seven models named as top choices in current 2026 kitchen reviews or recommended by soap makers on soap making forums. We have not lab-tested them ourselves; we tell you where each recommendation comes from.'
       },
       {
         heading: 'Quick answer',
@@ -923,7 +929,10 @@ export const posts: Post[] = [
       { q: 'Do you have to use an immersion blender for soap?', a: 'No, you can stir by hand, but it can take an hour or more to reach trace. A stick blender gets there in a few minutes, which is why almost all soap makers use one.' },
       { q: 'Is there a difference between a stick blender and an immersion blender?', a: 'No. Stick blender, immersion blender and hand blender are different names for the same tool: a handheld blender you put into the pot or jug.' },
       { q: 'Can I use my kitchen stick blender for soap?', a: 'You can, but once it has been used for soap it should never be used for food again. Most soap makers buy a separate, inexpensive blender kept only for soap.' },
-      { q: 'What is the best stick blender for soap making?', a: 'Look for a stainless steel shaft, a detachable shaft and a pulse or low speed. Popular choices include the Braun MultiQuick range, Cuisinart Smart Stick, Hamilton Beach and KitchenAid 2-Speed for budget, and Vitamix for premium.' }
+      { q: 'What is the best stick blender for soap making?', a: 'Look for a stainless steel shaft, a detachable shaft and a pulse or low speed. Popular choices include the Braun MultiQuick range, Cuisinart Smart Stick, Hamilton Beach and KitchenAid 2-Speed for budget, and Vitamix for premium.' },
+      { q: 'What blender should I use for soap making?', a: 'A handheld stick (immersion) blender that you put straight into the jug or pot of soap batter. Choose one with a stainless steel shaft and blade guard, not aluminium parts, because raw soap batter is caustic.' },
+      { q: 'Can I buy a stick blender from a soap supply shop?', a: 'Yes. Some soap suppliers, such as Bramble Berry in the US, sell their own stick blenders aimed at soap makers. Soap makers on Reddit mention that Bramble Berry sells spare shafts for its blender, which is handy if you want a separate shaft just for soap. A kitchen-brand blender works just as well if it meets the checklist above.' },
+      { q: 'Do I need a powerful stick blender for soap?', a: 'Not for small hobby batches. Short pulses with stirring in between matter more than power. A stronger motor helps with large or thick batches, and resting the motor between pulses stops a cheaper blender from overheating.' }
     ]
   },
   {
