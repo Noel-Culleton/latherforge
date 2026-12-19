@@ -196,6 +196,7 @@ export const posts: Post[] = [
       {
         heading: 'Equipment You Need',
         text: 'Before you start, gather the following equipment. You will also need pure sodium hydroxide; see where to buy lye in your country.',
+        link: { href: '/blog/where-to-buy-lye/', label: 'Where to buy lye for soap making in your country' },
         items: [
           'Digital kitchen scale (accurate to 1g)',
           'Two heat-safe jugs or bowls (stainless steel or HDPE plastic)',
@@ -804,14 +805,15 @@ export const posts: Post[] = [
   },
   {
     slug: 'best-essential-oils-for-soap',
-    title: '9 Best Essential Oils for Soap (and Which Ones Fade)',
-    description: 'Lavender, lemongrass, patchouli, cedarwood, litsea, peppermint, eucalyptus, tea tree and sweet orange in cold process soap: how well each scent holds, which fade, how to anchor them, and what allergens mean for your label.',
+    title: 'Essential Oils for Soap Making: 9 Best, Blends and Which Fade',
+    description: 'The best essential oils for soap making: 9 that hold or fade in cold process soap, popular blends, essential vs fragrance oils, which oils to use with care, and allergen labels.',
     date: '2026-11-08',
+    updated: '2026-12-19',
     readTime: '7 min read',
     category: 'Soap Making Basics',
     sections: [
       {
-        text: 'Essential oils behave differently in cold process soap. Lye and a long cure can weaken some scents, while others stay strong for months. Here are nine popular choices, how well soap makers commonly report they hold, and how to make lighter scents last longer.'
+        text: 'The best essential oils for soap making are the ones that survive lye and a long cure: lavender, lemongrass, patchouli, cedarwood and litsea cubeba usually hold well, while peppermint, eucalyptus, tea tree and sweet orange often fade unless you anchor them with a base note. Lavender is the usual first choice for beginners. Below are nine popular oils, how well soap makers commonly report they hold, simple blends, and which oils to use with care.'
       },
       {
         heading: 'Quick answer',
@@ -841,6 +843,29 @@ export const posts: Post[] = [
         ]
       },
       {
+        heading: 'Popular Essential Oil Blends for Soap',
+        text: 'Pair a top note that fades with a middle or base note that holds. These combinations use only the oils above and are common starting points among soap makers. Work out the amount of each oil from your supplier’s maximum use level, not by eye.',
+        items: [
+          'Lavender + cedarwood: soft floral over warm wood',
+          'Sweet orange + patchouli: bright citrus held down by an earthy base',
+          'Sweet orange + litsea cubeba + cedarwood: a citrus blend that lasts longer than orange alone',
+          'Eucalyptus + peppermint + lavender: a fresh “spa” scent',
+          'Lemongrass + cedarwood: fresh and woody'
+        ]
+      },
+      {
+        heading: 'Essential Oils vs Fragrance Oils in Soap',
+        text: 'Essential oils are distilled or pressed from plants. Fragrance oils are made from aroma compounds and give scents no plant can, such as vanilla, sea breeze or bakery notes. Both can be used in soap. If you choose a fragrance oil, buy one the supplier sells as skin-safe and tested in cold process soap, and ask for its IFRA certificate and allergen declaration. Some fragrance oils speed up trace, rice or separate in cold process, and those containing vanillin turn soap tan or brown as it cures, so read the supplier’s soap test notes before a full batch.'
+      },
+      {
+        heading: 'Essential Oils to Use With Care in Soap',
+        items: [
+          'Cinnamon bark, cassia and clove bud: strong skin sensitisers with very low maximum use levels in IFRA guidance. Many soap makers avoid them in bars.',
+          'Very costly oils such as rose and neroli: soap needs more oil than a leave-on product and washes off, so many soap makers keep these for other products.',
+          'Any oil without a safety data sheet or allergen declaration from the seller: you cannot work out a safe amount or your label without them.'
+        ]
+      },
+      {
         heading: 'How Much to Use, and Allergens',
         text: 'Do not guess usage rates. Each essential oil has its own safe maximum, so follow your supplier’s safety data and IFRA guidance, and have your recipe assessed. Essential oils contain fragrance allergens such as linalool and limonene, and under the expanded EU allergen rules some must be named on your label. Your supplier’s allergen declaration and your safety assessor decide what goes on the label.',
         link: { href: '/cpsr-for-soap/', label: 'Selling your soap? Read our CPSR and allergen guide' }
@@ -856,6 +881,10 @@ export const posts: Post[] = [
       { q: 'Which essential oils last longest in cold process soap?', a: 'Soap makers commonly find that lavender, lemongrass, patchouli, cedarwood and litsea cubeba hold well through the cure.' },
       { q: 'Why does orange essential oil fade in soap?', a: 'Citrus oils are light, volatile top notes, so much of the scent is lost during saponification and curing. Folded (concentrated) orange oil and a base note anchor help it last.' },
       { q: 'How much essential oil should I put in soap?', a: 'It depends on the oil. Each one has its own safe maximum, so follow your supplier’s safety data and IFRA guidance, and have your recipe checked by a safety assessor if you sell it.' },
+      { q: 'What essential oil is best for soap?', a: 'Lavender is the most common first choice: it holds well through the cure and blends with almost everything. Lemongrass, patchouli, cedarwood and litsea cubeba also hold well.' },
+      { q: 'What essential oils should not be used in soap?', a: 'Many soap makers avoid cinnamon bark, cassia and clove bud, which are strong skin sensitisers with very low maximum use levels. Avoid any oil whose seller cannot give you a safety data sheet and allergen declaration.' },
+      { q: 'How many drops of essential oil for 1 bar of soap?', a: 'Soap makers weigh essential oils instead of counting drops, because drop size changes with the oil and the dropper. Work out the amount from your supplier’s maximum use level and your recipe’s total oil weight.' },
+      { q: 'Can I use fragrance oils instead of essential oils in soap?', a: 'Yes, if the fragrance oil is sold as skin-safe and tested in cold process soap. Some fragrance oils speed up trace or discolour soap, so check the supplier’s soap test notes and IFRA certificate first.' },
       { q: 'Do essential oils need to be listed as allergens on soap labels?', a: 'Often, yes. Essential oils contain fragrance allergens such as linalool and limonene, which must be named when above the legal threshold (0.01% for rinse-off products like soap in the EU). Use your supplier’s allergen declaration.' }
     ]
   },
@@ -1191,7 +1220,8 @@ export const posts: Post[] = [
           'Soap needs caustic soda that is 98–99%+ sodium hydroxide, with nothing added.',
           'Australian safety data sheets list sodium hydroxide as a Class 8 dangerous good, so some sellers limit shipping or offer pick-up only.',
           'Soap suppliers are the safest source; hardware-store caustic soda works only if the label says pure sodium hydroxide.'
-        ]
+        ],
+        link: { href: '/blog/where-to-buy-lye/', label: 'Not in Australia? Where to buy lye in Ireland, the UK, the US, Canada and NZ' }
       },
       {
         heading: '1. Caustic soda (sodium hydroxide)',
@@ -1247,7 +1277,8 @@ export const posts: Post[] = [
           'Buy caustic soda labelled 98–99%+ sodium hydroxide, with nothing else in it.',
           'Some NZ sellers offer it pick-up only, because couriers treat it as a dangerous good.',
           'Check delivery before you plan a batch around it, especially if you are rural.'
-        ]
+        ],
+        link: { href: '/blog/where-to-buy-lye/', label: 'Not in New Zealand? Where to buy lye in Ireland, the UK, the US, Canada and Australia' }
       },
       {
         heading: '1. Where to buy caustic soda in NZ',
@@ -1616,12 +1647,14 @@ export const posts: Post[] = [
   },
   {
     slug: 'where-to-buy-lye',
-    title: 'Where to Buy Lye for Soap Making: Ireland, UK, US, Canada, Australia and NZ',
-    description: 'Where soap makers buy lye (sodium hydroxide or caustic soda) in Ireland, the UK, the US, Canada, Australia and New Zealand, what to check on the label, and why it ships differently.',
+    title: 'Where to Buy Lye for Soap Making (IE, UK, US, CA, AU, NZ)',
+    description: 'Where to buy lye for soap making: soap suppliers, online shops and hardware stores in Ireland, the UK, the US, Canada, Australia and NZ, plus what the label must say.',
     date: '2026-11-28',
+    updated: '2026-12-19',
     readTime: '6 min read',
     category: 'Supplies',
     sections: [
+      { text: 'Buy lye for soap making from a soap-making supplier or a large online shop, where it is sold as pure sodium hydroxide for soap. Supermarkets rarely stock it now. Some hardware and farm stores sell it in the drain-cleaning aisle, but only use a product whose label or safety data sheet says pure sodium hydroxide with nothing added.' },
       { text: 'Lye, caustic soda and sodium hydroxide (NaOH) are the same thing. The name changes by country, and so do the places that sell it. This guide covers where soap makers buy it, what to check before you pay, and why some sellers will not post it to you.' },
       {
         heading: 'Quick answers',
@@ -1642,7 +1675,7 @@ export const posts: Post[] = [
       },
       {
         heading: '2. Ireland',
-        text: 'Irish hardware shops, farm stores and online retailers sell caustic soda, mostly as a drain and surface cleaner. Some of these products work for soap, but only if the label or safety data sheet says pure sodium hydroxide. UK soap suppliers also sell it, but sodium hydroxide is a dangerous good for transport and some UK sellers restrict which destinations they send it to, so confirm they ship caustic soda to Ireland before you build a basket around it.',
+        text: 'Irish soap and craft suppliers sell it as caustic soda: Bomar.ie, for example, lists caustic soda (sodium hydroxide, lye) in 1kg and 5kg packs. Irish hardware shops, farm stores and online retailers also sell caustic soda, mostly as a drain and surface cleaner. Some of these products work for soap, but only if the label or safety data sheet says pure sodium hydroxide. UK soap suppliers also sell it, but sodium hydroxide is a dangerous good for transport and some UK sellers restrict which destinations they send it to, so confirm they ship caustic soda to Ireland before you build a basket around it.',
         shop: { label: 'Search sodium hydroxide for soap making on Amazon', query: 'sodium hydroxide soap making' }
       },
       {
@@ -1679,6 +1712,8 @@ export const posts: Post[] = [
       { q: 'Can I use hardware-store caustic soda to make soap?', a: 'Only if the label or safety data sheet says pure sodium hydroxide (about 98–99%+) with nothing added. Never use drain-cleaner gels or blends.' },
       { q: 'Why will some suppliers not ship lye to me?', a: 'Sodium hydroxide is classed as a dangerous good for transport (UN1823). Many sellers limit where they ship it, use ground couriers only, add a surcharge or offer pick-up only.' },
       { q: 'What lye do I need for liquid soap?', a: 'Liquid soap uses potassium hydroxide (KOH), not sodium hydroxide. Sodium hydroxide makes hard bar soap.' },
+      { q: 'Can you buy lye at the grocery store?', a: 'Rarely now. Most soap makers buy it from soap suppliers or online. Some hardware and farm stores stock caustic soda in the drain-cleaning aisle; use it only if the label says pure sodium hydroxide with nothing added.' },
+      { q: 'What can I substitute for lye in soap?', a: 'Nothing. All real soap is made with lye. If you do not want to handle it, use a melt and pour soap base, which has already been made with lye, so you only melt, scent and pour it.' },
       { q: 'How should I store lye?', a: 'Keep it in its sealed, labelled container, somewhere dry and out of reach of children and pets. Lye absorbs moisture from the air, which makes it clump and weigh inaccurately.' }
     ]
   }
