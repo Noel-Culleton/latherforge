@@ -147,6 +147,7 @@ export default function LyeCalculatorPage() {
               ))}
             </ul>
             <p style={{ marginTop: '1.25rem' }}><Link href="/soap-recipes/" style={{ color: '#5C3D2E', fontWeight: 600 }}>See all soap recipes →</Link></p>
+            <p style={{ marginTop: '0.75rem' }}><Link href="/blog/where-to-buy-lye/" style={{ color: '#5C3D2E', fontWeight: 600 }}>Where to buy lye for soap making →</Link></p>
           </div>
         </section>
 
