@@ -5,8 +5,8 @@ import Footer from '@/components/Footer'
 import AppPreview from '@/components/AppPreview'
 
 export const metadata: Metadata = {
-  title: 'Register Your Interest — LatherForge',
-  description: 'Be among the first to access LatherForge — the AI-powered business platform for handmade soap makers. Launching January 2027. Register your interest today.',
+  title: 'Get 3 Months Free — LatherForge Early Access',
+  description: 'Be among the first to access LatherForge — the AI-powered business platform for handmade soap makers. Launching January 2027. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months of Craft Pack free. No card needed to join.',
   alternates: { canonical: 'https://latherforge.com/early-access/' }
 }
 
@@ -42,26 +42,26 @@ export default function EarlyAccessPage() {
               fontFamily: 'Cormorant Garamond, serif', fontWeight: 500,
               color: '#FAF7F2', lineHeight: 1.15, marginBottom: '1.25rem'
             }}>
-              Be First to Access<br />
-              <em style={{ color: '#C9A84C', fontStyle: 'italic' }}>LatherForge</em>
+              Keep your soap recipes, batches<br />
+              <em style={{ color: '#C9A84C', fontStyle: 'italic' }}>and costs together</em>
             </h1>
             <p style={{ color: '#C9B49A', maxWidth: '500px', margin: '0 auto', fontSize: '1.05rem', lineHeight: 1.75, fontWeight: 300 }}>
-              Register your interest today. The first 300 people to sign up get 3 months free access and founding member pricing when we launch.
+              LatherForge helps soap makers manage recipes, track batches and know the cost of every bar. From recipe and batch records to labels, product photos and Shorts, LatherForge helps you make and present your soap in one place. Join now and we’ll email you when it opens on 1 January 2027.
             </p>
           </div>
         </section>
 
         {/* ZOHO FORM */}
-        <section style={{ background: '#FAF7F2', padding: '5rem 0' }}>
+        <section id="join" style={{ background: '#FAF7F2', padding: '5rem 0', scrollMarginTop: '90px' }}>
           <div className="container">
             <div className="signup-layout">
             <div style={{ minWidth: 0 }}>
               <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
                 <h2 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', color: '#3E2820', marginBottom: '0.75rem' }}>
-                  Register Your Interest
+                  Join LatherForge
                 </h2>
                 <p style={{ color: '#7A6E62', lineHeight: 1.7 }}>
-                  Fill in the form below. We will email you the moment LatherForge opens its doors.
+                  Leave your details below to join the launch list. The first 300 people to sign up get 3 months of Craft Pack free, then €29/month to continue. The offer ends at midnight on 26 December 2026 (Irish time). No card needed to join.
                 </p>
               </div>
 
@@ -78,7 +78,7 @@ export default function EarlyAccessPage() {
               </div>
 
               <p style={{ textAlign: 'center', marginTop: '1.25rem', fontSize: '0.8rem', color: '#9A8878' }}>
-                The 3 months free is limited to the first 300 sign-ups. No card is needed to start; to keep using LatherForge after the 3 months, you add payment details and choose a plan. Nothing is charged unless you do.{' '}
+                The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months of Craft Pack free. No card needed to join. To continue after the founder period, choose Craft Pack (€29/month), Business Pack (€49/month) or Studio (€89/month) and add payment details. Nothing is charged unless you do.{' '}
                 No spam. No selling your data. Just a single email when we launch.{' '}
                 See our <Link href="/privacy/" style={{ color: '#7A6E62', textDecoration: 'underline' }}>privacy policy</Link>.
               </p>
@@ -96,8 +96,8 @@ export default function EarlyAccessPage() {
           <div className="container">
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem', textAlign: 'center' }}>
               {[
-                { icon: '🎁', title: '3 Months Free', desc: 'For the first 300 sign-ups. No card needed to start' },
-                { icon: '💎', title: 'Founding Pricing', desc: 'Locked-in rate for life — never pay more than founding members' },
+                { icon: '🎁', title: '3 Months Free', desc: 'On the Craft Pack, for the first 300 people who sign up by midnight on 26 December 2026 (Irish time). No card needed to join' },
+                { icon: '💎', title: 'Monthly billing', desc: 'All plans are billed monthly. No yearly plans are available for now.' },
                 { icon: '🚀', title: 'Early Access', desc: 'Get in before the public launch in January 2027' },
                 { icon: '🗺️', title: 'Shape the Product', desc: 'Your feedback directly influences what we build next' }
               ].map((perk, i) => (

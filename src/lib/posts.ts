@@ -3,6 +3,7 @@ export interface Post {
   title: string
   description: string
   date: string
+  updated?: string
   readTime: string
   category: string
   sections: Array<{ heading?: string; text?: string; items?: string[]; link?: { href: string; label: string }; shop?: { label: string; query: string }; videos?: Array<{ id: string; title: string }> }>
@@ -14,6 +15,132 @@ export const amazonSearchUrl = (query: string) =>
   `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${AMAZON_TAG}`
 
 export const posts: Post[] = [
+{
+  "slug": "soap-moulds-cutters-cutting-boards",
+  "title": "Soap Moulds, Cutters & Cutting Boards: A Buying Guide",
+  "description": "Choose silicone soap moulds, loaf cutters and dedicated cutting boards. Compare cavity moulds, cutting boxes and wire cutters before shopping on Amazon US.",
+  "date": "2026-11-22",
+  "readTime": "8 min read",
+  "category": "Buying Guides",
+  "sections": [
+    {
+      "text": "Start with the bar shape and batch size you want, then choose a mould. Buy a cutter only if you need to slice a loaf. For a first batch, a simple cavity mould or supported silicone loaf mould is usually a more practical purchase than a large production cutter. This guide compares equipment types and what to check; it does not claim that we have tested individual Amazon products."
+    },
+    {
+      "heading": "Which setup suits you?",
+      "items": [
+        "No cutting: silicone cavity moulds make individual bars.",
+        "Flexible bar thickness: a supported silicone loaf mould, straight cutter and dedicated board.",
+        "More repeatable slices: a cutting box with a guide, or an adjustable single-wire cutter.",
+        "Regular larger batches: consider a multi-wire cutter after checking loaf dimensions and replacement-wire availability."
+      ]
+    },
+    {
+      "heading": "Silicone cavity moulds",
+      "text": "Choose simple shapes with a broad opening for easier unmoulding. Read the cavity dimensions rather than relying on photographs. Check that the manufacturer specifies suitability for your soap process and its temperatures. Support flexible moulds on a stable tray before pouring. Individual cavities also avoid the need to cut a salt-soap loaf.",
+      "shop": {
+        "label": "Browse silicone cavity moulds on Amazon US",
+        "query": "silicone rectangle soap cavity mold"
+      }
+    },
+    {
+      "heading": "Supported silicone loaf moulds",
+      "text": "A removable silicone liner inside a rigid support helps the sides keep their shape. Check internal length, width and depth, and whether the listing’s capacity refers to finished soap or oils. Those are not interchangeable. Leave working headroom and size your recipe for the actual mould.",
+      "shop": {
+        "label": "Browse supported silicone loaf moulds on Amazon US",
+        "query": "silicone soap loaf mold wooden support box"
+      }
+    },
+    {
+      "heading": "Soap cutting boards",
+      "text": "Choose a flat, washable, non-slip board that is wider and longer than your loaf. A plain polypropylene or polyethylene board is a practical dedicated cutting surface. Keep it for soap, separate from food preparation, and replace it if deep grooves make cleaning difficult. A board’s suitability for cutting does not make it a container for hot lye solution. A wooden cutting box is a guide, not necessarily a washable cutting surface.",
+      "shop": {
+        "label": "Browse soap cutting boards on Amazon US",
+        "query": "polypropylene cutting board non slip"
+      }
+    },
+    {
+      "heading": "Straight soap cutters",
+      "text": "A straight blade is a simple starting point for slicing a loaf. Check that the blade spans the full width and that the handle gives a secure grip. A ruler and guide help you repeat bar thickness. Keep fingers clear of the blade and cut on a stable surface. A decorative crinkle cutter is optional rather than a necessary first purchase.",
+      "shop": {
+        "label": "Browse straight soap cutters on Amazon US",
+        "query": "stainless steel straight soap cutter"
+      }
+    },
+    {
+      "heading": "Soap cutting boxes",
+      "text": "A guided box helps keep cuts square. Compare its usable width and height with your actual loaf, not the outside dimensions of the mould. Check whether the cutter is included, how bar thickness is set and whether the cutting surface can be cleaned. Avoid a bundle if its mould and cutter dimensions are not stated.",
+      "shop": {
+        "label": "Browse soap cutting boxes on Amazon US",
+        "query": "soap cutting box adjustable thickness guide"
+      }
+    },
+    {
+      "heading": "Single-wire soap cutters",
+      "text": "An adjustable stop can help produce repeatable bars. Check maximum loaf height and width, frame stability, wire tension adjustment and the availability of replacement wires. Follow the cutter manufacturer’s instructions for soap type and cutting time; do not force a wire through a loaf that has become too hard.",
+      "shop": {
+        "label": "Browse single-wire soap cutters on Amazon US",
+        "query": "single wire soap cutter adjustable"
+      }
+    },
+    {
+      "heading": "Multi-wire soap cutters",
+      "text": "Useful when you repeatedly cut the same loaf size and bar thickness. They take more storage space and may lock you into a fixed spacing. Check the number of bars per cut, usable loaf length, wire spacing and replacement parts before paying for the upgrade. For occasional small batches, a simpler cutter can be enough.",
+      "shop": {
+        "label": "Browse multi-wire soap cutters on Amazon US",
+        "query": "multi wire soap cutter"
+      }
+    },
+    {
+      "heading": "Check dimensions before buying",
+      "items": [
+        "Mould: internal length, width, depth and manufacturer’s capacity definition.",
+        "Board: enough room to support the loaf and the cut bars without overhang.",
+        "Cutter: maximum loaf width and height; guide spacing or adjustable stop.",
+        "Cleaning: removable parts and accessible corners.",
+        "Compatibility: manufacturer guidance for cold process, melt and pour or harder speciality bars."
+      ]
+    },
+    {
+      "heading": "Starting from nothing?",
+      "text": "Choose your soap process before buying a bundle. Equipment-only sets often omit ingredients, scales and protective equipment.",
+      "link": {
+        "href": "/blog/best-soap-making-kits-for-beginners/",
+        "label": "Compare beginner starter-kit options"
+      }
+    },
+    {
+      "heading": "Complete the workbench",
+      "text": "Scales, mixing tools and protective equipment come before decorative finishing tools.",
+      "link": {
+        "href": "/blog/soap-making-tools/",
+        "label": "See the essential equipment checklist"
+      }
+    },
+    {
+      "heading": "Further reading",
+      "text": "Compare the supplier guidance with the specifications of the exact item you buy. Amazon search results can include unsuitable products and sponsored listings.",
+      "link": {
+        "href": "https://www.brambleberry.com/shop-by-product/tools-and-accessories/tools",
+        "label": "Bramble Berry: soap-making tools and equipment"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a soap cutter for my first batch?",
+      "a": "Not if you use individual cavity moulds. A loaf needs cutting; a suitable straight cutter and dedicated stable board are a simpler starting point than a multi-wire cutter."
+    },
+    {
+      "q": "Can I use a kitchen cutting board for soap?",
+      "a": "Choose a suitable washable board and dedicate it to soap making. Do not alternate between soap and food preparation. Check that its size and grip suit your cutting setup."
+    },
+    {
+      "q": "Is a mould’s advertised weight the amount of oils to use?",
+      "a": "Not necessarily. Some sellers state finished soap capacity and others state oil weight. Check the manufacturer’s definition and dimensions before sizing your recipe."
+    }
+  ]
+},
   {
     slug: 'lye-calculator-guide',
     title: 'How to Use a Lye Calculator for Cold Process Soap',
@@ -68,7 +195,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Equipment You Need',
-        text: 'Before you start, gather the following equipment.',
+        text: 'Before you start, gather the following equipment. You will also need pure sodium hydroxide; see where to buy lye in your country.',
         items: [
           'Digital kitchen scale (accurate to 1g)',
           'Two heat-safe jugs or bowls (stainless steel or HDPE plastic)',
@@ -153,9 +280,10 @@ export const posts: Post[] = [
   },
   {
     slug: 'how-long-does-soap-need-to-cure',
-    title: 'How Long Does Soap Need to Cure? Cure Times for Every Type of Soap',
-    description: 'How long to cure cold process, hot process, castile, salt bar, milk and liquid soap, why curing matters, and how to tell when your soap is ready.',
+    title: 'How Long Does Soap Need to Cure? (and How to Cure It Faster)',
+    description: 'Cold process soap needs 4–6 weeks. Cure times for every soap type, how to cure soap properly and faster, and how to tell when your soap is ready.',
     date: '2026-09-27',
+    updated: '2026-12-12',
     readTime: '6 min read',
     category: 'Soap Making Basics',
     sections: [
@@ -181,7 +309,7 @@ export const posts: Post[] = [
         text: 'Most of the chemical reaction between lye and oils (saponification) is finished within 24–48 hours. Curing is mainly about water. Fresh soap can be 25–30% water; as that water evaporates the bar gets harder, milder and longer lasting, and the crystal structure of the soap settles so it lathers better. An under-cured bar is soft and dissolves quickly in the shower.'
       },
       {
-        heading: 'How to Cure Soap Properly',
+        heading: 'How to Cure Cold Process Soap Properly',
         items: [
           'Cut your loaf into bars and stand them on a rack or slatted shelf with space between each bar',
           'Keep them in a cool, dry room with good airflow, ideally 18–21°C',
@@ -191,13 +319,23 @@ export const posts: Post[] = [
         ]
       },
       {
+        heading: 'How to Cure Cold Process Soap Faster',
+        text: 'Curing is mostly water leaving the bar, so anything that means less water in the bar, or drier, moving air around it, shortens the cure. Nothing makes it instant.',
+        items: [
+          'Use less water: a water discount (less water than the standard 2:1 water-to-lye ratio) leaves less water to evaporate. Change only the water, never the lye or oil weights, and expect faster trace and more heat. Leave this until you have a few batches behind you.',
+          'Dry the air: cure in the driest room you have. A dehumidifier helps a lot in damp climates.',
+          'Move the air: space the bars on a rack so air reaches every side, and run a gentle fan in the room.',
+          'Warm, not hot: normal room temperature is enough. Ovens, radiators and direct sun can warp bars, fade colours and speed up rancidity.',
+          'Do not wrap early: plastic wrap and sealed boxes trap the water the bar is trying to lose.',
+          'Pick a firmer recipe: bars high in hard oils and butters firm up sooner than high olive oil bars, which need months.',
+          'Need bars sooner? Hot process soap is usable after about a week.'
+        ],
+        link: { href: '/lye-calculator/', label: 'Check lye and water for your recipe in the free soap calculator' }
+      },
+      {
         heading: 'How to Tell When Your Soap Is Ready',
         text: 'The most reliable test is weight. Weigh one bar each week and write it down. When the weight stops dropping, the water has gone and the bar is fully cured. Your batch records should also show the date each batch was made and when it will be ready, so you never sell or gift a bar too early.',
         link: { href: '/app/', label: 'Track cure dates with the free LatherForge soap calculator app' }
-      },
-      {
-        heading: 'Can You Speed Up the Cure?',
-        text: 'Using less water in your recipe (a stronger lye solution) shortens cure time a little, and hot process gives a usable bar sooner. But there is no real shortcut for a high olive oil bar. Warm rooms and fans help with airflow, but heat and direct sun can do more harm than good.'
       }
     ],
     faqs: [
@@ -216,6 +354,22 @@ export const posts: Post[] = [
       {
         q: 'Why does castile soap take so long to cure?',
         a: 'Olive oil makes a soft bar that holds on to water and lathers slowly at first. Over 6 to 12 months the bar hardens and the slimy lather becomes creamier, which is why castile makers cure for much longer than the usual 4–6 weeks.'
+      },
+      {
+        q: 'How do you cure cold process soap faster?',
+        a: 'Use a little less water in the recipe (change only the water, not the lye or oils), cure the bars in a dry room with a dehumidifier if the air is damp, space them on a rack with a gentle fan, and do not wrap them until they are cured. Avoid ovens and direct sun.'
+      },
+      {
+        q: 'Does a dehumidifier help soap cure faster?',
+        a: 'Yes. Curing is water evaporating from the bar, and drier air takes that water away faster. It makes the most difference in damp climates and rooms.'
+      },
+      {
+        q: 'Do sodium lactate or salt make soap cure faster?',
+        a: 'They make bars harder sooner, so you can unmould and cut earlier. The water still has to evaporate, so weigh a bar to see when it is really cured.'
+      },
+      {
+        q: 'How do you know when soap is fully cured?',
+        a: 'Weigh one bar every week. When the weight stops dropping, the water has gone and the bar is cured.'
       },
       {
         q: 'Can soap cure for too long?',
@@ -510,7 +664,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Track Every Batch in LatherForge',
-        text: "Most of these problems are solved by knowing exactly what you did last time. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 people on the waitlist get 3 months free, with no card needed to start.",
+        text: "Most of these problems are solved by knowing exactly what you did last time. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.",
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       {
@@ -526,10 +680,10 @@ export const posts: Post[] = [
   },
   {
     slug: 'soap-making-tools',
-    title: '10 Soap Making Tools You Actually Need (and 5 You Don’t)',
-    description: 'The essential cold process soap making equipment for beginners: safety gear, a digital scale, stick blender, lye-safe containers and moulds. Plus five things to skip, including aluminium and vinegar.',
-    date: '2026-11-08',
-    readTime: '7 min read',
+    title: 'Soap Making Equipment for Beginners: 10 Essentials (and 5 to Skip)',
+    description: 'The 10 pieces of soap making equipment a beginner needs for cold process soap, from goggles and a digital scale to moulds, plus 5 things to skip.',
+    date: '2026-11-22',
+    readTime: '10 min read',
     category: 'Beginner Guides',
     sections: [
       {
@@ -544,7 +698,7 @@ export const posts: Post[] = [
         ]
       },
       { heading: '1. Safety Goggles', text: 'Lye solution in the eye is a medical emergency. Wear goggles, not just glasses, every time you handle lye or raw soap batter.', shop: { label: 'Browse chemical splash goggles on Amazon', query: 'chemical splash safety goggles' } },
-      { heading: '2. Chemical-Resistant Gloves', text: 'Nitrile gloves protect your hands from lye solution and fresh soap batter, which stays caustic until it has saponified. Add long sleeves.', shop: { label: 'Browse nitrile gloves on Amazon', query: 'nitrile gloves' } },
+      { heading: '2. Chemical-Resistant Gloves', text: 'Choose chemical-resistant gloves using the lye supplier’s safety data and the glove manufacturer’s compatibility guidance. Material, thickness and contact time matter; do not assume any disposable nitrile glove is suitable. Add long sleeves.', shop: { label: 'Browse nitrile gloves on Amazon', query: 'nitrile gloves' } },
       { heading: '3. Digital Scale', text: 'Soap making is measured by weight, not volume. A digital kitchen scale that reads in grams is essential, and a scale that measures in 1 g steps or finer is better for small batches. Weigh the water too.', shop: { label: 'Browse digital scales (grams) on Amazon', query: 'digital kitchen scale grams 0.1g' } },
       { heading: '4. Stick Blender', text: 'A stick (immersion) blender brings soap to trace in minutes instead of the hour or more it takes by hand. Keep it for soap only.', link: { href: '/blog/best-stick-blenders-for-soap-making/', label: 'See our 7 best stick blenders for soap making' }, shop: { label: 'Browse stick blenders on Amazon', query: 'stick immersion blender' } },
       { heading: '5. Lye-Safe Container', text: 'Mix your lye solution in heavy-duty plastic marked with recycling code 5 (PP) or in stainless steel. Lye solution gets very hot, so choose something sturdy with a handle.', shop: { label: 'Browse PP #5 plastic pitchers on Amazon', query: 'polypropylene pitcher pp5 heavy duty' } },
@@ -564,9 +718,13 @@ export const posts: Post[] = [
           'Wooden spoons for mixing lye: lye breaks down wood over time, and it can splinter into your soap',
           'Glass for mixing lye: many soap makers avoid it, because the heat can crack it and lye can weaken glass over time',
           'Vinegar for lye splashes: rinse skin with plenty of cool running water instead, and get medical help for eyes or serious burns',
-          'Expensive all-in-one kits: they often come with small amounts and tools you will replace. Buy the essentials separately'
+          'Bundles without a clear contents list: compare the complete cost and suitability of the pieces you will actually use'
         ]
       },
+{"heading":"Shop by project","text":"Choose a starter kit for a first project, or buy only the missing tools below. The shopping buttons open Amazon US results using our affiliate links. Availability, delivery and suitability vary by seller; we have not tested the individual listings.","link":{"href":"/blog/best-soap-making-kits-for-beginners/","label":"Choose a beginner soap-making starter kit"}},
+{"heading":"Moulds, cutters and cutting boards","text":"Compare individual cavity moulds, supported loaf moulds, straight blades and wire cutters. Match the cutter to your mould dimensions before ordering.","link":{"href":"/blog/soap-moulds-cutters-cutting-boards/","label":"Read the mould, cutter and cutting-board buying guide"}},
+{"heading":"Dedicated cutting boards","text":"For slicing soap loaves, look for a flat washable board with a stable non-slip base and enough room for the full loaf. Keep it dedicated to soap rather than food. Buy this only if you plan to cut bars; individual cavity moulds do not need it.","shop":{"label":"Browse dedicated cutting boards on Amazon US","query":"polypropylene cutting board non slip"}},
+{"heading":"Soap loaf cutters","text":"Start with a straight cutter and a guide if you need even slices. Check usable width, height and cleaning access. Save a multi-wire cutter for regular batches that justify the cost and storage space.","shop":{"label":"Browse soap loaf cutters on Amazon US","query":"soap loaf cutter straight blade guide"}},
       {
         heading: 'Next Steps',
         text: 'Once you have your tools, follow a beginner recipe exactly, keep records of every batch, and let your soap cure fully before using it. Not in the UK or US? We have local guides to soap making supplies in Australia and in New Zealand.',
@@ -574,7 +732,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'One More Tool: Somewhere to Keep Your Records',
-        text: "Paper works (try our free printable batch journal). If you would rather keep it digital, LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 people on the waitlist get 3 months free, with no card needed to start.",
+        text: "Paper works (try our free printable batch journal). If you would rather keep it digital, LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.",
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always follow lye safety guidance and keep lye away from children and pets.' }
@@ -583,7 +741,10 @@ export const posts: Post[] = [
       { q: 'What equipment do I need to start making soap?', a: 'Safety goggles, chemical-resistant gloves, a digital scale that reads in grams, a stick blender, a lye-safe container (PP plastic code 5 or stainless steel), a mixing pot, a thermometer, silicone spatulas, a soap mould and a soap calculator.' },
       { q: 'Can I use aluminium for soap making?', a: 'No. Lye reacts with aluminium. Use stainless steel or heavy plastic marked with recycling code 5 (PP) instead.' },
       { q: 'Should I use vinegar on a lye burn?', a: 'No. Rinse the skin with plenty of cool running water. For eye contact or serious burns, get medical help straight away.' },
-      { q: 'Do I need a stick blender to make soap?', a: 'You can stir by hand, but it can take an hour or more to reach trace. A stick blender gets you there in minutes and is the one tool most soap makers say they would not be without.' }
+      { q: 'Do I need a stick blender to make soap?', a: 'You can stir by hand, but it can take an hour or more to reach trace. A stick blender gets you there in minutes and is the one tool most soap makers say they would not be without.' },
+      { q: 'Do I need a soap making kit to start?', a: 'No. You can buy the ten items above separately, and you may already own some of them, such as spatulas and a pot (kept for soap only once used). A kit can be convenient, but check its contents list against this page before you buy.' },
+      { q: 'What are the main materials used in soap making?', a: 'For cold process soap: oils or butters, lye (sodium hydroxide) and water, with fragrance and colour as optional extras. Work out the exact lye and water for your oils with a soap calculator. Melt and pour soap uses a ready-made base instead, so you do not handle lye at home.' },
+      { q: 'Is making soap at home easy?', a: 'Melt and pour is the easiest start because the base is already made. Cold process soap is very learnable for beginners, but it uses lye, so wear goggles and gloves, use a checked recipe and follow lye safety guidance every time.' }
     ]
   },
   {
@@ -629,7 +790,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Cost Your Oils Properly',
-        text: "Oil prices change, and so does your real cost per bar. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 people on the waitlist get 3 months free, with no card needed to start.",
+        text: "Oil prices change, and so does your real cost per bar. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.",
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Always run your recipe through a soap calculator and follow lye safety guidance.' }
@@ -686,7 +847,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Keep Your Fragrance Records Together',
-        text: "Every fragrance change is a new formula, with its own allergens and records. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 people on the waitlist get 3 months free, with no card needed to start.",
+        text: "Every fragrance change is a new formula, with its own allergens and records. LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you are not juggling paper notes and spreadsheets. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.",
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional, legal or medical advice. Some essential oils are not suitable for everyone; follow your supplier’s safety guidance.' }
@@ -700,14 +861,17 @@ export const posts: Post[] = [
   },
   {
     slug: 'best-stick-blenders-for-soap-making',
-    title: '7 Best Stick Blenders for Soap Making (2026)',
-    description: 'The best stick (immersion) blenders for cold process soap in 2026: Braun MultiQuick 7 and 5, Cuisinart Smart Stick, Hamilton Beach, KitchenAid, Vitamix and Mueller. What to look for, how to use one for soap, and answers to common questions.',
+    title: 'Stick Blender for Soap Making: 7 Best Picks and How to Choose (2026)',
+    description: 'Which stick blender for soap making? Choose a stainless steel, detachable shaft and a low or pulse speed. 7 picks for 2026, plus how to use one safely.',
     date: '2026-11-08',
     readTime: '8 min read',
     category: 'Beginner Guides',
     sections: [
       {
-        text: 'A stick blender (also called an immersion or hand blender) is the one tool that turns soap making from an hour of stirring into a few minutes. Almost any decent model will work, but some suit soap better than others. We picked these seven from models named as top choices in current 2026 kitchen reviews and models soap makers recommend on soap making forums. We have not lab-tested them ourselves; we tell you where each recommendation comes from.'
+        text: 'For soap making, use a handheld stick blender (also called an immersion or hand blender) with a stainless steel shaft and blade guard, a shaft that comes off for cleaning, and a low or pulse setting. Keep it for soap only. It brings cold process soap to trace in a few minutes instead of an hour or more of stirring by hand. You do not need an expensive model: many soap makers start with a budget blender and upgrade later.'
+      },
+      {
+        text: 'Below are seven models named as top choices in current 2026 kitchen reviews or recommended by soap makers on soap making forums. We have not lab-tested them ourselves; we tell you where each recommendation comes from.'
       },
       {
         heading: 'Quick answer',
@@ -784,8 +948,8 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you know exactly what worked and what each bar costs. The first 300 people on the waitlist get 3 months free, with no card needed to start.',
-        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: first 300 get 3 months free' }
+        text: 'LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you know exactly what worked and what each bar costs. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
+        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: 3 months free on the Craft Pack for the first 300 people who sign up by midnight on 26 December 2026 (Irish time)' }
       },
       { text: 'Information only. Recommendations are based on the published reviews and soap maker forums named above, not our own lab testing. Prices and models change, so check current details and reviews on Amazon before you buy. Always follow lye safety guidance.' }
     ],
@@ -793,7 +957,10 @@ export const posts: Post[] = [
       { q: 'Do you have to use an immersion blender for soap?', a: 'No, you can stir by hand, but it can take an hour or more to reach trace. A stick blender gets there in a few minutes, which is why almost all soap makers use one.' },
       { q: 'Is there a difference between a stick blender and an immersion blender?', a: 'No. Stick blender, immersion blender and hand blender are different names for the same tool: a handheld blender you put into the pot or jug.' },
       { q: 'Can I use my kitchen stick blender for soap?', a: 'You can, but once it has been used for soap it should never be used for food again. Most soap makers buy a separate, inexpensive blender kept only for soap.' },
-      { q: 'What is the best stick blender for soap making?', a: 'Look for a stainless steel shaft, a detachable shaft and a pulse or low speed. Popular choices include the Braun MultiQuick range, Cuisinart Smart Stick, Hamilton Beach and KitchenAid 2-Speed for budget, and Vitamix for premium.' }
+      { q: 'What is the best stick blender for soap making?', a: 'Look for a stainless steel shaft, a detachable shaft and a pulse or low speed. Popular choices include the Braun MultiQuick range, Cuisinart Smart Stick, Hamilton Beach and KitchenAid 2-Speed for budget, and Vitamix for premium.' },
+      { q: 'What blender should I use for soap making?', a: 'A handheld stick (immersion) blender that you put straight into the jug or pot of soap batter. Choose one with a stainless steel shaft and blade guard, not aluminium parts, because raw soap batter is caustic.' },
+      { q: 'Can I buy a stick blender from a soap supply shop?', a: 'Yes. Some soap suppliers, such as Bramble Berry in the US, sell their own stick blenders aimed at soap makers. Soap makers on Reddit mention that Bramble Berry sells spare shafts for its blender, which is handy if you want a separate shaft just for soap. A kitchen-brand blender works just as well if it meets the checklist above.' },
+      { q: 'Do I need a powerful stick blender for soap?', a: 'Not for small hobby batches. Short pulses with stirring in between matter more than power. A stronger motor helps with large or thick batches, and resting the motor between pulses stops a cheaper blender from overheating.' }
     ]
   },
   {
@@ -892,8 +1059,8 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers of soap, candles, bath bombs and skincare, launching on 1 January 2027. It keeps your recipes, batches, stock and true cost per item in one place, so you know what every candle really costs to make. The first 300 people on the waitlist get 3 months free, with no card needed to start.',
-        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: first 300 get 3 months free' }
+        text: 'LatherForge is our own app for soap makers, launching on 1 January 2027. It keeps your recipes, batches, stock and true cost per bar in one place. Candle tools are not part of the January launch, so if you make soap too, this is for you: the first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
+        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: 3 months free on the Craft Pack for the first 300 people who sign up by midnight on 26 December 2026 (Irish time)' }
       },
       { text: 'Information only. Picks are based on the published reviews, ratings and search results named above, not our own testing. Prices, contents and availability change; check current details and reviews before you buy. Follow the kit instructions and candle safety guidance.' }
     ],
@@ -905,113 +1072,110 @@ export const posts: Post[] = [
     ]
   },
   {
-    slug: 'best-soap-making-kits-for-beginners',
-    title: 'Best Soap Making Kits for Beginners: 2026 Gift Guide',
-    description: 'The best soap making kits for beginners in 2026, melt and pour and cold process: Bramble Berry, Craftzee, Makesy, Hinkler and VEVOR. Which type to choose, what a good kit includes, safety, and gift tips.',
-    date: '2026-11-08',
-    readTime: '9 min read',
-    category: 'Gift Guides',
-    sections: [
-      {
-        text: 'A soap making kit is a brilliant gift, but there are two very different kinds. Melt and pour kits are safe and easy for almost anyone. Cold process kits make soap from scratch with lye and are for adults who want the real craft. We picked these seven from kits that appear in Google’s top shopping results with strong ratings in November 2026. We have not tested them ourselves, and prices are as listed at the time of writing, so check the current price before you buy. If you make soap to sell rather than buying a kit as a present, see our guide to soap gift sets.'
-      },
-      {
-        heading: 'Quick picks',
-        items: [
-          'Best cold process kit overall: Bramble Berry Natural Soap Kit for Beginners',
-          'Best value cold process kit: Bramble Berry Beginner’s Cold Process Soap Kit',
-          'Best melt and pour kit: Craftzee Large Soap Making Kit',
-          'Best stylish melt and pour gift: Makesy soap making kits',
-          'Best budget melt and pour kit: Bramble Berry Raspberry Vanilla Soap Starter Kit',
-          'Best family craft gift: Hinkler Create Your Own Deluxe Soap Kit',
-          'Best budget tool set: VEVOR Soap Making Kit'
-        ]
-      },
-      {
-        heading: 'Melt and Pour or Cold Process?',
-        items: [
-          'Melt and pour: you melt a ready-made soap base, add colour and scent, and pour. No lye handling, ready to use once it sets. Best for children (with adult help), quick gifts and total beginners',
-          'Cold process: you make soap from oils and lye. More creative control and a true handmade bar, but it needs safety gear, accurate weighing and a 4 to 6 week cure. Adults only',
-          'Not sure? Start with melt and pour. You can always move on to cold process later'
-        ]
-      },
-      {
-        heading: '1. Bramble Berry Natural Soap Kit for Beginners',
-        text: 'Rated 4.8 stars from 42 reviews in Google Shopping (November 2026), at about $99.99. A cold process kit; a reviewer on Bramble Berry’s site says it includes clear instructions, all the ingredients, a mould, a scale and some safety gear. Bramble Berry sells it directly; check Amazon too.',
-        shop: { label: 'Check price on Amazon', query: 'Bramble Berry cold process soap making kit beginners' }
-      },
-      {
-        heading: '2. Bramble Berry Beginner’s Cold Process Soap Kit',
-        text: 'Rated 4.7 stars from 41 reviews, at about $69.99. Reviewers mention an easy-to-follow recipe and easy-to-measure ingredients. A lower-cost way into cold process soap.',
-        shop: { label: 'Check price on Amazon', query: 'Bramble Berry beginner cold process soap kit' }
-      },
-      {
-        heading: '3. Craftzee Large Soap Making Kit',
-        text: 'A melt and pour kit with a shea butter soap base, rated 4.6 stars from 73 reviews, at about $99.99. Reviewers say it comes with everything needed to get started. A generous gift for someone who wants to make lots of bars.',
-        shop: { label: 'Check price on Amazon', query: 'Craftzee soap making kit shea butter' }
-      },
-      {
-        heading: '4. Makesy Soap Making Kits',
-        text: 'Makesy ranks on Google’s first page for beginner melt and pour kits, with premium bases, colours and fragrances. Like Makesy’s candle kits, they are designed to look good, which makes them a strong gift.',
-        shop: { label: 'Check price on Amazon', query: 'Makesy soap making kit melt and pour' }
-      },
-      {
-        heading: '5. Bramble Berry Raspberry Vanilla Soap Starter Kit',
-        text: 'A budget melt and pour kit at about $29.99, rated 5 stars from 3 reviews. A reviewer notes you do not need a scale. A simple, affordable first try.',
-        shop: { label: 'Check price on Amazon', query: 'Bramble Berry melt and pour soap starter kit' }
-      },
-      {
-        heading: '6. Hinkler Create Your Own Deluxe Soap Kit',
-        text: 'A craft-style soap kit at about $38.99, rated 4.8 stars from 6 reviews. A fun family or teen gift; check the box for the recommended age and what is included.',
-        shop: { label: 'Check price on Amazon', query: 'Hinkler Create Your Own Deluxe Soap Kit' }
-      },
-      {
-        heading: '7. VEVOR Soap Making Kit',
-        text: 'A budget tool set at about $21.76, rated 4.8 stars from 35 reviews: a bamboo cutting box, silicone mould, straight and wavy cutters, bags and stickers. It is equipment rather than ingredients, so it suits someone who already has soap base or makes cold process soap.',
-        shop: { label: 'Check price on Amazon', query: 'VEVOR soap making kit cutting box silicone mold' }
-      },
-      {
-        heading: 'Soap Making Safety',
-        items: [
-          'Cold process kits contain lye (sodium hydroxide): adults only, with goggles, gloves and long sleeves',
-          'Always add lye to water, never water to lye, and work somewhere well ventilated',
-          'If lye splashes on skin, rinse with plenty of cool running water',
-          'Melt and pour base gets hot: an adult should melt and pour it for children',
-          'Keep all soap making supplies away from food areas and out of reach of children and pets'
-        ]
-      },
-      {
-        heading: 'Gift Tips',
-        items: [
-          'Order early in November and December, as popular kits sell out',
-          'Add a stick blender for a cold process soap maker, or extra soap base for a melt and pour fan',
-          'Pair the kit with our free printable soap batch journal so they can record every batch'
-        ],
-        link: { href: '/free-soap-journal/', label: 'Download the free printable soap batch journal' }
-      },
-      {
-        heading: 'More Guides',
-        items: [
-          'Best stick blenders for soap making',
-          '10 soap making tools you actually need',
-          'Best candle making kits for beginners'
-        ],
-        link: { href: '/blog/best-candle-making-kits-for-beginners/', label: 'Best Candle Making Kits for Beginners: 2026 Gift Guide' }
-      },
-      {
-        heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers of soap, candles, bath bombs and skincare, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place, and our free soap calculator works out lye for any cold process recipe. The first 300 people on the waitlist get 3 months free, with no card needed to start.',
-        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: first 300 get 3 months free' }
-      },
-      { text: 'Information only. Picks are based on published ratings, reviews and search results named above, not our own testing. Prices, contents and availability change; check current details and reviews before you buy. Always follow the kit instructions and lye safety guidance.' }
-    ],
-    faqs: [
-      { q: 'What is the best soap making kit for beginners?', a: 'For an easy start, choose a melt and pour kit such as Craftzee or Makesy. For real from-scratch soap, Bramble Berry’s Natural Soap Kit for Beginners is one of the highest-rated cold process kits in 2026.' },
-      { q: 'What is the difference between melt and pour and cold process soap kits?', a: 'Melt and pour kits use a ready-made soap base that you melt, scent and pour, with no lye handling. Cold process kits make soap from oils and lye, need safety gear and accurate weighing, and the bars must cure for 4 to 6 weeks.' },
-      { q: 'Are soap making kits safe for kids?', a: 'Melt and pour kits can be a fun family activity if an adult melts and pours the hot base. Cold process kits use lye and are for adults only.' },
-      { q: 'Do soap making kits make good Christmas gifts?', a: 'Yes. They are one of the most searched craft gifts in November and December. Order early, check what is included, and consider adding extra base or a stick blender.' }
-    ]
-  },
+  "slug": "best-soap-making-kits-for-beginners",
+  "title": "Soap Making Starter Kits: What Beginners Should Buy",
+  "description": "Choose a melt-and-pour kit, a cold-process starter setup or a mould-and-cutter set. Compare contents, missing essentials and Amazon US shopping options.",
+  "date": "2026-11-22",
+  "readTime": "8 min read",
+  "category": "Buying Guides",
+  "sections": [
+    {
+      "text": "The best starter kit is the one that matches the soap you want to make. For an easy first project, choose a melt-and-pour kit with soap base and instructions. To make soap from oils, choose a cold-process setup with accurate weighing and suitable protective equipment. A mould-and-cutter bundle is only equipment: it may contain no soap ingredients at all. This is a buying checklist, not a hands-on ranking of individual products."
+    },
+    {
+      "heading": "Choose your starting point",
+      "items": [
+        "First craft project or gift: melt-and-pour base, a simple silicone mould and clear instructions.",
+        "Soap from scratch: a cold-process recipe, its exact ingredients, scales, protective equipment and compatible mixing tools.",
+        "Already making soap: a mould-and-cutter bundle can be useful if its dimensions match your batches.",
+        "Compare the whole basket, including delivery and missing equipment, rather than the number of pieces printed on the box. If you are choosing between soap and candle making kits as a gift, read our separate candle guide too."
+      ]
+    },
+    {
+      "heading": "Melt-and-pour starter kits",
+      "text": "Look for the weight and ingredient list of the included soap base, a reusable mould, skin-use colourants and fragrance with usage instructions. Confirm whether a heat-safe melting container and thermometer are supplied. Hot melted base needs careful handling; follow the kit’s age guidance and supervise children. Skip bundles that do not identify their soap base or provide instructions.",
+      "shop": {
+        "label": "Browse melt-and-pour starter kits on Amazon US",
+        "query": "melt and pour soap making starter kit soap base silicone mold"
+      }
+    },
+    {
+      "heading": "Cold-process starter kits",
+      "text": "Look for a complete, weight-based recipe and a clear contents list. Check whether sodium hydroxide, oils, a scale and protective equipment are actually included; shipping restrictions and seller bundles vary. Do not assume a craft kit is suitable for handling lye. If you change any oils or batch quantities, recalculate the recipe before making it.",
+      "items": [
+        "Check chemical-splash goggles and gloves against the lye supplier’s safety data.",
+        "Check containers for both heat resistance and compatibility with sodium hydroxide at the concentration used.",
+        "Keep the tools dedicated to soap making. Allow the recipe’s full cure time before use."
+      ],
+      "shop": {
+        "label": "Browse cold-process starter kits on Amazon US",
+        "query": "cold process soap making starter kit"
+      }
+    },
+    {
+      "heading": "Mould-and-cutter starter sets",
+      "text": "A silicone loaf liner, supporting box and straight cutter are a practical equipment combination. Check the mould’s internal dimensions, the cutter’s maximum loaf width and whether a cutting guide is included. Small bags, stickers and decorative pieces can make a set look larger without supplying essential tools.",
+      "shop": {
+        "label": "Browse mould-and-cutter starter sets on Amazon US",
+        "query": "soap making silicone loaf mold wooden box cutter set"
+      }
+    },
+    {
+      "heading": "Build your own starter basket",
+      "items": [
+        "Melt and pour: base, mould, suitable melting container, spatula and thermometer; add fragrance only with documented usage guidance.",
+        "Cold process: goggles, suitable gloves, accurate scale, compatible lye container, stainless mixing vessel, immersion blender, spatula, thermometer and mould.",
+        "Use a calculator and a documented beginner recipe. Colourants, stamps, packaging and a multi-bar cutter can wait."
+      ]
+    },
+    {
+      "heading": "Buy only the missing pieces",
+      "text": "Use the equipment guide to compare scales, blenders, moulds, cutting boards and cutters before adding duplicates to your basket.",
+      "link": {
+        "href": "/blog/soap-making-tools/",
+        "label": "See the soap-making equipment buying guide"
+      }
+    },
+    {
+      "heading": "Choose a mould that fits",
+      "text": "A cavity mould removes the cutting step; a loaf mould gives you more control over bar thickness.",
+      "link": {
+        "href": "/blog/soap-moulds-cutters-cutting-boards/",
+        "label": "Compare moulds, cutters and cutting boards"
+      }
+    },
+    {
+      "heading": "Plan the first batch",
+      "text": "Write down your ingredients, quantities and observations so that your second batch is easier to repeat. For presentation ideas after the soap is ready, see our guide to soap gift sets.",
+      "link": {
+        "href": "/free-soap-journal/",
+        "label": "Download the free soap batch journal"
+      }
+    },
+    {
+      "heading": "Supplier example: what a contents list should show",
+      "text": "Bramble Berry’s Melt and Pour Beginner Creator Kit lists its soap bases, moulds, colourants, fragrances and equipment separately. Use that level of detail as a checklist when comparing any seller. This is a supplier reference, not a claim that the same kit is stocked on Amazon.",
+      "link": {
+        "href": "https://www.brambleberry.com/shop-by-product/kits/soap-making/melt-and-pour-beginner-creator-kit/V700115.html",
+        "label": "View the supplier’s kit contents and instructions"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a soap-making kit include lye?",
+      "a": "Some cold-process kits do; many equipment bundles and melt-and-pour kits do not. Read the exact seller’s contents list. Melt-and-pour uses prepared soap base and does not require you to mix lye."
+    },
+    {
+      "q": "Should I buy a kit or separate tools?",
+      "a": "A kit is convenient when its contents match your project. Separate tools can be a better fit when you already own suitable dedicated equipment. Compare the complete delivered cost, including missing items."
+    },
+    {
+      "q": "Are these Amazon product reviews?",
+      "a": "No. These are buying criteria and links to Amazon US search results. We have not tested the individual listings and do not quote live prices or ratings."
+    }
+  ]
+},
   {
     slug: 'soap-making-supplies-australia',
     title: 'Soap Making Supplies in Australia: Caustic Soda, Oils and Moulds',
@@ -1052,12 +1216,12 @@ export const posts: Post[] = [
       },
       {
         heading: 'Work out your recipe first',
-        text: 'Run your recipe through a lye calculator before you order, so you buy the right amount of caustic soda for every batch. Across the Tasman? See our guide to soap making supplies in New Zealand.',
+        text: 'Run your recipe through a lye calculator before you order, so you buy the right amount of caustic soda for every batch. Across the Tasman? See our guide to soap making supplies in New Zealand. Shopping in another country? See where to buy lye worldwide.',
         link: { href: '/lye-calculator/', label: 'Open the free soap calculator' }
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or safety advice. Supplier details come from each business’s own description or are marked as personal reports; check current details before you buy. Always follow lye safety guidance: goggles, gloves, and caustic soda into water, never water into caustic soda.' }
@@ -1070,8 +1234,8 @@ export const posts: Post[] = [
   },
   {
     slug: 'soap-making-supplies-nz',
-    title: 'Soap Making Supplies and Caustic Soda in New Zealand',
-    description: 'Where Kiwi soap makers buy caustic soda (sodium hydroxide), what to check on the label, and why some sellers only offer pick-up.',
+    title: 'Soap Making Supplies NZ: Where to Buy Caustic Soda',
+    description: 'Soap making supplies in New Zealand: where Kiwi soap makers buy caustic soda (sodium hydroxide), what to check on the label, and pick-up rules.',
     date: '2026-11-09',
     readTime: '4 min read',
     category: 'Supplies',
@@ -1112,12 +1276,12 @@ export const posts: Post[] = [
       },
       {
         heading: 'Work out how much you need first',
-        text: 'Run your recipe through a lye calculator before you buy, so you know exactly how much caustic soda each batch needs. Buying from Australia instead? See our guide to soap making supplies in Australia.',
+        text: 'Run your recipe through a lye calculator before you buy, so you know exactly how much caustic soda each batch needs. Buying from Australia instead? See our guide to soap making supplies in Australia. Elsewhere? See where to buy lye in your country.',
         link: { href: '/lye-calculator/', label: 'Open the free soap calculator' }
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or safety advice. Seller details come from each seller’s own product page; prices, stock and delivery change, so check before you buy. Always follow lye safety guidance.' }
@@ -1181,7 +1345,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not legal or professional advice. Based on Health Canada’s published guidance; rules change, so check Health Canada’s cosmetics pages before you sell. Always follow lye safety guidance when making soap.' }
@@ -1195,9 +1359,10 @@ export const posts: Post[] = [
   },
   {
     slug: 'what-is-lather-in-soap',
-    title: 'What Is Lather in Soap? What Makes Soap Bubble (and What Kills It)',
-    description: 'What lather in soap is, which oils make big bubbles or creamy lather, why hard water and recipe choices change it, and how to get more lather from handmade soap.',
+    title: 'Soap Lather: Meaning, What Makes Soap Lather and How to Get More',
+    description: 'Soap lather is the foam soap makes when it traps air in water. See what makes soap lather, foam vs lather, why hard water kills it, and how to get more.',
     date: '2026-11-09',
+    updated: '2026-12-12',
     readTime: '5 min read',
     category: 'Soap Making Basics',
     sections: [
@@ -1212,13 +1377,26 @@ export const posts: Post[] = [
         ]
       },
       {
+        heading: 'Lather vs foam: what the words mean',
+        items: [
+          'Lather is the foam made by soap or detergent with water, usually when you rub, wash or shave.',
+          'Foam is the wider word for any mass of bubbles in a liquid, such as the head on a drink. All lather is foam, but not all foam is lather.',
+          'Other words for lather: suds, froth and foam. "To lather" also means to rub soap on until it foams.'
+        ]
+      },
+      {
+        heading: 'What chemical makes soap lather?',
+        text: 'Soap itself is the foaming agent. Bar soap is the sodium salt of fatty acids, and liquid soap is the potassium salt. Which fatty acids are in the oils decides the lather: lauric and myristic acids (high in coconut, palm kernel and babassu oils) give big, quick bubbles; ricinoleic acid from castor oil makes lather stable; palmitic and stearic acids (palm, tallow, shea and cocoa butter) give a dense, creamy lather.'
+      },
+      {
         heading: '1. Big bubbles vs creamy lather',
         items: [
           'Big, fluffy bubbles: coconut oil, palm kernel oil, babassu oil.',
           'Stable, creamy lather: castor oil (usually 5–10% of the oils), plus butters such as shea and cocoa, and animal fats such as tallow and lard.',
           'Low, gentle lather: olive, sunflower, sweet almond and other soft oils.'
         ],
-        text: 'Most recipes mix these on purpose: enough coconut for bubbles, a little castor to hold them, and conditioning oils for a mild bar.'
+        text: 'Most recipes mix these on purpose: enough coconut for bubbles, a little castor to hold them, and conditioning oils for a mild bar.',
+        videos: [{ id: 'N95_chE5Ilg', title: 'What Makes Soap Lather? (LatherForge Short)' }]
       },
       {
         heading: '2. Ways to boost lather in handmade soap',
@@ -1248,22 +1426,29 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always follow lye safety guidance: goggles, gloves, and lye into water, never water into lye.' }
     ],
     faqs: [
       { q: 'What is lather in soap?', a: 'Lather is the foam made when soap molecules trap tiny pockets of air in water as you rub the bar.' },
-      { q: 'What makes soap lather more?', a: 'Oils like coconut, palm kernel and babassu give big bubbles, castor oil stabilises them, and a little sugar in the water can boost lather. Soft water helps too.' },
+      { q: 'What does soap lather mean?', a: 'Soap lather means the foam a bar makes with water. Soap makers describe it as bubbly (big, quick bubbles) or creamy (small, dense, longer-lasting bubbles).' },
+      { q: 'What can I add to soap to make it lather?', a: 'Oils like coconut, palm kernel and babassu give big bubbles, castor oil stabilises them, and a little sugar in the water can boost lather. Soft water helps too.' },
       { q: 'Why does my handmade soap not lather?', a: 'Common reasons are a recipe high in soft oils like olive, hard water, a very high superfat, lots of salt, or soap that has not cured long enough.' },
-      { q: 'Does more lather mean the soap cleans better?', a: 'No. Lather is mostly about feel. Low-lather soaps such as castile still clean well.' }
+      { q: 'Why doesn’t my soap lather anymore?', a: 'Hard water is the usual reason: its minerals react with soap and form scum instead of bubbles. With handmade soap, a recipe high in soft oils, a very high superfat or a bar that has not cured long enough can also give weak lather.' },
+      { q: 'Does soft water help soap lather?', a: 'Yes. Soft water has fewer minerals to react with the soap, so the same bar makes more lather in soft water than in hard water.' },
+      { q: 'Does more lather mean the soap cleans better?', a: 'No. Lather is mostly about feel. Low-lather soaps such as castile still clean well.' },
+      { q: 'What is the difference between foam and lather?', a: 'Lather is the foam made by soap or detergent with water as you wash or shave. Foam is the general word for any mass of bubbles in a liquid, so all lather is foam but not all foam is lather.' },
+      { q: 'What is another name for lather?', a: 'Suds, froth and foam all mean much the same thing. Shavers and soap makers usually say lather.' },
+      { q: 'What chemical makes soap lather?', a: 'Soap itself: the sodium or potassium salts of fatty acids. In handmade soap, lauric and myristic acids (from coconut, palm kernel and babassu oils) give the big bubbles and ricinoleic acid from castor oil keeps the lather stable.' },
+      { q: 'What is a good foaming agent for soap making?', a: 'In cold process soap the foaming comes from your oils: coconut, palm kernel or babassu oil for bubbles and a little castor oil to stabilise them. Some makers also dissolve a small amount of sugar in the water. Run any recipe change through a lye calculator.' }
     ]
   },
   {
     slug: 'what-is-a-salt-bar',
-    title: 'What Is a Salt Bar? Salt Soap Explained',
-    description: 'What a salt bar is, why salt bar recipes use so much coconut oil and a high superfat, how much salt to use, and why you cut salt soap early.',
+    title: 'What Is a Salt Bar? Oils, Salt Ratio and Cutting',
+    description: 'Salt bars explained: why they use so much coconut oil and a high superfat, which salt to use and how much, and why you must cut salt soap early.',
     date: '2026-11-09',
     readTime: '4 min read',
     category: 'Soap Making Basics',
@@ -1301,7 +1486,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always run your own recipe through a lye calculator and follow lye safety guidance.' }
@@ -1358,7 +1543,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional advice. Always follow lye safety guidance: goggles, gloves, and lye into water, never water into lye.' }
@@ -1418,7 +1603,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not legal or professional advice. Labelling and safety rules depend on where you sell.' }
@@ -1664,6 +1849,74 @@ export const posts: Post[] = [
       { q: 'How much tallow should I use in soap?', a: 'Most recipes use 50–80% tallow. 100% tallow soap works but lathers less.' },
       { q: 'What is sodium tallowate?', a: 'The ingredient name for tallow that has been made into soap with sodium hydroxide.' },
       { q: 'Is tallow soap vegan?', a: 'No. Tallow is an animal fat.' }
+    ]
+  },
+  {
+    slug: 'where-to-buy-lye',
+    title: 'Where to Buy Lye for Soap Making: Ireland, UK, US, Canada, Australia and NZ',
+    description: 'Where soap makers buy lye (sodium hydroxide or caustic soda) in Ireland, the UK, the US, Canada, Australia and New Zealand, what to check on the label, and why it ships differently.',
+    date: '2026-11-28',
+    readTime: '6 min read',
+    category: 'Supplies',
+    sections: [
+      { text: 'Lye, caustic soda and sodium hydroxide (NaOH) are the same thing. The name changes by country, and so do the places that sell it. This guide covers where soap makers buy it, what to check before you pay, and why some sellers will not post it to you.' },
+      {
+        heading: 'Quick answers',
+        items: [
+          'For bar soap you need sodium hydroxide (NaOH). Liquid soap uses potassium hydroxide (KOH) instead.',
+          'Buy it from a soap supplier where you can. Hardware or farm-shop caustic soda only works if the label or safety data sheet says pure sodium hydroxide with nothing added.',
+          'Sodium hydroxide is a dangerous good for transport (UN1823), so many sellers limit where they ship it or add a surcharge. Check delivery before you order.'
+        ]
+      },
+      {
+        heading: '1. What to check before you buy',
+        items: [
+          'The label or safety data sheet lists sodium hydroxide only, about 98–99%+ pure. Soap suppliers often sell it as food grade or for soap making.',
+          'Never use drain-cleaner gels or blends. If other ingredients are listed, it is not for soap.',
+          'Buy it sealed and keep it sealed. Lye pulls moisture from the air, and damp beads weigh wrong.',
+          'Beads, flakes and powder all work. Weigh by grams, never by volume.'
+        ]
+      },
+      {
+        heading: '2. Ireland',
+        text: 'Irish hardware shops, farm stores and online retailers sell caustic soda, mostly as a drain and surface cleaner. Some of these products work for soap, but only if the label or safety data sheet says pure sodium hydroxide. UK soap suppliers also sell it, but sodium hydroxide is a dangerous good for transport and some UK sellers restrict which destinations they send it to, so confirm they ship caustic soda to Ireland before you build a basket around it.',
+        shop: { label: 'Search sodium hydroxide for soap making on Amazon', query: 'sodium hydroxide soap making' }
+      },
+      {
+        heading: '3. United Kingdom',
+        text: 'UK soap suppliers sell sodium hydroxide labelled for soap making. The Soap Kitchen and Supplies for Candles both list it in 1kg and 25kg sizes, and The Soapery sells a 1kg pack. Bulk 25kg bags can take longer or have extra shipping restrictions, so order early if you need a lot for the Christmas rush.'
+      },
+      {
+        heading: '4. United States',
+        text: 'In the US it is sold as lye. Dedicated soap and lye sellers include Essential Depot, Bramble Berry, Certified Lye and Bulk Apothecary. Essential Depot says its food-grade lye is made in the USA. Bulk Apothecary says its lye meets Food Chemicals Codex specifications and that it keeps records of who it sells to. Some soap makers report buying lye at farm and hardware stores in a pinch; the same rule applies: pure sodium hydroxide on the label, nothing else.'
+      },
+      {
+        heading: '5. Canada',
+        text: 'Canadian soap suppliers sell sodium hydroxide but ship it under dangerous-goods rules. Voyageur Soap & Candle says it ships sodium hydroxide only within Canada, by ground courier, with a dangerous-goods surcharge. Soap & More says it does not ship lye outside Canada and that its 25kg bags are pick-up only. Selling what you make? See our guide to selling soap in Canada.'
+      },
+      {
+        heading: '6. Australia and New Zealand',
+        text: 'In both countries it is usually sold as caustic soda, and big overseas suppliers often will not send it. We have a separate guide for each country covering local suppliers and what to look for: soap making supplies in Australia and soap making supplies in New Zealand.',
+        link: { href: '/blog/soap-making-supplies-australia/', label: 'Read: soap making supplies in Australia' }
+      },
+      {
+        heading: 'Work out how much you need first',
+        text: 'Run your recipe through a lye calculator before you order, so you know exactly how much lye each batch needs and do not overbuy something that has to be stored carefully. New to soap? Start with our cold process soap beginners guide.',
+        link: { href: '/lye-calculator/', label: 'Open the free soap calculator' }
+      },
+      {
+        heading: 'Join LatherForge',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place, so you can see when your lye is running low. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack (after that, new makers get a 14-day free trial), with no card needed to start.',
+        link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
+      },
+      { text: 'Information only. Not professional or safety advice. Supplier details come from each business’s own website or are marked as personal reports; shipping rules and stock change, so check current details before you buy. Always follow lye safety guidance: goggles, gloves, good ventilation, keep it away from children and pets, and add lye to water, never water to lye.' }
+    ],
+    faqs: [
+      { q: 'Is caustic soda the same as lye?', a: 'Yes. Caustic soda, lye and sodium hydroxide (NaOH) are the same chemical. US makers usually say lye; Ireland, the UK, Australia and New Zealand usually say caustic soda.' },
+      { q: 'Can I use hardware-store caustic soda to make soap?', a: 'Only if the label or safety data sheet says pure sodium hydroxide (about 98–99%+) with nothing added. Never use drain-cleaner gels or blends.' },
+      { q: 'Why will some suppliers not ship lye to me?', a: 'Sodium hydroxide is classed as a dangerous good for transport (UN1823). Many sellers limit where they ship it, use ground couriers only, add a surcharge or offer pick-up only.' },
+      { q: 'What lye do I need for liquid soap?', a: 'Liquid soap uses potassium hydroxide (KOH), not sodium hydroxide. Sodium hydroxide makes hard bar soap.' },
+      { q: 'How should I store lye?', a: 'Keep it in its sealed, labelled container, somewhere dry and out of reach of children and pets. Lye absorbs moisture from the air, which makes it clump and weigh inaccurately.' }
     ]
   }
 

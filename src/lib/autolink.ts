@@ -14,6 +14,7 @@ const rule = (href: string, terms: string[]): LinkRule => ({
 })
 
 const BASE_RULES: LinkRule[] = [
+  rule('/blog/soap-moulds-cutters-cutting-boards/', ['soap cutting boards', 'soap cutters', 'soap moulds', 'soap molds']),
   rule('/cpsr-for-soap/', ['CPSR', 'Cosmetic Product Safety Report', 'safety assessment']),
   rule('/sap-values/', ['SAP values', 'SAP value', 'saponification values', 'saponification value']),
   rule('/lye-calculator/', ['lye calculator', 'soap calculator']),
@@ -40,6 +41,7 @@ const BASE_RULES: LinkRule[] = [
   rule('/blog/what-is-a-salt-bar/', ['salt bars', 'salt bar', 'salt soap']),
   rule('/blog/gel-phase-soap/', ['gel phase', 'gelled soap', 'gelling', 'gelled', 'insulating', 'insulate', 'insulation']),
   rule('/blog/soap-gift-sets/', ['soap gift sets', 'soap gift set', 'soap gifts', 'gift sets', 'gift set']),
+  rule('/blog/where-to-buy-lye/', ['where to buy lye', 'where to buy caustic soda', 'buy lye', 'buying lye']),
   rule('/blog/soap-making-supplies-australia/', ['soap making supplies in Australia', 'Australian', 'Australia']),
   rule('/blog/soap-making-supplies-nz/', ['soap making supplies in New Zealand', 'New Zealand', 'NZ']),
   rule('/blog/selling-soap-in-canada/', ['selling soap in Canada', 'Canadian', 'Canada'])
