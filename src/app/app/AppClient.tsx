@@ -221,7 +221,7 @@ export default function AppClient() {
                   </div>
                 ))}
                 <p style={{ fontSize: '0.78rem', color: '#A89882', marginTop: '0.8rem', lineHeight: 1.5 }}>
-                  ⚠️ Always add lye to water, never water to lye. Wear gloves and eye protection.
+                  ⚠️ Check the lye and water against a second source before you mix. Always add lye to water, never water to lye. Wear gloves and eye protection.
                 </p>
                 <div style={{ marginTop: '1rem', display: 'flex', gap: '0.5rem' }}>
                   <input placeholder="Recipe name" value={name} onChange={e => setName(e.target.value)} style={{ ...input, flex: 2 }} />

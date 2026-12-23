@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Terms of Use" updated="28 September 2026">
+    <LegalPage title="Terms of Use" updated="23 December 2026">
       <p style={P}>
         These terms apply to latherforge.com and its free tools: the soap calculator, the SAP value chart, the soap calculator app, recipes and guides. latherforge.com is operated by {OPERATOR}. By using the site you agree to these terms.
       </p>
@@ -25,7 +25,7 @@ export default function TermsPage() {
         Sodium hydroxide (NaOH) and potassium hydroxide (KOH) are corrosive and can cause serious burns and eye damage. You are responsible for handling them safely:
       </p>
       <ul style={{ paddingLeft: '1.25rem', marginBottom: '1rem' }}>
-        <li style={LI}>Always check a recipe&apos;s lye amount before you make it, and follow your supplier&apos;s safety data sheet.</li>
+        <li style={LI}>Always check a recipe&apos;s lye and water amounts against a second source before you mix them, and follow your supplier&apos;s safety data sheet.</li>
         <li style={LI}>Wear eye protection and gloves, work in a ventilated space, and keep children and pets away.</li>
         <li style={LI}>Always add lye to water, never water to lye.</li>
       </ul>
@@ -37,7 +37,7 @@ export default function TermsPage() {
 
       <h2 style={H2}>Liability</h2>
       <p style={P}>
-        To the extent the law allows, we are not liable for any loss, injury or damage arising from using the free tools, recipes or guides, including failed batches or harm caused by handling lye. Nothing in these terms limits liability that cannot be limited by law, such as liability for death or personal injury caused by negligence.
+        The free tools, recipes and guides cost you nothing, so to the extent the law allows we are not liable for loss from using them, such as failed batches or wasted materials. Nothing in these terms limits our liability for death or personal injury caused by our negligence, for injury caused by a defective product where the law makes us liable, or for anything else the law does not let us limit.
       </p>
 
       <h2 style={H2}>Content</h2>

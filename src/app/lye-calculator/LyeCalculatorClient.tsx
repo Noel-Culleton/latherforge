@@ -220,7 +220,7 @@ export default function LyeCalculatorClient({ presets }: { presets: RecipePreset
                   <div style={{ marginTop: '1.75rem', background: 'rgba(201,168,76,0.1)', border: '1px solid rgba(201,168,76,0.2)', padding: '1rem' }}>
                     <p style={{ fontSize: '0.8rem', color: '#C9A84C', fontWeight: 600, marginBottom: '0.3rem' }}>⚠️ Safety Reminder</p>
                     <p style={{ fontSize: '0.78rem', color: '#A89882', lineHeight: 1.6 }}>
-                      Always add lye to water — never water to lye. Wear gloves and eye protection. Work in a ventilated area.
+                      Check the lye and water against a second source before you mix. Always add lye to water — never water to lye. Wear gloves and eye protection. Work in a ventilated area.
                     </p>
                   </div>
                 </>
