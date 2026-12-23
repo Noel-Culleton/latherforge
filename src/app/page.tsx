@@ -353,7 +353,7 @@ export default function HomePage() {
                 Soap Calculator
               </h3>
               <p>
-                Lye, water and superfat for cold and hot process soap recipes, checked to the Lye Safety Standard.
+                Lye, water and superfat for cold and hot process soap recipes, worked out from published SAP values. Check the amounts yourself before you mix.
               </p>
               <span className="go">
                 Open the Soap Calculator →
@@ -424,7 +424,7 @@ export default function HomePage() {
                 Batch Precision
               </h3>
               <p>
-                Every production run logged against its recipe, checked to the Lye Safety Standard, traceable when a customer asks.
+                Every production run logged against its recipe, with your own safety check recorded, traceable when a customer asks.
               </p>
             </div>
             <div className="f">
