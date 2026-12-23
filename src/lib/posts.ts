@@ -1713,7 +1713,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always follow lye safety guidance, and get medical help straight away if lye gets in your eyes.' }
@@ -1791,7 +1791,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always run your own recipe through a lye calculator and follow lye safety guidance.' }
@@ -1869,7 +1869,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 sign-ups get 3 months free, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always run your own recipe through a lye calculator and follow lye safety guidance.' }
