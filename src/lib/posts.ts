@@ -978,7 +978,7 @@ export const posts: Post[] = [
       {
         heading: 'Join LatherForge',
         text: 'LatherForge is our own soap business app, launching on 1 January 2027. It keeps your recipes, batches, ingredient stock and cost per bar in one place, so you know exactly what worked and what each bar costs. The founder offer closed on 26 December. New members get a 14-day free trial.',
-        link: { href: '/early-access/', label: 'Join LatherForge: The founder offer closed on 26 December. New members get a 14-day free trial' }
+        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: 14-day free trial' }
       },
       { text: 'Information only. Recommendations are based on the published reviews and soap maker forums named above, not our own lab testing. Prices and models change, so check current details and reviews on Amazon before you buy. Always follow lye safety guidance.' }
     ],
@@ -1088,8 +1088,8 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for soap makers, launching on 1 January 2027. It keeps your recipes, batches, stock and true cost per bar in one place. Candle tools are not part of the January launch, so if you make soap too, this is for you: The founder offer closed on 26 December. New members get a 14-day free trial.',
-        link: { href: '/early-access/', label: 'Join LatherForge: The founder offer closed on 26 December. New members get a 14-day free trial' }
+        text: 'LatherForge is our own app for soap makers, launching on 1 January 2027. It keeps your recipes, batches, stock and true cost per bar in one place. Candle tools are not part of the January launch, so if you make soap too, this is for you. The founder offer closed on 26 December. New members get a 14-day free trial.',
+        link: { href: '/early-access/', label: 'Join the LatherForge waitlist: 14-day free trial' }
       },
       { text: 'Information only. Picks are based on the published reviews, ratings and search results named above, not our own testing. Prices, contents and availability change; check current details and reviews before you buy. Follow the kit instructions and candle safety guidance.' }
     ],
@@ -1713,7 +1713,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The founder offer closed on 26 December. New members get a 14-day free trial.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always follow lye safety guidance, and get medical help straight away if lye gets in your eyes.' }
@@ -1791,7 +1791,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The founder offer closed on 26 December. New members get a 14-day free trial.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always run your own recipe through a lye calculator and follow lye safety guidance.' }
@@ -1869,7 +1869,7 @@ export const posts: Post[] = [
       },
       {
         heading: 'Join LatherForge',
-        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The first 300 people who sign up by midnight on 26 December 2026 (Irish time) get 3 months free on the Craft Pack, with no card needed to start.',
+        text: 'LatherForge is our own app for makers, launching on 1 January 2027. It keeps your recipes, batches, stock and cost per bar in one place. The founder offer closed on 26 December. New members get a 14-day free trial.',
         link: { href: '/early-access/', label: 'Join the LatherForge waitlist' }
       },
       { text: 'Information only. Not professional or medical advice. Always run your own recipe through a lye calculator and follow lye safety guidance.' }
