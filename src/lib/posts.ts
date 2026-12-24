@@ -573,13 +573,13 @@ export const posts: Post[] = [
   {
     slug: 'cold-process-soap-problems',
     title: '10 Cold Process Soap Problems and How to Fix Them',
-    description: 'Soda ash, cracking, volcanoes, glycerin rivers, partial gel, seizing, ricing, false trace, sweating and lye-heavy soap: what causes each one, whether your soap is safe, and how to stop it happening again.',
+    description: 'Soda ash, cracking, volcanoes, glycerin rivers, partial gel, seizing, ricing, false trace, sweating and lye-heavy soap: possible causes, when to set a batch aside, and how to prevent problems.',
     date: '2026-11-08',
     readTime: '10 min read',
     category: 'Soap Making Basics',
     sections: [
       {
-        text: "Most soap problems look worse than they are. Eight of these ten are cosmetic and the soap is still fine to use once it has cured. Two need a closer look before the soap goes near skin. Here is each problem in one line, then the detail."
+        text: "Some soap faults are cosmetic, but appearance alone cannot tell you whether a batch is safe. When you are unsure, set it aside and do not taste, use or sell it until a qualified person has checked it."
       },
       {
         heading: 'Quick answers',
@@ -593,7 +593,7 @@ export const posts: Post[] = [
           'Ricing: rice-like lumps in the batter. Often fixable',
           'False trace: batter thickens from cooling, not soap-making. Warm and blend',
           'Sweating: droplets on cured bars. Harmless',
-          'Crumbly or lye-heavy soap: check your measurements and do not use it on skin until you are sure'
+          'Crumbly or possibly lye-heavy soap: set the batch aside for a qualified check'
         ]
       },
       {
@@ -641,12 +641,12 @@ export const posts: Post[] = [
       },
       {
         heading: '10. Crumbly or Lye-Heavy Soap',
-        text: "Crumbly soap has two very different causes. It may simply have been cut too late, which is common with hard recipes, salt bars and high stearic acid. Or it may be lye-heavy because of a measuring mistake. Warning signs of lye-heavy soap are liquid pockets, a greasy layer on top that will not absorb, or a strong \"zap\" when tested. If you suspect lye-heavy soap, do not use it on skin. Re-run your recipe through a soap calculator to check the lye amount, and check your scale. Many soap makers use the zap test or pH test strips to check; if in doubt, throw it out.",
+        text: "Crumbly soap can have more than one cause, including cutting a hard bar too late or a weighing mistake. Unexplained liquid pockets or separation are reasons to set the batch aside, not proof of what went wrong. If you suspect excess lye, do not taste, use or sell the batch until a qualified person has checked it. Reviewing the recipe, scale and batch notes can help trace the problem, but a calculator cannot clear a finished batch.",
         link: { href: '/lye-calculator/', label: 'Check your recipe in the free soap calculator' }
       },
       {
         heading: 'Bonus: Soft Soap and Bars That Melt Fast',
-        text: 'Two more common complaints. Soap that is still soft after unmoulding often just needs more time: recipes high in liquid oils, or made with extra water, take longer to firm up. Bars that dissolve quickly in the shower are usually not fully cured, are made with a high share of soft oils, or are sitting in water. A full cure and a draining soap dish make a real difference. If soft soap also looks oily or has liquid pockets, treat it as possibly lye-heavy and check your recipe first.',
+        text: 'Two more common complaints. Soap that is still soft after unmoulding often just needs more time: recipes high in liquid oils, or made with extra water, take longer to firm up. Bars that dissolve quickly in the shower are usually not fully cured, are made with a high share of soft oils, or are sitting in water. A full cure and a draining soap dish make a real difference. If soft soap also looks oily or has unexplained liquid pockets, set the batch aside for a qualified check before using or selling it.',
         videos: [
           { id: 'Zi9wTnohzMQ', title: 'Why Your Cold Process Soap Is Still Soft' },
           { id: 'dFK7zuoQipM', title: 'Why Your Handmade Soap Dissolves So Quickly' }
@@ -675,7 +675,7 @@ export const posts: Post[] = [
     faqs: [
       { q: 'Is soap with soda ash safe to use?', a: 'Yes. Soda ash is a cosmetic issue. Once the soap has cured, it is safe to use. You can steam or plane the ash off if you want a cleaner look.' },
       { q: 'Why did my soap crack on top?', a: 'It overheated in the mould. Soaping too hot, heavy insulation, or adding honey, sugar, milk or an accelerating fragrance oil are the usual causes. It is cosmetic.' },
-      { q: 'How do I know if my soap is lye heavy?', a: 'Warning signs include liquid pockets, an oily layer that will not absorb, a crumbly texture with a sharp zap, or a high reading on pH strips. Check your recipe in a soap calculator and your scale. Do not use suspected lye-heavy soap on skin.' },
+      { q: 'How do I know if my soap is lye heavy?', a: 'You cannot tell from appearance alone. A weighing mistake, unexplained liquid pockets or separation is a reason to set the batch aside. Do not taste, use or sell suspect soap until a qualified person checks it.' },
       { q: 'What are orange spots on my soap?', a: 'Often called dreaded orange spots (DOS), they are usually a sign of oils going rancid. Common causes are old oils, a high proportion of oils rich in linoleic acid (such as sunflower), or curing in a damp place. Use fresh oils and cure soap with good airflow.' }
     ]
   },
