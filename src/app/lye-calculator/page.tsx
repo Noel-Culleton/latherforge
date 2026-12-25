@@ -19,12 +19,12 @@ export const metadata: Metadata = {
 }
 
 const FAQS = [
-  { q: 'What is a soap calculator?', a: 'A soap calculator (also called a lye calculator) works out the exact amount of sodium hydroxide (NaOH) or potassium hydroxide (KOH) needed to turn a specific blend of oils and butters into soap. It uses the saponification value (SAP value) of each oil, so no lye is left over in your finished bar.' },
+  { q: 'What is a soap calculator?', a: 'A soap calculator estimates how much sodium hydroxide (NaOH) or potassium hydroxide (KOH) a recipe needs based on the oils, weights and settings you enter. It checks the formula, not the finished soap, and cannot tell you whether a batch is safe.' },
   { q: 'What is the formula for calculating lye in soap?', a: 'Multiply the weight of each oil by its SAP value, add the results together, then reduce the total by your superfat. For example, 700 g olive oil (SAP 0.135) plus 300 g coconut oil (SAP 0.183) needs 94.5 g + 54.9 g = 149.4 g of NaOH. With a 5% superfat that becomes 149.4 × 0.95 = 141.9 g of NaOH. See the full SAP value chart for every oil.' },
   { q: 'What is superfatting in soap making?', a: 'Superfatting is using slightly less lye than required to saponify all oils, leaving a small percentage of free oils in the finished soap. This makes a milder, more moisturising bar. A 5% superfat is the most common choice for handmade soap.' },
   { q: 'What is the difference between NaOH and KOH?', a: 'NaOH (sodium hydroxide) makes hard bar soap and is used for cold process and hot process soap. KOH (potassium hydroxide) makes soft or liquid soap. Most bar soap makers use NaOH. Liquid soap makers use KOH, typically at 90% purity, which this calculator accounts for.' },
   { q: 'What is the best water-to-lye ratio for soap making?', a: 'A 2:1 water-to-lye ratio by weight (about a 33% lye concentration) is the standard starting point for cold process soap, and it is what this calculator uses. Experienced makers sometimes use less water to speed up unmoulding and curing, or more water for hot process soap.' },
-  { q: 'What happens if you use too much lye in soap?', a: 'Too much lye leaves unreacted sodium hydroxide in the bar, which makes the soap harsh and can irritate or burn skin. Signs include a white crumbly surface, cracking or a bar that zaps when touched to the tongue. Always weigh lye precisely and run every recipe through a soap calculator before you make it.' },
+  { q: 'What happens if you use too much lye in soap?', a: 'Excess lye can remain in the soap and cause burns. If you think a batch may contain excess lye, set it aside. Do not taste, use or sell it until a qualified person has checked it. Appearance alone cannot tell you whether it is safe.' },
   { q: 'Can I use this soap calculator in ounces?', a: 'Yes. Switch the units to ounces, enter your oils in ounces and the lye and water results are given in ounces too.' }
 ]
 
