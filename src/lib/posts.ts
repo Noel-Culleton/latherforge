@@ -380,12 +380,16 @@ export const posts: Post[] = [
   },
   {
     slug: 'how-to-make-hot-process-soap',
-    title: 'How to Make Hot Process Soap (Slow Cooker Method)',
-    description: 'A step-by-step guide to hot process soap: equipment, the cook stages, when to add fragrance, and how it compares with cold process.',
+    title: 'Hot Process Soap: How to Make It in a Slow Cooker (Beginner Guide)',
+    description: 'What hot process soap is, how to make it in a slow cooker, how to tell when it is done, how soon you can use it, and hot vs cold process compared.',
     date: '2026-09-26',
+    updated: '2026-12-26',
     readTime: '7 min read',
     category: 'Beginner Guides',
     sections: [
+      {
+        text: 'Hot process soap is soap you cook. You mix oils and lye exactly as for cold process soap, then heat the batter in a slow cooker until saponification is complete, and press it into a mould. The bars are usable after about a week instead of the 4–6 weeks cold process soap needs, but they look rustic rather than smooth.'
+      },
       {
         heading: 'What Is Hot Process Soap?',
         text: 'Hot process soap uses the same ingredients as cold process soap, but you cook the soap batter in a slow cooker until saponification is complete. That means the bars are safe to use much sooner. The trade-off is texture: hot process soap is thick when you mould it, so bars look rustic rather than smooth and swirled.'
@@ -428,6 +432,19 @@ export const posts: Post[] = [
         link: { href: '/lye-calculator/', label: 'Work out the lye and water for your hot process recipe' }
       },
       {
+        heading: 'How to Tell When Hot Process Soap Is Done',
+        items: [
+          'The whole batch has turned glossy and translucent, like mashed potato or petroleum jelly, with no opaque, wet-looking patches left',
+          'It has stopped bubbling up and rising in the cooker',
+          'This usually takes 45–90 minutes on low, depending on your slow cooker and batch size',
+          'If you are not sure, stir, cover and cook for another 15 minutes, then look again. Until it is done, treat the soap as raw batter: it can still contain unreacted lye, so keep wearing gloves and goggles'
+        ]
+      },
+      {
+        heading: 'How Long Before You Can Use Hot Process Soap?',
+        text: 'Hot process bars are usable after about a week. Leaving them to cure for 2–4 weeks in a cool, airy place lets more water evaporate, which gives a harder, longer-lasting bar. Cold process soap needs 4–6 weeks.'
+      },
+      {
         heading: 'Tips for Smoother Hot Process Soap',
         items: [
           'Use a little more water than for cold process to keep the soap fluid',
@@ -436,6 +453,12 @@ export const posts: Post[] = [
           'Do not let the soap boil over. Stir it down if it climbs the sides of the cooker'
         ]
       }
+    ],
+    faqs: [
+      { q: 'What is hot process soap?', a: 'Hot process soap is made with the same oils and lye as cold process soap, but the batter is cooked, usually in a slow cooker, until saponification is complete. It is then pressed into a mould, giving a rustic bar that is usable sooner.' },
+      { q: 'Which is better, hot process or cold process soap?', a: 'Neither is better; they suit different goals. Hot process bars are usable after about a week and fragrance goes in after the cook. Cold process takes 4–6 weeks to cure but gives a smoother bar and is much easier to swirl.' },
+      { q: 'How do you tell when hot process soap is done?', a: 'It is done when the whole batch looks glossy and translucent, like mashed potato or petroleum jelly, and has stopped bubbling up. This usually takes 45–90 minutes on low. If you are unsure, cook it for another 15 minutes.' },
+      { q: 'How long do you wait to use hot process soap?', a: 'About a week. A 2–4 week cure gives a harder, longer-lasting bar.' }
     ]
   },
   {
@@ -994,12 +1017,16 @@ export const posts: Post[] = [
   },
   {
     slug: 'best-candle-making-kits-for-beginners',
-    title: 'Best Candle Making Kits for Beginners: 2026 Gift Guide',
-    description: 'The best candle making kits for beginners and adults in 2026: CandleScience Starter+, Makesy, Hearth & Harbor soy kit, Banter & Bliss, Bramble Berry, Lone Star and Betterbee beeswax. What a good kit includes, safety, and gift tips.',
+    title: 'Best Candle Making Kits for Beginners (2026): 7 Picks Compared',
+    description: 'The best candle making kit for beginners in 2026: CandleScience Starter+, Makesy, Hearth & Harbor, Bramble Berry, Lone Star, Betterbee and more. What a starter kit should include, and what else you need.',
     date: '2026-11-08',
+    updated: '2026-12-26',
     readTime: '9 min read',
     category: 'Gift Guides',
     sections: [
+      {
+        text: 'The best candle making kit for most beginners is a complete container-candle kit with soy or coconut-soy wax, pre-tabbed wicks, jars and a thermometer. In current 2026 reviews the CandleScience Starter+ kit is most often named best overall, with the Hearth & Harbor soy kit as the value pick. Our seven picks and how to choose are below.'
+      },
       {
         text: 'A candle making kit is one of the most searched craft gifts every Christmas, and for good reason: in an afternoon you can pour candles that look and smell like boutique ones. We picked these seven from kits named in current 2026 reviews and Google’s top shopping results. We have not tested them ourselves; we tell you where each pick comes from, and prices are as listed at the time of writing (November 2026), so check the current price before you buy.'
       },
@@ -1097,7 +1124,9 @@ export const posts: Post[] = [
       { q: 'What is the best candle making kit for beginners?', a: 'In current 2026 reviews, the CandleScience Starter+ kit is often named best overall, the Makesy Starter Kit is a popular stylish gift, and the Hearth & Harbor soy kit is a strong all-in-one value pick.' },
       { q: 'What should a candle making kit include?', a: 'Wax (soy, coconut-soy or beeswax), pre-tabbed wicks and holders, containers, candle fragrance oil, a pouring pitcher, a thermometer and clear instructions.' },
       { q: 'Are candle making kits safe for kids?', a: 'Candle making uses hot wax, so children should only help with close adult supervision and should not handle or pour hot wax themselves.' },
-      { q: 'Is soy wax good for beginners?', a: 'Yes. Soy and coconut-soy waxes are the most common in beginner kits because they melt at lower temperatures and are easy to pour.' }
+      { q: 'Is soy wax good for beginners?', a: 'Yes. Soy and coconut-soy waxes are the most common in beginner kits because they melt at lower temperatures and are easy to pour.' },
+      { q: 'What equipment do I need to start making candles?', a: 'Wax, pre-tabbed wicks and something to hold them straight, heat-safe containers, candle fragrance oil, a pouring pitcher, a thermometer, and a double boiler or dedicated melting pot. Many starter kits include most of this; if yours has no thermometer, buy one.' },
+      { q: 'What is the best way to start making candles as a beginner?', a: 'Start with a complete container-candle kit using soy or coconut-soy wax, follow its instructions exactly, and use a thermometer. Never heat wax directly over a flame: use a double boiler or a dedicated melting pot.' }
     ]
   },
   {
