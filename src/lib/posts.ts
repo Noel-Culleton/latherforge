@@ -381,23 +381,23 @@ export const posts: Post[] = [
   {
     slug: 'how-to-make-hot-process-soap',
     title: 'Hot Process Soap: How to Make It in a Slow Cooker (Beginner Guide)',
-    description: 'What hot process soap is, how to make it in a slow cooker, how to tell when it is done, how soon you can use it, and hot vs cold process compared.',
+    description: 'What hot process soap is, how to make it in a slow cooker, why appearance and time cannot establish safety, when to seek a qualified review, and hot vs cold process compared.',
     date: '2026-09-26',
     updated: '2026-12-26',
     readTime: '7 min read',
     category: 'Beginner Guides',
     sections: [
       {
-        text: 'Hot process soap is soap you cook. You mix oils and lye exactly as for cold process soap, then heat the batter in a slow cooker until saponification is complete, and press it into a mould. The bars are usable after about a week instead of the 4–6 weeks cold process soap needs, but they look rustic rather than smooth.'
+        text: 'Hot process soap is soap you cook. You mix oils and lye exactly as for cold process soap, then heat the batter in a slow cooker until saponification is complete, and press it into a mould. The bars tend to look rustic rather than smooth. Appearance and elapsed time alone cannot establish that a batch is safe to use.'
       },
       {
         heading: 'What Is Hot Process Soap?',
-        text: 'Hot process soap uses the same ingredients as cold process soap, but you cook the soap batter in a slow cooker until saponification is complete. That means the bars are safe to use much sooner. The trade-off is texture: hot process soap is thick when you mould it, so bars look rustic rather than smooth and swirled.'
+        text: 'Hot process soap uses the same ingredients as cold process soap, but you cook the soap batter in a slow cooker until saponification is complete. The process changes how the soap is made, but does not establish a fixed date when it is safe to use. The trade-off is texture: hot process soap is thick when you mould it, so bars look rustic rather than smooth and swirled.'
       },
       {
         heading: 'Hot Process vs Cold Process',
         items: [
-          'Hot process is usable after about a week; cold process needs 4–6 weeks',
+          'Hot and cold process soaps can have different curing needs; a curing period is not a safety test',
           'Fragrance goes in after the cook, so less of it burns off',
           'Hot process is harder to swirl and gives a rustic finish',
           'Both use exactly the same lye calculation'
@@ -424,7 +424,7 @@ export const posts: Post[] = [
           'Make the lye solution: add lye to water, never water to lye',
           'Pour the lye solution into the oils and stick blend to trace',
           'Cover and cook on low, stirring every 15 minutes',
-          'The soap will bubble, rise, then turn glossy and translucent, like mashed potato or petroleum jelly. This usually takes 45–90 minutes',
+          'The appearance of the soap can change during cooking, but its appearance does not establish that saponification is complete or that the batch is safe',
           'Turn off the heat, let it cool for a few minutes, then stir in fragrance and colour',
           'Press firmly into the mould and tap it on the counter to remove air pockets',
           'Unmould the next day, cut, and let the bars dry'
@@ -434,15 +434,14 @@ export const posts: Post[] = [
       {
         heading: 'How to Tell When Hot Process Soap Is Done',
         items: [
-          'The whole batch has turned glossy and translucent, like mashed potato or petroleum jelly, with no opaque, wet-looking patches left',
-          'It has stopped bubbling up and rising in the cooker',
-          'This usually takes 45–90 minutes on low, depending on your slow cooker and batch size',
-          'If you are not sure, stir, cover and cook for another 15 minutes, then look again. Until it is done, treat the soap as raw batter: it can still contain unreacted lye, so keep wearing gloves and goggles'
+          'Appearance, texture, bubbling and elapsed cooking time are not reliable proof that a batch is safe or free of unreacted lye',
+          'A calculator checks a formula, not the finished soap',
+          'If there is any uncertainty about a batch, do not taste, use or sell it. Treat it as potentially unsafe and seek a qualified review before use'
         ]
       },
       {
         heading: 'How Long Before You Can Use Hot Process Soap?',
-        text: 'Hot process bars are usable after about a week. Leaving them to cure for 2–4 weeks in a cool, airy place lets more water evaporate, which gives a harder, longer-lasting bar. Cold process soap needs 4–6 weeks.'
+        text: 'Curing allows water to evaporate and may improve the durability of a bar, but a fixed number of days cannot establish safety. Do not use or sell a suspect batch until a qualified person has checked it.'
       },
       {
         heading: 'Tips for Smoother Hot Process Soap',
@@ -455,10 +454,10 @@ export const posts: Post[] = [
       }
     ],
     faqs: [
-      { q: 'What is hot process soap?', a: 'Hot process soap is made with the same oils and lye as cold process soap, but the batter is cooked, usually in a slow cooker, until saponification is complete. It is then pressed into a mould, giving a rustic bar that is usable sooner.' },
-      { q: 'Which is better, hot process or cold process soap?', a: 'Neither is better; they suit different goals. Hot process bars are usable after about a week and fragrance goes in after the cook. Cold process takes 4–6 weeks to cure but gives a smoother bar and is much easier to swirl.' },
-      { q: 'How do you tell when hot process soap is done?', a: 'It is done when the whole batch looks glossy and translucent, like mashed potato or petroleum jelly, and has stopped bubbling up. This usually takes 45–90 minutes on low. If you are unsure, cook it for another 15 minutes.' },
-      { q: 'How long do you wait to use hot process soap?', a: 'About a week. A 2–4 week cure gives a harder, longer-lasting bar.' }
+      { q: 'What is hot process soap?', a: 'Hot process soap is made with the same oils and lye as cold process soap, but the batter is cooked, usually in a slow cooker, until saponification is complete. It is then moulded, giving a rustic bar. The process alone does not establish that a finished batch is safe.' },
+      { q: 'Which is better, hot process or cold process soap?', a: 'Neither is better; they suit different goals. Hot process gives a rustic bar, while cold process is easier to swirl. Neither appearance nor a fixed curing period is proof of safety.' },
+      { q: 'How do you tell when hot process soap is done?', a: 'Appearance and cooking time alone cannot establish that the soap is safe or free of unreacted lye. If a batch is suspect, do not taste, use or sell it until a qualified person has checked it.' },
+      { q: 'How long do you wait to use hot process soap?', a: 'There is no fixed time that proves a batch is safe. Curing can improve bar durability, but if you are uncertain about safety, do not use or sell the batch until it has been checked by a qualified person.' }
     ]
   },
   {
